@@ -1,0 +1,20 @@
+activity_name,technician_level,closed_interventions,reworks,rework_rate
+Déploiement de fibre optique,Confirmé,341,31,0.0909
+Déploiement de fibre optique,Junior,562,79,0.1406
+Déploiement de fibre optique,Senior,251,12,0.0478
+Déploiement de fibre optique,,2,0,0.0000
+Installation d'équipements,Confirmé,689,34,0.0493
+Installation d'équipements,Junior,490,56,0.1143
+Installation d'équipements,Senior,84,5,0.0595
+Installation d'équipements,,6,1,0.1667
+Maintenance corrective,Confirmé,1786,238,0.1333
+Maintenance corrective,Junior,1492,307,0.2058
+Maintenance corrective,Senior,243,17,0.0700
+Maintenance corrective,,8,1,0.1250
+Maintenance préventive,Confirmé,408,14,0.0343
+Maintenance préventive,Junior,828,42,0.0507
+Maintenance préventive,Senior,411,14,0.0341
+Maintenance préventive,,2,0,0.0000
+Réparation ou remplacement d'équipements,Confirmé,724,82,0.1133
+Réparation ou remplacement d'équipements,Junior,482,66,0.1369
+Réparation ou remplacement d'équipements,Senior,261,16,0.0613

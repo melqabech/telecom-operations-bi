@@ -1,0 +1,58 @@
+{
+ "n_states": 735,
+ "n_post_states": 1225,
+ "vi_iterations": 490,
+ "pi_iterations": 3,
+ "policies_identical_states": 735,
+ "max_abs_value_diff": 4.932226147502661e-07,
+ "results": [
+  {
+   "policy": "Optimal (VI/PI)",
+   "avg_daily_cost": 1980.1012,
+   "V_empty_state": 33039.7332,
+   "gap_vs_optimal": 0.0,
+   "avg_reserved_capacity": 0.8378,
+   "avg_backlog": 4.8711
+  },
+  {
+   "policy": "FCFS (l, f, u)",
+   "avg_daily_cost": 3048.1977,
+   "V_empty_state": 53898.6958,
+   "gap_vs_optimal": 0.5394,
+   "avg_reserved_capacity": 0.8635,
+   "avg_backlog": 3.7266
+  },
+  {
+   "policy": "EDD (l, u, f)",
+   "avg_daily_cost": 2500.1097,
+   "V_empty_state": 42521.6724,
+   "gap_vs_optimal": 0.2626,
+   "avg_reserved_capacity": 0.7732,
+   "avg_backlog": 4.2393
+  },
+  {
+   "policy": "Priorité (u, l, f)",
+   "avg_daily_cost": 2044.4079,
+   "V_empty_state": 35078.7823,
+   "gap_vs_optimal": 0.0325,
+   "avg_reserved_capacity": 0.7372,
+   "avg_backlog": 4.4772
+  },
+  {
+   "policy": "Myopic",
+   "avg_daily_cost": 4111.6361,
+   "V_empty_state": 63008.4211,
+   "gap_vs_optimal": 1.0765,
+   "avg_reserved_capacity": 0.9929,
+   "avg_backlog": 8.6406
+  },
+  {
+   "policy": "ADP linéaire",
+   "avg_daily_cost": 2088.8638,
+   "V_empty_state": 35601.0911,
+   "gap_vs_optimal": 0.0549,
+   "avg_reserved_capacity": 0.7297,
+   "avg_backlog": 4.5432
+  }
+ ]
+}

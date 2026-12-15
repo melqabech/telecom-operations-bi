@@ -1,0 +1,9 @@
+let
+    Source = Csv.Document(File.Contents(DataFolder & "\qos_measurements.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+    Entetes = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+    Selection = Table.SelectColumns(Entetes, {"measurement_id", "measured_at", "date", "hour", "run_id", "latitude", "longitude", "grid_lat", "grid_lon", "speed_kmh", "speed_class", "rsrp", "rsrq", "rssi", "sinr", "rsrp_class", "sinr_class", "band", "technology", "operator_label", "no_service", "delay_ms", "delay_outlier", "dl_mbps", "ul_mbps"}),
+    Vides = Table.TransformColumns(Selection, {}, each if _ = "" then null else _),
+    Booleens = Table.TransformColumns(Vides, List.Transform(List.Select(Table.ColumnNames(Selection), each List.Contains({"no_service", "delay_outlier"}, _)), each {_, (v) => if v = null then null else if v = "True" or v = "true" or v = "1" then true else false})),
+    Types = Table.TransformColumnTypes(Booleens, {{"measurement_id", Int64.Type}, {"measured_at", type datetime}, {"date", type datetime}, {"hour", Int64.Type}, {"run_id", Int64.Type}, {"latitude", type number}, {"longitude", type number}, {"grid_lat", type number}, {"grid_lon", type number}, {"speed_kmh", type number}, {"speed_class", type text}, {"rsrp", type number}, {"rsrq", type number}, {"rssi", type number}, {"sinr", type number}, {"rsrp_class", type text}, {"sinr_class", type text}, {"band", type text}, {"technology", type text}, {"operator_label", type text}, {"no_service", type logical}, {"delay_ms", type number}, {"delay_outlier", type logical}, {"dl_mbps", type number}, {"ul_mbps", type number}}, "en-US")
+in
+    Types

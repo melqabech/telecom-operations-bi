@@ -1,0 +1,5 @@
+priority,priority_label,sla_hours_reactive,sla_hours_planned,priority_order
+P1,Critique,24,48.0,1
+P2,Haute,48,96.0,2
+P3,Normale,120,240.0,3
+P4,Basse,240,480.0,4

@@ -1,0 +1,6 @@
+policy_id,policy_name,decision_rule,policy_order
+P1_FCFS,FCFS,"Première intervention reçue, première traitée",1
+P2_EDD,Earliest Deadline First,Priorité aux échéances les plus proches,2
+P3_PRIORITY,Priority Based,Priorité P1 > P2 > P3 > P4 puis ancienneté (règle historique du bloc A),3
+P4_MYOPIC,Myopic Optimization,Plan candidat minimisant le coût immédiat du jour,4
+P5_ADP,MDP + ADP,Plan candidat minimisant coût immédiat + γ x valeur future approximée,5

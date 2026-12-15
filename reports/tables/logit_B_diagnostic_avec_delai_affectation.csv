@@ -1,0 +1,22 @@
+,odds_ratio,ci_low,ci_high,p_value
+Intercept,0.0,0.0,0.0,0.0
+"C(activity_id, Treatment('ACT02'))[T.ACT01]",0.9301,0.1793,4.8257,0.9313
+"C(activity_id, Treatment('ACT02'))[T.ACT03]",274.3721,65.6777,1146.2041,0.0
+"C(activity_id, Treatment('ACT02'))[T.ACT04]",0.6212,0.0836,4.6125,0.6416
+"C(activity_id, Treatment('ACT02'))[T.ACT05]",183.0457,42.1982,794.0089,0.0
+"C(region, Treatment('Rabat'))[T.Casablanca]",1.1391,0.8656,1.4989,0.3525
+"C(region, Treatment('Rabat'))[T.Fès]",2.0409,1.5095,2.7593,0.0
+"C(region, Treatment('Rabat'))[T.Marrakech]",1.324,0.9891,1.7723,0.0593
+"C(region, Treatment('Rabat'))[T.Tanger]",0.9493,0.6562,1.3734,0.7824
+"C(priority, Treatment('P3'))[T.P1]",142.9892,98.5337,207.5015,0.0
+"C(priority, Treatment('P3'))[T.P2]",37.4718,27.8962,50.3343,0.0
+"C(priority, Treatment('P3'))[T.P4]",0.3861,0.258,0.5778,0.0
+"C(site_type, Treatment('Macro site 4G/5G'))[T.Armoire PM fibre]",1.6291,1.1714,2.2657,0.0037
+"C(site_type, Treatment('Macro site 4G/5G'))[T.NRO fibre]",0.7968,0.5768,1.1006,0.168
+"C(site_type, Treatment('Macro site 4G/5G'))[T.POP / salle technique]",0.8191,0.5061,1.3256,0.4166
+"C(site_type, Treatment('Macro site 4G/5G'))[T.Small cell]",2.2117,1.6924,2.8903,0.0
+workload,1.0361,0.9748,1.1013,0.2539
+est,2.2239,1.6419,3.012,0.0
+ooh,0.4013,0.3225,0.4992,0.0
+rework,1.2084,0.9529,1.5324,0.1182
+log_assign,6.2512,5.5396,7.0542,0.0

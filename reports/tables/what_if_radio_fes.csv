@@ -1,0 +1,5 @@
+scenario_id,policy_id,total_cost,sla_compliance,avg_backlog,travel_cost,late_cost
+S1_normal,P3_PRIORITY,2115257.6,0.88,117.67,1371838.68,208542.5
+S1_normal,P5_ADP,1976027.6,0.84,172.83,740426.08,624690.0
+W1_renfort_radio_fes,P3_PRIORITY,1845039.72,0.93,98.73,1200175.32,138457.5
+W1_renfort_radio_fes,P5_ADP,1695620.59,0.88,146.24,667757.6,450560.0

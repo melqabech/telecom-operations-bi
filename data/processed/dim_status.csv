@@ -1,0 +1,7 @@
+status,status_order,is_open
+Créée,1,True
+En attente d'affectation,2,True
+Affectée,3,True
+En cours,4,True
+Clôturée,5,False
+Annulée,6,False

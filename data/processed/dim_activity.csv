@@ -1,0 +1,6 @@
+activity_id,activity_name,category,skill_required,planned_work,mean_duration_h,duration_cv,base_rework_probability,mean_materials_mad,description
+ACT01,Installation d'équipements,Installation d'équipements,Radio,True,4.5,0.45,0.06,2500,"Pose et mise en service d'équipements radio (antennes, RRU, BBU)"
+ACT02,Maintenance préventive,Maintenance préventive,Énergie,True,2.2,0.35,0.03,300,"Visites planifiées : énergie, climatisation, batteries, contrôle site"
+ACT03,Maintenance corrective,Maintenance corrective,Radio,False,3.0,0.7,0.12,900,Dépannage suite à alarme ou incident client
+ACT04,Déploiement de fibre optique,Déploiement de fibre optique,Fibre,True,6.5,0.5,0.08,4000,"Tirage, raccordement et recette de liens fibre"
+ACT05,Réparation ou remplacement d'équipements,Réparation ou remplacement d'équipements,Transmission,False,3.5,0.6,0.1,3200,"Remplacement de cartes, modules de transmission ou équipements défectueux"

@@ -1,0 +1,39 @@
+{
+ "kpi": [
+  {
+   "technology": "5G NSA",
+   "measurements": 46911,
+   "dl_mean": 85.7458,
+   "dl_median": 72.215,
+   "ul_mean": 2.2953,
+   "ul_median": 2.366,
+   "delay_median": 54.6,
+   "sinr_mean": 9.324,
+   "no_service": 0.0017,
+   "delay_mean_excl_outliers": 100.6244
+  },
+  {
+   "technology": "LTE",
+   "measurements": 44544,
+   "dl_mean": 32.9829,
+   "dl_median": 23.5255,
+   "ul_mean": 1.0954,
+   "ul_median": 0.607,
+   "delay_median": 103.0,
+   "sinr_mean": 7.9856,
+   "no_service": 0.0127,
+   "delay_mean_excl_outliers": 148.9774
+  }
+ ],
+ "adjusted": {
+  "raw_ratio": 2.3806441138439025,
+  "adjusted_ratio": 2.6475325004052275,
+  "adjusted_ci": [
+   1.4332516001389415,
+   4.8905777185404515
+  ],
+  "r2": 0.09541609648268135,
+  "n": 89502,
+  "clusters": 29
+ }
+}

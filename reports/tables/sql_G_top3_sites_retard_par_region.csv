@@ -1,0 +1,16 @@
+region,site_id,site_name,site_type,late,due,sla_rate,rn
+Casablanca-Settat,S007,CAS-007,NRO fibre,78,707,0.890,1
+Casablanca-Settat,S003,EL -003,Small cell,48,257,0.813,2
+Casablanca-Settat,S006,EL -006,Macro site 4G/5G,31,141,0.780,3
+Fès-Meknès,S036,IFR-036,Small cell,117,288,0.594,1
+Fès-Meknès,S042,IFR-042,Macro site 4G/5G,69,245,0.718,2
+Fès-Meknès,S039,FÈS-039,Macro site 4G/5G,50,302,0.834,3
+Marrakech-Safi,S026,SAF-026,Small cell,60,273,0.780,1
+Marrakech-Safi,S034,ESS-034,NRO fibre,36,114,0.684,2
+Marrakech-Safi,S027,MAR-027,Macro site 4G/5G,32,270,0.881,3
+Rabat-Salé-Kénitra,S019,RAB-019,NRO fibre,28,351,0.920,1
+Rabat-Salé-Kénitra,S015,KÉN-015,Macro site 4G/5G,26,202,0.871,2
+Rabat-Salé-Kénitra,S016,RAB-016,NRO fibre,23,165,0.861,3
+Tanger-Tétouan-Al Hoceïma,S049,TAN-049,POP / salle technique,38,340,0.888,1
+Tanger-Tétouan-Al Hoceïma,S048,TÉT-048,Macro site 4G/5G,30,151,0.801,2
+Tanger-Tétouan-Al Hoceïma,S046,TÉT-046,Small cell,28,189,0.852,3

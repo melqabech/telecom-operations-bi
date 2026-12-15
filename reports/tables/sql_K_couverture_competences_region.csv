@@ -1,0 +1,21 @@
+region,skill,technicians_with_skill,demand_interventions
+Casablanca-Settat,Fibre,2,512
+Casablanca-Settat,Radio,6,1267
+Casablanca-Settat,Transmission,2,402
+Casablanca-Settat,Énergie,4,490
+Fès-Meknès,Fibre,2,88
+Fès-Meknès,Radio,1,866
+Fès-Meknès,Transmission,4,252
+Fès-Meknès,Énergie,1,264
+Marrakech-Safi,Fibre,1,168
+Marrakech-Safi,Radio,3,956
+Marrakech-Safi,Transmission,1,283
+Marrakech-Safi,Énergie,3,309
+Rabat-Salé-Kénitra,Fibre,1,260
+Rabat-Salé-Kénitra,Radio,3,1086
+Rabat-Salé-Kénitra,Transmission,2,302
+Rabat-Salé-Kénitra,Énergie,4,397
+Tanger-Tétouan-Al Hoceïma,Fibre,1,180
+Tanger-Tétouan-Al Hoceïma,Radio,2,748
+Tanger-Tétouan-Al Hoceïma,Transmission,1,243
+Tanger-Tétouan-Al Hoceïma,Énergie,2,264

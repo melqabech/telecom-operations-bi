@@ -1,0 +1,24 @@
+technician_id,technician_name,team,region,base_city,base_lat,base_lon,level,skill_primary,skill_secondary,daily_capacity_h,hourly_cost_mad,duration_multiplier,hire_date
+T01,Mehdi Ziani,Équipe Casablanca,Casablanca-Settat,Casablanca,33.573,-7.589,Junior,Énergie,Radio,8.0,180,1.15,2020-04-07
+T02,Imane Bennani,Équipe Casablanca,Casablanca-Settat,Casablanca,33.573,-7.589,Confirmé,Transmission,Radio,8.0,230,1.0,2018-08-23
+T03,Mohamed Zouhair,Équipe Casablanca,Casablanca-Settat,Casablanca,33.573,-7.589,Confirmé,Radio,Transmission,8.0,230,1.0,2018-01-20
+T04,Sara Bouzidi,Équipe Casablanca,Casablanca-Settat,Casablanca,33.573,-7.589,Senior,Radio,Énergie,8.0,290,0.88,2021-02-03
+T05,Khadija Fassi,Équipe Casablanca,Casablanca-Settat,Casablanca,33.573,-7.589,Junior,Fibre,Énergie,8.0,180,1.15,2020-06-28
+T06,Ilyas El Amrani,Équipe Casablanca,Casablanca-Settat,Casablanca,33.573,-7.589,Junior,Énergie,Radio,8.0,180,1.15,2021-07-13
+T07,Khadija Bennani,Équipe Casablanca,Casablanca-Settat,Casablanca,33.573,-7.589,Confirmé,Fibre,Radio,8.0,230,1.0,2018-05-03
+T08,Reda Lahlou,Équipe Rabat,Rabat-Salé-Kénitra,Rabat,34.02,-6.841,Confirmé,Radio,Transmission,8.0,230,1.0,2018-11-20
+T09,Amine Bouzidi,Équipe Rabat,Rabat-Salé-Kénitra,Rabat,34.02,-6.841,Confirmé,Radio,Énergie,8.0,230,1.0,2024-06-21
+T10,Hamza El Idrissi,Équipe Rabat,Rabat-Salé-Kénitra,Rabat,34.02,-6.841,Junior,Transmission,Énergie,8.0,180,1.15,2019-06-13
+T11,Amine Fassi,Équipe Rabat,Rabat-Salé-Kénitra,Rabat,34.02,-6.841,Senior,Fibre,Énergie,8.0,290,0.88,2024-01-21
+T12,Mehdi Bennani,Équipe Rabat,Rabat-Salé-Kénitra,Rabat,34.02,-6.841,Junior,Énergie,Radio,8.0,180,1.15,2024-03-07
+T13,Imane Alaoui,Équipe Marrakech,Marrakech-Safi,Marrakech,31.629,-7.981,Junior,Fibre,Radio,8.0,180,1.15,2024-03-09
+T14,Amine Rami,Équipe Marrakech,Marrakech-Safi,Marrakech,31.629,-7.981,Junior,Énergie,Radio,8.0,180,1.15,2015-01-27
+T15,Rachid Lahlou,Équipe Marrakech,Marrakech-Safi,Marrakech,31.629,-7.981,Confirmé,Radio,Énergie,8.0,230,1.0,2021-11-25
+T16,Hamza Sqalli,Équipe Marrakech,Marrakech-Safi,Marrakech,31.629,-7.981,Senior,Transmission,Énergie,8.0,290,0.88,2022-06-16
+T17,Taha Naciri,Équipe Fès,Fès-Meknès,Fès,34.033,-5.0,Junior,Fibre,Transmission,8.0,180,1.15,2015-05-11
+T18,Imane Moussaoui,Équipe Fès,Fès-Meknès,Fès,34.033,-5.0,Junior,Transmission,Fibre,8.0,180,1.15,2017-01-17
+T19,Adil Tazi,Équipe Fès,Fès-Meknès,Fès,34.033,-5.0,Junior,Énergie,Transmission,8.0,180,1.15,2020-05-05
+T20,Amine Belkadi,Équipe Fès,Fès-Meknès,Fès,34.033,-5.0,Junior,Radio,Transmission,8.0,180,1.15,2015-12-09
+T21,Salma Ouazzani,Équipe Tanger,Tanger-Tétouan-Al Hoceïma,Tanger,35.759,-5.834,Confirmé,Énergie,Transmission,8.0,230,1.0,2017-04-11
+T22,Mehdi El Mansouri,Équipe Tanger,Tanger-Tétouan-Al Hoceïma,Tanger,35.759,-5.834,Confirmé,Fibre,Radio,8.0,230,1.0,2021-04-22
+T23,Youssef Lahlou,Équipe Tanger,Tanger-Tétouan-Al Hoceïma,Tanger,35.759,-5.834,Confirmé,Radio,Énergie,8.0,230,1.0,2021-08-12

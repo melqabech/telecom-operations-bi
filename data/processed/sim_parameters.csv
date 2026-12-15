@@ -1,0 +1,96 @@
+parameter_group,key,parameter,value
+arrival_rate,Casablanca-Settat|dow1,lambda,14.18867924528302
+arrival_rate,Rabat-Salé-Kénitra|dow1,lambda,10.471698113207546
+arrival_rate,Marrakech-Safi|dow1,lambda,8.283018867924529
+arrival_rate,Fès-Meknès|dow1,lambda,7.132075471698113
+arrival_rate,Tanger-Tétouan-Al Hoceïma|dow1,lambda,7.679245283018868
+arrival_rate,Casablanca-Settat|dow2,lambda,8.0
+arrival_rate,Rabat-Salé-Kénitra|dow2,lambda,5.903846153846154
+arrival_rate,Marrakech-Safi|dow2,lambda,5.230769230769231
+arrival_rate,Fès-Meknès|dow2,lambda,4.596153846153846
+arrival_rate,Tanger-Tétouan-Al Hoceïma|dow2,lambda,4.346153846153846
+arrival_rate,Casablanca-Settat|dow3,lambda,7.9423076923076925
+arrival_rate,Rabat-Salé-Kénitra|dow3,lambda,6.5
+arrival_rate,Marrakech-Safi|dow3,lambda,5.5576923076923075
+arrival_rate,Fès-Meknès|dow3,lambda,4.269230769230769
+arrival_rate,Tanger-Tétouan-Al Hoceïma|dow3,lambda,4.288461538461538
+arrival_rate,Casablanca-Settat|dow4,lambda,7.538461538461538
+arrival_rate,Rabat-Salé-Kénitra|dow4,lambda,6.634615384615385
+arrival_rate,Marrakech-Safi|dow4,lambda,5.5576923076923075
+arrival_rate,Fès-Meknès|dow4,lambda,3.9038461538461537
+arrival_rate,Tanger-Tétouan-Al Hoceïma|dow4,lambda,4.423076923076923
+arrival_rate,Casablanca-Settat|dow5,lambda,7.903846153846154
+arrival_rate,Rabat-Salé-Kénitra|dow5,lambda,5.538461538461538
+arrival_rate,Marrakech-Safi|dow5,lambda,4.6923076923076925
+arrival_rate,Fès-Meknès|dow5,lambda,4.326923076923077
+arrival_rate,Tanger-Tétouan-Al Hoceïma|dow5,lambda,4.230769230769231
+arrival_rate,Casablanca-Settat,variance_over_mean,1.943
+arrival_rate,Rabat-Salé-Kénitra,variance_over_mean,1.464
+arrival_rate,Marrakech-Safi,variance_over_mean,1.381
+arrival_rate,Fès-Meknès,variance_over_mean,1.287
+arrival_rate,Tanger-Tétouan-Al Hoceïma,variance_over_mean,1.518
+duration_ratio,ACT01,lognorm_sigma,0.4300067770490075
+duration_ratio,ACT01,lognorm_scale,0.9231289765433793
+duration_ratio,ACT01,gamma_shape,5.522823667420589
+duration_ratio,ACT01,gamma_gscale,0.18348563363351264
+duration_ratio,ACT02,lognorm_sigma,0.33287123389436135
+duration_ratio,ACT02,lognorm_scale,0.9500395015105103
+duration_ratio,ACT02,gamma_shape,9.239254907955123
+duration_ratio,ACT02,gamma_gscale,0.10865028326387667
+duration_ratio,ACT03,lognorm_sigma,0.6209519535516125
+duration_ratio,ACT03,lognorm_scale,0.8227032016892615
+duration_ratio,ACT03,gamma_shape,2.7469268749159808
+duration_ratio,ACT03,gamma_gscale,0.36323139536789156
+duration_ratio,ACT04,lognorm_sigma,0.47018437342843405
+duration_ratio,ACT04,lognorm_scale,0.9142108831832785
+duration_ratio,ACT04,gamma_shape,4.7234871620162835
+duration_ratio,ACT04,gamma_gscale,0.21595856490755322
+duration_ratio,ACT05,lognorm_sigma,0.5637183102726331
+duration_ratio,ACT05,lognorm_scale,0.8599709861217598
+duration_ratio,ACT05,gamma_shape,3.2651348794934054
+duration_ratio,ACT05,gamma_gscale,0.30935109536741956
+rework_probability,ACT01|Confirmé,p,0.04934687953555878
+rework_probability,ACT01|Junior,p,0.11428571428571428
+rework_probability,ACT01|Senior,p,0.05952380952380952
+rework_probability,ACT02|Confirmé,p,0.03431372549019608
+rework_probability,ACT02|Junior,p,0.050724637681159424
+rework_probability,ACT02|Senior,p,0.0340632603406326
+rework_probability,ACT03|Confirmé,p,0.13325867861142218
+rework_probability,ACT03|Junior,p,0.20576407506702413
+rework_probability,ACT03|Senior,p,0.06995884773662552
+rework_probability,ACT04|Confirmé,p,0.09090909090909091
+rework_probability,ACT04|Junior,p,0.14056939501779359
+rework_probability,ACT04|Senior,p,0.04780876494023904
+rework_probability,ACT05|Confirmé,p,0.1132596685082873
+rework_probability,ACT05|Junior,p,0.13692946058091288
+rework_probability,ACT05|Senior,p,0.06130268199233716
+resources,all,absence_p,0.07362985174079628
+travel,intra,mean_h,0.6316672925272249
+travel,Casablanca-Settat|Fès-Meknès,cross_km,324.6964705882353
+travel,Casablanca-Settat|Marrakech-Safi,cross_km,255.2526315789474
+travel,Casablanca-Settat|Rabat-Salé-Kénitra,cross_km,150.32432432432432
+travel,Casablanca-Settat|Tanger-Tétouan-Al Hoceïma,cross_km,418.69375
+travel,Fès-Meknès|Casablanca-Settat,cross_km,277.90821917808216
+travel,Fès-Meknès|Marrakech-Safi,cross_km,408.574358974359
+travel,Fès-Meknès|Rabat-Salé-Kénitra,cross_km,199.7290476190476
+travel,Fès-Meknès|Tanger-Tétouan-Al Hoceïma,cross_km,283.81666666666666
+travel,Marrakech-Safi|Casablanca-Settat,cross_km,278.71999999999997
+travel,Marrakech-Safi|Fès-Meknès,cross_km,563.1386363636365
+travel,Marrakech-Safi|Rabat-Salé-Kénitra,cross_km,387.1914285714286
+travel,Marrakech-Safi|Tanger-Tétouan-Al Hoceïma,cross_km,658.05
+travel,Rabat-Salé-Kénitra|Casablanca-Settat,cross_km,116.99499999999999
+travel,Rabat-Salé-Kénitra|Fès-Meknès,cross_km,209.45106382978724
+travel,Rabat-Salé-Kénitra|Marrakech-Safi,cross_km,319.42
+travel,Rabat-Salé-Kénitra|Tanger-Tétouan-Al Hoceïma,cross_km,273.9588235294118
+travel,Tanger-Tétouan-Al Hoceïma|Casablanca-Settat,cross_km,392.8125
+travel,Tanger-Tétouan-Al Hoceïma|Fès-Meknès,cross_km,266.58474576271186
+travel,Tanger-Tétouan-Al Hoceïma|Marrakech-Safi,cross_km,592.4454545454545
+travel,Tanger-Tétouan-Al Hoceïma|Rabat-Salé-Kénitra,cross_km,284.55172413793105
+sla,0|P1,workdays,1.0
+sla,0|P2,workdays,2.0
+sla,0|P3,workdays,4.0
+sla,0|P4,workdays,8.0
+sla,1|P1,workdays,1.0
+sla,1|P2,workdays,4.0
+sla,1|P3,workdays,8.0
+sla,1|P4,workdays,14.0

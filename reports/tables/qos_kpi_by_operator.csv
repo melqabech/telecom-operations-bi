@@ -1,0 +1,6 @@
+operator_label,technology,n,dl_median,delay_median,no_service
+Opérateur 1,5G NSA,46911,72.215,54.6,0.0017
+Opérateur 1,LTE,27399,17.969,97.5,0.0123
+Opérateur 2,LTE,3609,26.298,326.0,0.0044
+Opérateur 3,LTE,13432,37.8625,103.0,0.0156
+Opérateur 4,LTE,104,0.143,92.0,0.0481

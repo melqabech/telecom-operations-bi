@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/raw/
+data/synthetic/
+data/processed/qos_measurements.csv
+data/processed/simulation/fact_daily_state.csv
+data/processed/simulation/fact_decision.csv
+models/dp_small_model.npz
+*.pbix.bak
+.env

@@ -1,0 +1,51 @@
+site_id,site_name,region,city,site_type,latitude,longitude,complexity,commissioning_year
+S001,CAS-001,Casablanca-Settat,Casablanca,NRO fibre,33.45922,-7.50525,1.117,2022
+S002,SET-002,Casablanca-Settat,Settat,Macro site 4G/5G,33.0442,-7.58512,1.027,2021
+S003,EL -003,Casablanca-Settat,El Jadida,Small cell,33.2869,-8.51483,0.803,2022
+S004,CAS-004,Casablanca-Settat,Casablanca,Small cell,33.68248,-7.63179,0.866,2016
+S005,CAS-005,Casablanca-Settat,Casablanca,Armoire PM fibre,33.5423,-7.50791,0.872,2015
+S006,EL -006,Casablanca-Settat,El Jadida,Macro site 4G/5G,33.28439,-8.4544,0.952,2024
+S007,CAS-007,Casablanca-Settat,Casablanca,NRO fibre,33.61618,-7.45799,1.161,2015
+S008,CAS-008,Casablanca-Settat,Casablanca,NRO fibre,33.63267,-7.61556,1.035,2018
+S009,CAS-009,Casablanca-Settat,Casablanca,Small cell,33.66142,-7.62234,0.933,2013
+S010,CAS-010,Casablanca-Settat,Casablanca,NRO fibre,33.5374,-7.57357,1.255,2008
+S011,CAS-011,Casablanca-Settat,Casablanca,POP / salle technique,33.53802,-7.5218,1.195,2009
+S012,CAS-012,Casablanca-Settat,Casablanca,NRO fibre,33.52986,-7.58556,1.246,2019
+S013,SET-013,Casablanca-Settat,Settat,NRO fibre,32.94978,-7.57536,1.246,2024
+S014,CAS-014,Casablanca-Settat,Casablanca,NRO fibre,33.55006,-7.57396,1.051,2011
+S015,KÉN-015,Rabat-Salé-Kénitra,Kénitra,Macro site 4G/5G,34.2396,-6.49621,1.034,2021
+S016,RAB-016,Rabat-Salé-Kénitra,Rabat,NRO fibre,33.88272,-6.83412,1.187,2010
+S017,RAB-017,Rabat-Salé-Kénitra,Rabat,Macro site 4G/5G,34.07675,-6.81336,1.064,2012
+S018,KÉN-018,Rabat-Salé-Kénitra,Kénitra,Armoire PM fibre,34.27374,-6.48259,0.927,2016
+S019,RAB-019,Rabat-Salé-Kénitra,Rabat,NRO fibre,33.9321,-6.86814,1.058,2008
+S020,RAB-020,Rabat-Salé-Kénitra,Rabat,Macro site 4G/5G,33.93498,-6.83554,1.083,2014
+S021,RAB-021,Rabat-Salé-Kénitra,Rabat,NRO fibre,34.01823,-6.82951,1.132,2010
+S022,RAB-022,Rabat-Salé-Kénitra,Rabat,Macro site 4G/5G,33.99279,-6.97617,0.909,2011
+S023,RAB-023,Rabat-Salé-Kénitra,Rabat,Small cell,33.96348,-6.68119,0.861,2019
+S024,SAL-024,Rabat-Salé-Kénitra,Salé,Macro site 4G/5G,34.08726,-6.83854,1.044,2024
+S025,SAL-025,Rabat-Salé-Kénitra,Salé,Macro site 4G/5G,34.0556,-6.68263,0.916,2011
+S026,SAF-026,Marrakech-Safi,Safi,Small cell,32.34533,-9.24925,0.85,2019
+S027,MAR-027,Marrakech-Safi,Marrakech,Macro site 4G/5G,31.66244,-7.97411,0.941,2022
+S028,MAR-028,Marrakech-Safi,Marrakech,Macro site 4G/5G,31.65123,-7.97644,0.941,2020
+S029,MAR-029,Marrakech-Safi,Marrakech,Macro site 4G/5G,31.64328,-7.97153,1.084,2015
+S030,MAR-030,Marrakech-Safi,Marrakech,NRO fibre,31.60049,-7.95885,1.106,2017
+S031,SAF-031,Marrakech-Safi,Safi,Armoire PM fibre,32.30388,-9.27667,0.966,2017
+S032,MAR-032,Marrakech-Safi,Marrakech,NRO fibre,31.59652,-7.95869,1.214,2017
+S033,MAR-033,Marrakech-Safi,Marrakech,Macro site 4G/5G,31.61616,-7.88362,0.915,2022
+S034,ESS-034,Marrakech-Safi,Essaouira,NRO fibre,31.66527,-9.71124,1.25,2010
+S035,IFR-035,Fès-Meknès,Ifrane,Small cell,33.45317,-5.11744,0.875,2021
+S036,IFR-036,Fès-Meknès,Ifrane,Small cell,33.46321,-5.06,0.935,2011
+S037,MEK-037,Fès-Meknès,Meknès,Macro site 4G/5G,33.78906,-5.66475,0.982,2015
+S038,MEK-038,Fès-Meknès,Meknès,Armoire PM fibre,33.89691,-5.51362,0.987,2020
+S039,FÈS-039,Fès-Meknès,Fès,Macro site 4G/5G,34.01831,-4.94235,1.049,2021
+S040,MEK-040,Fès-Meknès,Meknès,Armoire PM fibre,34.03663,-5.49627,0.812,2016
+S041,MEK-041,Fès-Meknès,Meknès,Macro site 4G/5G,33.83959,-5.52516,0.937,2022
+S042,IFR-042,Fès-Meknès,Ifrane,Macro site 4G/5G,33.54907,-5.10734,0.917,2022
+S043,TAN-043,Tanger-Tétouan-Al Hoceïma,Tanger,Armoire PM fibre,35.75226,-5.94038,0.867,2020
+S044,TAN-044,Tanger-Tétouan-Al Hoceïma,Tanger,Armoire PM fibre,35.77096,-5.87798,0.938,2016
+S045,TAN-045,Tanger-Tétouan-Al Hoceïma,Tanger,POP / salle technique,35.75052,-5.8166,1.352,2021
+S046,TÉT-046,Tanger-Tétouan-Al Hoceïma,Tétouan,Small cell,35.673,-5.39904,0.898,2010
+S047,TAN-047,Tanger-Tétouan-Al Hoceïma,Tanger,Small cell,35.79875,-5.86839,0.815,2013
+S048,TÉT-048,Tanger-Tétouan-Al Hoceïma,Tétouan,Macro site 4G/5G,35.55833,-5.38163,1.088,2015
+S049,TAN-049,Tanger-Tétouan-Al Hoceïma,Tanger,POP / salle technique,35.84152,-5.73235,1.148,2024
+S050,TAN-050,Tanger-Tétouan-Al Hoceïma,Tanger,Armoire PM fibre,35.70097,-5.71329,0.928,2022

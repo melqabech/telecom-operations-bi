@@ -1,0 +1,7 @@
+model,split,n,late_rate,roc_auc,pr_auc,brier
+Logistique régularisée,validation,1759,0.1984,0.8374,0.6385,0.1117
+Logistique régularisée,test,1274,0.1311,0.932,0.604,0.0694
+Random Forest,validation,1759,0.1984,0.8635,0.7125,0.1065
+Random Forest,test,1274,0.1311,0.963,0.8243,0.054
+XGBoost,validation,1759,0.1984,0.8615,0.7273,0.097
+XGBoost,test,1274,0.1311,0.9682,0.8744,0.043

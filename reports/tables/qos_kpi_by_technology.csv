@@ -1,0 +1,3 @@
+technology,measurements,dl_mean,dl_median,ul_mean,ul_median,delay_median,sinr_mean,no_service,delay_mean_excl_outliers
+5G NSA,46911,85.7458,72.215,2.2953,2.366,54.6,9.324,0.0017,100.6244
+LTE,44544,32.9829,23.5255,1.0954,0.607,103.0,7.9856,0.0127,148.9774

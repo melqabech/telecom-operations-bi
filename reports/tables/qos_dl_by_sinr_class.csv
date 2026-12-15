@@ -1,0 +1,9 @@
+technology,sinr_class,size,median
+5G NSA,0-13 dB (moyen),24322,62.9
+5G NSA,13-20 dB (bon),15104,95.603
+5G NSA,< 0 dB (bord de cellule),4803,24.29
+5G NSA,≥ 20 dB (excellent),2682,65.204
+LTE,0-13 dB (moyen),21644,21.996
+LTE,13-20 dB (bon),8582,43.078
+LTE,< 0 dB (bord de cellule),8700,3.44
+LTE,≥ 20 dB (excellent),5618,42.442

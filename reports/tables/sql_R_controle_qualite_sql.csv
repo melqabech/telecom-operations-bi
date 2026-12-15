@@ -1,0 +1,8 @@
+controle,anomalies
+snapshot : backlog fin de période ≠ statut actuel,0
+clôturée sans date de clôture,0
+clôture avant création,0
+durée négative,0
+non clôturée avec date de clôture,0
+technicien inexistant,0
+doublons d'identifiant,0

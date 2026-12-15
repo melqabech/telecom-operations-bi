@@ -1,0 +1,62 @@
+table,measure,folder,format,description
+Fact_Interventions,Total Interventions,1. Volume,"#,0",Nombre d'interventions distinctes (période = date de création)
+Fact_Interventions,Interventions Cloturees,1. Volume,"#,0",Interventions terminées
+Fact_Interventions,Interventions Annulees,1. Volume,"#,0",Interventions annulées
+Fact_Interventions,Taux de Cloture,1. Volume,0.0%,Clôturées / créées hors annulées
+Fact_Interventions,Nouveaux Ordres,1. Volume,"#,0",Interventions créées pendant la période sélectionnée
+Fact_Interventions,Cloturees (date de cloture),1. Volume,"#,0",Interventions clôturées pendant la période (relation inactive sur la date de clôture)
+Fact_Interventions,Backlog Actuel,1. Volume,"#,0",Interventions non clôturées et non annulées à la date d'extraction (ignore le filtre de période)
+Fact_Interventions,Overdue Backlog Actuel,1. Volume,"#,0",Interventions ouvertes dont la date limite est dépassée
+Fact_Interventions,Duree Moyenne Resolution (h),2. Délais,"#,0.0","Création -> clôture, interventions clôturées"
+Fact_Interventions,Temps Moyen Affectation (h),2. Délais,"#,0.0",Création -> affectation
+Fact_Interventions,Temps Moyen Avant Intervention (h),2. Délais,"#,0.0",Affectation -> début
+Fact_Interventions,Duree Moyenne Intervention (h),2. Délais,"#,0.0",Début -> clôture
+Fact_Interventions,Duree Travail Moyenne (h),2. Délais,"#,0.00",Heures de travail réelles
+Fact_Interventions,Retard Moyen (h),2. Délais,"#,0.0",Dépassement moyen de la date limite (clôturées en retard)
+Fact_Interventions,SLA Respectees,3. SLA,"#,0",Clôturées avant ou à la date limite
+Fact_Interventions,SLA Cloturees en Retard,3. SLA,"#,0",Clôturées après la date limite
+Fact_Interventions,SLA Ouvertes en Retard,3. SLA,"#,0","Encore ouvertes, date limite dépassée"
+Fact_Interventions,Taux Respect SLA,3. SLA,0.0%,Respectées / (clôturées + ouvertes échues) ; annulées exclues ; période = date limite
+Fact_Interventions,Interventions en Retard,3. SLA,"#,0",Clôturées en retard + ouvertes échues
+Fact_Interventions,Ecart SLA vs Objectif,3. SLA,+0.0%;-0.0%,Écart à un objectif illustratif de 90 % (hypothèse)
+Fact_Interventions,Rework Rate,4. Qualité,0.0%,Part des interventions clôturées ayant nécessité une reprise
+Fact_Interventions,Taux de Reouverture,4. Qualité,0.0%,Part des interventions qui sont des reprises (réouvertures) d'une intervention clôturée
+Fact_Interventions,Cout Moyen (MAD),4. Qualité,"#,0","Coût moyen par intervention clôturée (main-d'œuvre, trajet, matériel)"
+Fact_Interventions,Cout Total (MAD),4. Qualité,"#,0",Somme des coûts
+Fact_Interventions,Part Renforts Hors Region,4. Qualité,0.0%,Part réalisée par un technicien d'une autre région
+Fact_Interventions,Part Creees Hors Heures,4. Qualité,0.0%,"Créées le soir, la nuit ou le week-end"
+Fact_Backlog_Snapshot,Backlog Fin de Periode,5. Backlog,"#,0",Backlog photographié le dernier jour de la période
+Fact_Backlog_Snapshot,Backlog en Retard Fin de Periode,5. Backlog,"#,0","Backlog en retard, dernier jour"
+Fact_Backlog_Snapshot,Backlog Moyen Quotidien,5. Backlog,"#,0.0",Moyenne des photographies quotidiennes
+Fact_Backlog_Snapshot,Backlog 0-2 j,5. Backlog,"#,0",Ancienneté 0-2 jours (choix de segmentation)
+Fact_Backlog_Snapshot,Backlog 3-7 j,5. Backlog,"#,0",Ancienneté 3-7 jours
+Fact_Backlog_Snapshot,Backlog 8-14 j,5. Backlog,"#,0",Ancienneté 8-14 jours
+Fact_Backlog_Snapshot,Backlog Plus de 14 j,5. Backlog,"#,0",Ancienneté > 14 jours
+Fact_Backlog_Snapshot,Charge par Technicien,5. Backlog,"#,0.0",Backlog de fin de période / techniciens de la (des) région(s) filtrée(s) : seuil d'alerte de charge
+Fact_Technician_Daily,Taux Utilisation,6. Productivité,0.0%,Heures de travail / capacité des jours disponibles
+Fact_Technician_Daily,Heures Supplementaires,6. Productivité,"#,0.0",Heures au-delà de 17 h
+Fact_Technician_Daily,Taux Absence,6. Productivité,0.0%,Jours ouvrés d'absence / jours ouvrés
+Fact_Technician_Daily,Jours Disponibles,6. Productivité,"#,0",Jours ouvrés travaillés
+Fact_Technician_Daily,Interventions par Jour Disponible,6. Productivité,"#,0.00",Productivité normalisée par la disponibilité (à lire avec la difficulté des activités)
+Fact_Episode_Result,Cout Moyen Politique,7. Politiques,"#,0",Coût opérationnel moyen sur 60 jours (épisodes de test)
+Fact_Episode_Result,SLA Compliance by Policy,7. Politiques,0.0%,Taux de respect des échéances simulé
+Fact_Episode_Result,Backlog Moyen Politique,7. Politiques,"#,0.0",Backlog moyen simulé
+Fact_Episode_Result,Overdue Backlog Politique,7. Politiques,"#,0.0",Backlog en retard moyen simulé
+Fact_Episode_Result,Cout Deplacement Politique,7. Politiques,"#,0",Coût de déplacement moyen
+Fact_Episode_Result,Desequilibre de Charge,7. Politiques,0.000,Coefficient de variation de la charge entre techniciens
+Fact_Episode_Result,Improvement vs Baseline,7. Politiques,+0.0%;-0.0%,Réduction relative du coût vs la règle Priorité (règle historique)
+Fact_Episode_Result,Improvement vs Best Baseline,7. Politiques,+0.0%;-0.0%,Réduction vs la meilleure politique de référence
+Fact_Episode_Result,Backlog Reduction vs Baseline,7. Politiques,+0.0%;-0.0%,Réduction relative du backlog moyen vs Priorité
+Fact_Episode_Result,Worst Scenario Cost,7. Politiques,"#,0",Coût moyen du scénario le plus défavorable
+Fact_Episode_Result,CVaR 90 Cout,7. Politiques,"#,0",Moyenne des 10 % d'épisodes les plus coûteux
+Fact_Daily_State,Backlog Simule Moyen,7. Politiques,"#,0.0",Trajectoire de backlog (moyenne des épisodes)
+Fact_Daily_State,Cout Journalier Moyen,7. Politiques,"#,0",Coût moyen par jour simulé
+Fact_QoS,Debit DL Moyen (Mbit/s),8. QoS,"#,0.0",Débit descendant moyen
+Fact_QoS,Debit DL Median (Mbit/s),8. QoS,"#,0.0",Débit descendant médian
+Fact_QoS,Debit UL Moyen (Mbit/s),8. QoS,"#,0.00",Débit montant moyen
+Fact_QoS,Debit UL Median (Mbit/s),8. QoS,"#,0.00",Débit montant médian
+Fact_QoS,Latence Moyenne (ms),8. QoS,"#,0",Ping moyen hors valeurs > 2 s
+Fact_QoS,Latence Mediane (ms),8. QoS,"#,0",Ping médian
+Fact_QoS,SINR Moyen (dB),8. QoS,"#,0.0",Rapport signal / interférence + bruit
+Fact_QoS,Part Sans Service,8. QoS,0.00%,Part des mesures sans service
+Fact_QoS,Mesures,8. QoS,"#,0",Nombre de mesures

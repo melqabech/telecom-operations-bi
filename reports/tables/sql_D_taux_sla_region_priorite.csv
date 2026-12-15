@@ -1,0 +1,21 @@
+region,priority,on_time,due,sla_rate
+Casablanca-Settat,P1,146,232,0.6293
+Casablanca-Settat,P2,675,852,0.7923
+Casablanca-Settat,P3,1017,1029,0.9883
+Casablanca-Settat,P4,447,473,0.9450
+Fès-Meknès,P1,77,139,0.5540
+Fès-Meknès,P2,230,508,0.4528
+Fès-Meknès,P3,525,585,0.8974
+Fès-Meknès,P4,201,204,0.9853
+Marrakech-Safi,P1,116,166,0.6988
+Marrakech-Safi,P2,405,556,0.7284
+Marrakech-Safi,P3,635,656,0.9680
+Marrakech-Safi,P4,276,281,0.9822
+Rabat-Salé-Kénitra,P1,122,183,0.6667
+Rabat-Salé-Kénitra,P2,549,666,0.8243
+Rabat-Salé-Kénitra,P3,782,793,0.9861
+Rabat-Salé-Kénitra,P4,347,354,0.9802
+Tanger-Tétouan-Al Hoceïma,P1,78,122,0.6393
+Tanger-Tétouan-Al Hoceïma,P2,352,457,0.7702
+Tanger-Tétouan-Al Hoceïma,P3,554,569,0.9736
+Tanger-Tétouan-Al Hoceïma,P4,244,250,0.9760

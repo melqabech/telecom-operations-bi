@@ -1,0 +1,27 @@
+{
+  "name": "Telecom Operations",
+  "dataColors": ["#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac", "#008a17", "#6a4ce2", "#ec4647"],
+  "background": "#fff6f3",
+  "foreground": "#33302e",
+  "tableAccent": "#0d7680",
+  "good": "#0d7680",
+  "neutral": "#f2a600",
+  "bad": "#990f3d",
+  "maximum": "#0e3d7e",
+  "center": "#6aabf1",
+  "minimum": "#cce3fd",
+  "textClasses": {
+    "title": {"fontFace": "Segoe UI Semibold", "fontSize": 13, "color": "#33302e"},
+    "label": {"fontFace": "Segoe UI", "fontSize": 10, "color": "#66605c"},
+    "callout": {"fontFace": "Segoe UI Semibold", "fontSize": 28, "color": "#33302e"},
+    "header": {"fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#33302e"}
+  },
+  "visualStyles": {
+    "*": {"*": {
+      "background": [{"color": {"solid": {"color": "#fff6f3"}}, "transparency": 0}],
+      "border": [{"show": false}],
+      "visualHeader": [{"show": true}]
+    }},
+    "page": {"*": {"background": [{"color": {"solid": {"color": "#ffe3dc"}}, "transparency": 0}]}}
+  }
+}

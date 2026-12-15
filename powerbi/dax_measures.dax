@@ -1,0 +1,293 @@
+// =====================================================================
+// Mesures DAX — Telecom Operations Performance & BI (+ extension MDP-ADP)
+// Générées par tools/build_powerbi.py ; identiques à celles du script TMDL.
+// =====================================================================
+
+
+// ---------------- 1. Volume ----------------
+
+// Nombre d'interventions distinctes (période = date de création)  [table : Fact_Interventions ; format : #,0]
+Total Interventions =
+DISTINCTCOUNT(Fact_Interventions[intervention_id])
+
+// Interventions terminées  [table : Fact_Interventions ; format : #,0]
+Interventions Cloturees =
+CALCULATE([Total Interventions], Fact_Interventions[status] = "Clôturée")
+
+// Interventions annulées  [table : Fact_Interventions ; format : #,0]
+Interventions Annulees =
+CALCULATE([Total Interventions], Fact_Interventions[status] = "Annulée")
+
+// Clôturées / créées hors annulées  [table : Fact_Interventions ; format : 0.0%]
+Taux de Cloture =
+DIVIDE([Interventions Cloturees], [Total Interventions] - [Interventions Annulees])
+
+// Interventions créées pendant la période sélectionnée  [table : Fact_Interventions ; format : #,0]
+Nouveaux Ordres =
+[Total Interventions]
+
+// Interventions clôturées pendant la période (relation inactive sur la date de clôture)  [table : Fact_Interventions ; format : #,0]
+Cloturees (date de cloture) =
+CALCULATE([Interventions Cloturees], USERELATIONSHIP(Fact_Interventions[completed_date], Dim_Date[date]))
+
+// Interventions non clôturées et non annulées à la date d'extraction (ignore le filtre de période)  [table : Fact_Interventions ; format : #,0]
+Backlog Actuel =
+CALCULATE([Total Interventions], Fact_Interventions[is_open] = TRUE(), REMOVEFILTERS(Dim_Date))
+
+// Interventions ouvertes dont la date limite est dépassée  [table : Fact_Interventions ; format : #,0]
+Overdue Backlog Actuel =
+CALCULATE([Total Interventions], Fact_Interventions[is_overdue_open] = TRUE(), REMOVEFILTERS(Dim_Date))
+
+
+// ---------------- 2. Délais ----------------
+
+// Création -> clôture, interventions clôturées  [table : Fact_Interventions ; format : #,0.0]
+Duree Moyenne Resolution (h) =
+AVERAGEX(
+    FILTER(Fact_Interventions, Fact_Interventions[status] = "Clôturée" && NOT ISBLANK(Fact_Interventions[completed_at])),
+    DIVIDE(DATEDIFF(Fact_Interventions[created_at], Fact_Interventions[completed_at], MINUTE), 60)
+)
+
+// Création -> affectation  [table : Fact_Interventions ; format : #,0.0]
+Temps Moyen Affectation (h) =
+AVERAGE(Fact_Interventions[assignment_delay_h])
+
+// Affectation -> début  [table : Fact_Interventions ; format : #,0.0]
+Temps Moyen Avant Intervention (h) =
+AVERAGE(Fact_Interventions[wait_before_start_h])
+
+// Début -> clôture  [table : Fact_Interventions ; format : #,0.0]
+Duree Moyenne Intervention (h) =
+CALCULATE(AVERAGE(Fact_Interventions[execution_elapsed_h]), Fact_Interventions[status] = "Clôturée")
+
+// Heures de travail réelles  [table : Fact_Interventions ; format : #,0.00]
+Duree Travail Moyenne (h) =
+CALCULATE(AVERAGE(Fact_Interventions[actual_duration]), Fact_Interventions[status] = "Clôturée")
+
+// Dépassement moyen de la date limite (clôturées en retard)  [table : Fact_Interventions ; format : #,0.0]
+Retard Moyen (h) =
+CALCULATE(AVERAGE(Fact_Interventions[lateness_h]), Fact_Interventions[sla_status] = "Clôturée en retard")
+
+
+// ---------------- 3. SLA ----------------
+
+// Clôturées avant ou à la date limite  [table : Fact_Interventions ; format : #,0]
+SLA Respectees =
+CALCULATE(COUNTROWS(Fact_Interventions), Fact_Interventions[sla_status] = "Clôturée dans les délais", USERELATIONSHIP(Fact_Interventions[deadline_date], Dim_Date[date]))
+
+// Clôturées après la date limite  [table : Fact_Interventions ; format : #,0]
+SLA Cloturees en Retard =
+CALCULATE(COUNTROWS(Fact_Interventions), Fact_Interventions[sla_status] = "Clôturée en retard", USERELATIONSHIP(Fact_Interventions[deadline_date], Dim_Date[date]))
+
+// Encore ouvertes, date limite dépassée  [table : Fact_Interventions ; format : #,0]
+SLA Ouvertes en Retard =
+CALCULATE(COUNTROWS(Fact_Interventions), Fact_Interventions[sla_status] = "Ouverte en retard", USERELATIONSHIP(Fact_Interventions[deadline_date], Dim_Date[date]))
+
+// Respectées / (clôturées + ouvertes échues) ; annulées exclues ; période = date limite  [table : Fact_Interventions ; format : 0.0%]
+Taux Respect SLA =
+VAR ok = [SLA Respectees]
+VAR due = ok + [SLA Cloturees en Retard] + [SLA Ouvertes en Retard]
+RETURN DIVIDE(ok, due)
+
+// Clôturées en retard + ouvertes échues  [table : Fact_Interventions ; format : #,0]
+Interventions en Retard =
+[SLA Cloturees en Retard] + [SLA Ouvertes en Retard]
+
+// Écart à un objectif illustratif de 90 % (hypothèse)  [table : Fact_Interventions ; format : +0.0%;-0.0%]
+Ecart SLA vs Objectif =
+[Taux Respect SLA] - 0.90
+
+
+// ---------------- 4. Qualité ----------------
+
+// Part des interventions clôturées ayant nécessité une reprise  [table : Fact_Interventions ; format : 0.0%]
+Rework Rate =
+DIVIDE(CALCULATE(COUNTROWS(Fact_Interventions), Fact_Interventions[rework_flag] = TRUE(), Fact_Interventions[status] = "Clôturée"), [Interventions Cloturees])
+
+// Part des interventions qui sont des reprises (réouvertures) d'une intervention clôturée  [table : Fact_Interventions ; format : 0.0%]
+Taux de Reouverture =
+DIVIDE(CALCULATE(COUNTROWS(Fact_Interventions), Fact_Interventions[is_rework] = TRUE()), [Total Interventions])
+
+// Coût moyen par intervention clôturée (main-d'œuvre, trajet, matériel)  [table : Fact_Interventions ; format : #,0]
+Cout Moyen (MAD) =
+CALCULATE(AVERAGE(Fact_Interventions[cost]), Fact_Interventions[status] = "Clôturée")
+
+// Somme des coûts  [table : Fact_Interventions ; format : #,0]
+Cout Total (MAD) =
+SUM(Fact_Interventions[cost])
+
+// Part réalisée par un technicien d'une autre région  [table : Fact_Interventions ; format : 0.0%]
+Part Renforts Hors Region =
+DIVIDE(CALCULATE(COUNTROWS(Fact_Interventions), Fact_Interventions[cross_region] = TRUE(), Fact_Interventions[status] = "Clôturée"), [Interventions Cloturees])
+
+// Créées le soir, la nuit ou le week-end  [table : Fact_Interventions ; format : 0.0%]
+Part Creees Hors Heures =
+DIVIDE(CALCULATE(COUNTROWS(Fact_Interventions), Fact_Interventions[created_out_of_hours] = TRUE()), [Total Interventions])
+
+
+// ---------------- 5. Backlog ----------------
+
+// Backlog photographié le dernier jour de la période  [table : Fact_Backlog_Snapshot ; format : #,0]
+Backlog Fin de Periode =
+VAR d = LASTNONBLANK(Dim_Date[date], CALCULATE(SUM(Fact_Backlog_Snapshot[open_interventions])))
+RETURN CALCULATE(SUM(Fact_Backlog_Snapshot[open_interventions]), d)
+
+// Backlog en retard, dernier jour  [table : Fact_Backlog_Snapshot ; format : #,0]
+Backlog en Retard Fin de Periode =
+VAR d = LASTNONBLANK(Dim_Date[date], CALCULATE(SUM(Fact_Backlog_Snapshot[open_interventions])))
+RETURN CALCULATE(SUM(Fact_Backlog_Snapshot[overdue_interventions]), d)
+
+// Moyenne des photographies quotidiennes  [table : Fact_Backlog_Snapshot ; format : #,0.0]
+Backlog Moyen Quotidien =
+AVERAGEX(VALUES(Dim_Date[date]), CALCULATE(SUM(Fact_Backlog_Snapshot[open_interventions])))
+
+// Ancienneté 0-2 jours (choix de segmentation)  [table : Fact_Backlog_Snapshot ; format : #,0]
+Backlog 0-2 j =
+VAR d = LASTNONBLANK(Dim_Date[date], CALCULATE(SUM(Fact_Backlog_Snapshot[open_interventions])))
+RETURN CALCULATE(SUM(Fact_Backlog_Snapshot[age_0_2]), d)
+
+// Ancienneté 3-7 jours  [table : Fact_Backlog_Snapshot ; format : #,0]
+Backlog 3-7 j =
+VAR d = LASTNONBLANK(Dim_Date[date], CALCULATE(SUM(Fact_Backlog_Snapshot[open_interventions])))
+RETURN CALCULATE(SUM(Fact_Backlog_Snapshot[age_3_7]), d)
+
+// Ancienneté 8-14 jours  [table : Fact_Backlog_Snapshot ; format : #,0]
+Backlog 8-14 j =
+VAR d = LASTNONBLANK(Dim_Date[date], CALCULATE(SUM(Fact_Backlog_Snapshot[open_interventions])))
+RETURN CALCULATE(SUM(Fact_Backlog_Snapshot[age_8_14]), d)
+
+// Ancienneté > 14 jours  [table : Fact_Backlog_Snapshot ; format : #,0]
+Backlog Plus de 14 j =
+VAR d = LASTNONBLANK(Dim_Date[date], CALCULATE(SUM(Fact_Backlog_Snapshot[open_interventions])))
+RETURN CALCULATE(SUM(Fact_Backlog_Snapshot[age_15_plus]), d)
+
+// Backlog de fin de période / techniciens de la (des) région(s) filtrée(s) : seuil d'alerte de charge  [table : Fact_Backlog_Snapshot ; format : #,0.0]
+Charge par Technicien =
+VAR nTech = CALCULATE(COUNTROWS(Dim_Technician), TREATAS(VALUES(Dim_Site[region]), Dim_Technician[region]))
+RETURN DIVIDE([Backlog Fin de Periode], nTech)
+
+
+// ---------------- 6. Productivité ----------------
+
+// Heures de travail / capacité des jours disponibles  [table : Fact_Technician_Daily ; format : 0.0%]
+Taux Utilisation =
+DIVIDE(SUM(Fact_Technician_Daily[work_h]), SUM(Fact_Technician_Daily[capacity_h]))
+
+// Heures au-delà de 17 h  [table : Fact_Technician_Daily ; format : #,0.0]
+Heures Supplementaires =
+SUM(Fact_Technician_Daily[overtime_h])
+
+// Jours ouvrés d'absence / jours ouvrés  [table : Fact_Technician_Daily ; format : 0.0%]
+Taux Absence =
+1 - AVERAGE(Fact_Technician_Daily[available])
+
+// Jours ouvrés travaillés  [table : Fact_Technician_Daily ; format : #,0]
+Jours Disponibles =
+SUM(Fact_Technician_Daily[available])
+
+// Productivité normalisée par la disponibilité (à lire avec la difficulté des activités)  [table : Fact_Technician_Daily ; format : #,0.00]
+Interventions par Jour Disponible =
+DIVIDE([Interventions Cloturees], [Jours Disponibles])
+
+
+// ---------------- 7. Politiques ----------------
+
+// Coût opérationnel moyen sur 60 jours (épisodes de test)  [table : Fact_Episode_Result ; format : #,0]
+Cout Moyen Politique =
+AVERAGE(Fact_Episode_Result[total_cost])
+
+// Taux de respect des échéances simulé  [table : Fact_Episode_Result ; format : 0.0%]
+SLA Compliance by Policy =
+AVERAGE(Fact_Episode_Result[sla_compliance])
+
+// Backlog moyen simulé  [table : Fact_Episode_Result ; format : #,0.0]
+Backlog Moyen Politique =
+AVERAGE(Fact_Episode_Result[avg_backlog])
+
+// Backlog en retard moyen simulé  [table : Fact_Episode_Result ; format : #,0.0]
+Overdue Backlog Politique =
+AVERAGE(Fact_Episode_Result[avg_overdue_backlog])
+
+// Coût de déplacement moyen  [table : Fact_Episode_Result ; format : #,0]
+Cout Deplacement Politique =
+AVERAGE(Fact_Episode_Result[travel_cost])
+
+// Coefficient de variation de la charge entre techniciens  [table : Fact_Episode_Result ; format : 0.000]
+Desequilibre de Charge =
+AVERAGE(Fact_Episode_Result[workload_imbalance])
+
+// Réduction relative du coût vs la règle Priorité (règle historique)  [table : Fact_Episode_Result ; format : +0.0%;-0.0%]
+Improvement vs Baseline =
+VAR base = CALCULATE([Cout Moyen Politique], REMOVEFILTERS(Dim_Policy), Dim_Policy[policy_id] = "P3_PRIORITY")
+RETURN DIVIDE(base - [Cout Moyen Politique], base)
+
+// Réduction vs la meilleure politique de référence  [table : Fact_Episode_Result ; format : +0.0%;-0.0%]
+Improvement vs Best Baseline =
+VAR best =
+    MINX(
+        FILTER(ALL(Dim_Policy[policy_id]), Dim_Policy[policy_id] <> "P5_ADP"),
+        CALCULATE([Cout Moyen Politique])
+    )
+RETURN DIVIDE(best - [Cout Moyen Politique], best)
+
+// Réduction relative du backlog moyen vs Priorité  [table : Fact_Episode_Result ; format : +0.0%;-0.0%]
+Backlog Reduction vs Baseline =
+VAR base = CALCULATE([Backlog Moyen Politique], REMOVEFILTERS(Dim_Policy), Dim_Policy[policy_id] = "P3_PRIORITY")
+RETURN DIVIDE(base - [Backlog Moyen Politique], base)
+
+// Coût moyen du scénario le plus défavorable  [table : Fact_Episode_Result ; format : #,0]
+Worst Scenario Cost =
+MAXX(VALUES(Dim_Scenario[scenario_id]), [Cout Moyen Politique])
+
+// Moyenne des 10 % d'épisodes les plus coûteux  [table : Fact_Episode_Result ; format : #,0]
+CVaR 90 Cout =
+VAR n = COUNTROWS(Fact_Episode_Result)
+VAR k = MAX(1, ROUNDUP(n * 0.1, 0))
+RETURN AVERAGEX(TOPN(k, Fact_Episode_Result, Fact_Episode_Result[total_cost], DESC), Fact_Episode_Result[total_cost])
+
+// Trajectoire de backlog (moyenne des épisodes)  [table : Fact_Daily_State ; format : #,0.0]
+Backlog Simule Moyen =
+AVERAGE(Fact_Daily_State[backlog])
+
+// Coût moyen par jour simulé  [table : Fact_Daily_State ; format : #,0]
+Cout Journalier Moyen =
+AVERAGE(Fact_Daily_State[cost_total])
+
+
+// ---------------- 8. QoS ----------------
+
+// Débit descendant moyen  [table : Fact_QoS ; format : #,0.0]
+Debit DL Moyen (Mbit/s) =
+AVERAGE(Fact_QoS[dl_mbps])
+
+// Débit descendant médian  [table : Fact_QoS ; format : #,0.0]
+Debit DL Median (Mbit/s) =
+MEDIAN(Fact_QoS[dl_mbps])
+
+// Débit montant moyen  [table : Fact_QoS ; format : #,0.00]
+Debit UL Moyen (Mbit/s) =
+AVERAGE(Fact_QoS[ul_mbps])
+
+// Débit montant médian  [table : Fact_QoS ; format : #,0.00]
+Debit UL Median (Mbit/s) =
+MEDIAN(Fact_QoS[ul_mbps])
+
+// Ping moyen hors valeurs > 2 s  [table : Fact_QoS ; format : #,0]
+Latence Moyenne (ms) =
+CALCULATE(AVERAGE(Fact_QoS[delay_ms]), Fact_QoS[delay_outlier] = FALSE())
+
+// Ping médian  [table : Fact_QoS ; format : #,0]
+Latence Mediane (ms) =
+MEDIAN(Fact_QoS[delay_ms])
+
+// Rapport signal / interférence + bruit  [table : Fact_QoS ; format : #,0.0]
+SINR Moyen (dB) =
+AVERAGE(Fact_QoS[sinr])
+
+// Part des mesures sans service  [table : Fact_QoS ; format : 0.00%]
+Part Sans Service =
+DIVIDE(CALCULATE(COUNTROWS(Fact_QoS), Fact_QoS[no_service] = TRUE()), COUNTROWS(Fact_QoS))
+
+// Nombre de mesures  [table : Fact_QoS ; format : #,0]
+Mesures =
+COUNTROWS(Fact_QoS)

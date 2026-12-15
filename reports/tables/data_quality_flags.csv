@@ -1,0 +1,8 @@
+dq_flags,rows
+cost_missing,46
+completed_at_imputed,37
+dates_swapped,28
+status_set_closed_from_timestamp,28
+technician_unknown,18
+duration_sign_fixed,18
+future_completed_at_removed,18

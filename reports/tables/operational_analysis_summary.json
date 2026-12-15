@@ -1,0 +1,281 @@
+{
+ "logit": {
+  "A_info_creation": {
+   "n": 9075,
+   "pseudo_r2": 0.3189,
+   "aic": 5110.9
+  },
+  "B_diagnostic_avec_delai_affectation": {
+   "n": 9074,
+   "pseudo_r2": 0.5384,
+   "aic": 3477.2
+  }
+ },
+ "predictive": [
+  {
+   "model": "Logistique régularisée",
+   "split": "validation",
+   "n": 1759,
+   "late_rate": 0.1984,
+   "roc_auc": 0.8374,
+   "pr_auc": 0.6385,
+   "brier": 0.1117
+  },
+  {
+   "model": "Logistique régularisée",
+   "split": "test",
+   "n": 1274,
+   "late_rate": 0.1311,
+   "roc_auc": 0.932,
+   "pr_auc": 0.604,
+   "brier": 0.0694
+  },
+  {
+   "model": "Random Forest",
+   "split": "validation",
+   "n": 1759,
+   "late_rate": 0.1984,
+   "roc_auc": 0.8635,
+   "pr_auc": 0.7125,
+   "brier": 0.1065
+  },
+  {
+   "model": "Random Forest",
+   "split": "test",
+   "n": 1274,
+   "late_rate": 0.1311,
+   "roc_auc": 0.963,
+   "pr_auc": 0.8243,
+   "brier": 0.054
+  },
+  {
+   "model": "XGBoost",
+   "split": "validation",
+   "n": 1759,
+   "late_rate": 0.1984,
+   "roc_auc": 0.8615,
+   "pr_auc": 0.7273,
+   "brier": 0.097
+  },
+  {
+   "model": "XGBoost",
+   "split": "test",
+   "n": 1274,
+   "late_rate": 0.1311,
+   "roc_auc": 0.9682,
+   "pr_auc": 0.8744,
+   "brier": 0.043
+  }
+ ],
+ "predictive_meta": {
+  "logit_choice": {
+   "penalty": "l2",
+   "alpha": 0.01
+  },
+  "xgb_choice": {
+   "max_depth": 4,
+   "learning_rate": 0.03
+  },
+  "split": {
+   "train": "déc. 2025 - juil. 2026",
+   "valid": "août - sept. 2026",
+   "test": "oct. - nov. 2026"
+  },
+  "n": {
+   "train": 6042,
+   "valid": 1759,
+   "test": 1274
+  }
+ },
+ "permutation_importance": [
+  {
+   "feature": "created_dow",
+   "importance": 0.4841,
+   "std": 0.0169
+  },
+  {
+   "feature": "sla_hours",
+   "importance": 0.4303,
+   "std": 0.0157
+  },
+  {
+   "feature": "created_hour",
+   "importance": 0.1326,
+   "std": 0.013
+  },
+  {
+   "feature": "activity_id",
+   "importance": 0.0605,
+   "std": 0.0081
+  },
+  {
+   "feature": "region",
+   "importance": 0.047,
+   "std": 0.0092
+  },
+  {
+   "feature": "priority",
+   "importance": 0.0306,
+   "std": 0.0059
+  }
+ ],
+ "tables": {
+  "sla_region_priority": {
+   "P1": {
+    "Casablanca-Settat": 0.6293,
+    "Fès-Meknès": 0.554,
+    "Marrakech-Safi": 0.6988,
+    "Rabat-Salé-Kénitra": 0.6667,
+    "Tanger-Tétouan-Al Hoceïma": 0.6393
+   },
+   "P2": {
+    "Casablanca-Settat": 0.7923,
+    "Fès-Meknès": 0.4528,
+    "Marrakech-Safi": 0.7284,
+    "Rabat-Salé-Kénitra": 0.8243,
+    "Tanger-Tétouan-Al Hoceïma": 0.7702
+   },
+   "P3": {
+    "Casablanca-Settat": 0.9883,
+    "Fès-Meknès": 0.8974,
+    "Marrakech-Safi": 0.968,
+    "Rabat-Salé-Kénitra": 0.9861,
+    "Tanger-Tétouan-Al Hoceïma": 0.9736
+   },
+   "P4": {
+    "Casablanca-Settat": 0.945,
+    "Fès-Meknès": 0.9853,
+    "Marrakech-Safi": 0.9822,
+    "Rabat-Salé-Kénitra": 0.9802,
+    "Tanger-Tétouan-Al Hoceïma": 0.976
+   }
+  },
+  "delay_decomposition": {
+   "assignment_delay_h": {
+    "Réparation ou remplacement d'équipements": 23.8,
+    "Maintenance corrective": 32.4,
+    "Maintenance préventive": 114.3,
+    "Installation d'équipements": 122.1,
+    "Déploiement de fibre optique": 139.0
+   },
+   "wait_before_start_h": {
+    "Réparation ou remplacement d'équipements": 6.3,
+    "Maintenance corrective": 6.6,
+    "Maintenance préventive": 6.2,
+    "Installation d'équipements": 9.2,
+    "Déploiement de fibre optique": 8.9
+   },
+   "execution_elapsed_h": {
+    "Réparation ou remplacement d'équipements": 8.6,
+    "Maintenance corrective": 6.9,
+    "Maintenance préventive": 4.2,
+    "Installation d'équipements": 11.1,
+    "Déploiement de fibre optique": 21.5
+   }
+  },
+  "p1_window": {
+   "sla": {
+    "Week-end": 0.0971,
+    "Soir / nuit en semaine": 0.7759,
+    "Jour ouvré 8 h-17 h": 0.7899
+   },
+   "n": {
+    "Week-end": 175,
+    "Soir / nuit en semaine": 290,
+    "Jour ouvré 8 h-17 h": 376
+   }
+  },
+  "demand_per_skilled_tech": {
+   "Fibre": {
+    "Casablanca-Settat": 256.0,
+    "Fès-Meknès": 44.0,
+    "Marrakech-Safi": 168.0,
+    "Rabat-Salé-Kénitra": 260.0,
+    "Tanger-Tétouan-Al Hoceïma": 180.0
+   },
+   "Radio": {
+    "Casablanca-Settat": 211.0,
+    "Fès-Meknès": 866.0,
+    "Marrakech-Safi": 319.0,
+    "Rabat-Salé-Kénitra": 362.0,
+    "Tanger-Tétouan-Al Hoceïma": 374.0
+   },
+   "Transmission": {
+    "Casablanca-Settat": 201.0,
+    "Fès-Meknès": 63.0,
+    "Marrakech-Safi": 283.0,
+    "Rabat-Salé-Kénitra": 151.0,
+    "Tanger-Tétouan-Al Hoceïma": 243.0
+   },
+   "Énergie": {
+    "Casablanca-Settat": 122.0,
+    "Fès-Meknès": 264.0,
+    "Marrakech-Safi": 103.0,
+    "Rabat-Salé-Kénitra": 99.0,
+    "Tanger-Tétouan-Al Hoceïma": 132.0
+   }
+  },
+  "rework_activity_level": {
+   "Junior": {
+    "Déploiement de fibre optique": 0.1406,
+    "Installation d'équipements": 0.1143,
+    "Maintenance corrective": 0.2058,
+    "Maintenance préventive": 0.0507,
+    "Réparation ou remplacement d'équipements": 0.1369
+   },
+   "Confirmé": {
+    "Déploiement de fibre optique": 0.0909,
+    "Installation d'équipements": 0.0493,
+    "Maintenance corrective": 0.1333,
+    "Maintenance préventive": 0.0343,
+    "Réparation ou remplacement d'équipements": 0.1133
+   },
+   "Senior": {
+    "Déploiement de fibre optique": 0.0478,
+    "Installation d'équipements": 0.0595,
+    "Maintenance corrective": 0.07,
+    "Maintenance préventive": 0.0341,
+    "Réparation ou remplacement d'équipements": 0.0613
+   }
+  },
+  "late_by_workload_quintile": {
+   "Q1": 0.1097,
+   "Q2": 0.1373,
+   "Q3": 0.1527,
+   "Q4": 0.145,
+   "Q5": 0.1676
+  }
+ },
+ "recommendations": [
+  {
+   "indicateur": "SLA par région × priorité",
+   "constat": "Fès-Meknès : SLA P2 = 45% contre 78% en moyenne ailleurs",
+   "analyse": "Un seul technicien Radio pour 866 interventions Radio/an ; 30% des interventions de la région sont faites par des renforts d'autres régions",
+   "recommandation": "Former un technicien Transmission local à la compétence Radio ou recruter un profil Radio ; le gain est testé dans le simulateur (scénario « renfort Radio Fès »)"
+  },
+  {
+   "indicateur": "SLA P1 selon le moment de création",
+   "constat": "P1 créées le week-end : SLA = 10% contre 79% en journée",
+   "analyse": "Aucune capacité le week-end dans l'organisation simulée : les incidents critiques attendent le lundi",
+   "recommandation": "Mettre en place une astreinte P1 le week-end (1 technicien Radio par grande zone), à arbitrer entre son coût et les pénalités SLA évitées"
+  },
+  {
+   "indicateur": "Taux de reprise",
+   "constat": "Maintenance corrective : 21% de reprises chez les juniors contre 7% chez les seniors",
+   "analyse": "L'écart par niveau est présent sur toutes les activités, surtout la fibre et le correctif",
+   "recommandation": "Binômage junior / senior sur le correctif et la fibre, check-list de recette avant clôture"
+  },
+  {
+   "indicateur": "Retard selon la charge régionale",
+   "constat": "Taux de retard 11.0% au quintile de charge le plus bas contre 16.8% au plus haut",
+   "analyse": "Le délai d'affectation augmente avec la charge ; c'est l'étape qui pèse le plus dans le délai total",
+   "recommandation": "Piloter un seuil d'alerte de charge par région (backlog / technicien) et déclencher les renforts inter-régions avant 72 h d'attente"
+  },
+  {
+   "indicateur": "Décomposition du délai",
+   "constat": "Pour le correctif et les réparations, l'attente avant affectation est la première composante du délai",
+   "analyse": "L'exécution elle-même représente moins d'un quart du délai total des interventions réactives",
+   "recommandation": "Agir sur l'ordonnancement (règle d'affectation) plutôt que sur la durée d'intervention ; c'est l'objet de l'extension MDP–ADP"
+  }
+ ]
+}

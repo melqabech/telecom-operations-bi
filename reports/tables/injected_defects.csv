@@ -1,0 +1,13 @@
+,n_injected
+closed_missing_completed_at,37
+completed_before_created,28
+unknown_technician,18
+negative_duration,18
+stale_status_with_completed_at,28
+open_with_future_completed_at,18
+missing_cost,46
+status_spelling_variants,277
+exact_duplicates,93
+outdated_versions,28
+created_in_future,4
+site_region_spelling,6

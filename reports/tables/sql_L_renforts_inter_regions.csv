@@ -1,0 +1,21 @@
+site_region,technician_region,interventions,avg_travel_km,avg_cost_mad,avg_assignment_delay_h
+Fès-Meknès,Rabat-Salé-Kénitra,210,199.7,3644,121.5
+Fès-Meknès,Casablanca-Settat,146,277.9,4342,135.9
+Casablanca-Settat,Fès-Meknès,85,324.7,6477,176.4
+Marrakech-Safi,Casablanca-Settat,80,278.7,5512,151.2
+Casablanca-Settat,Rabat-Salé-Kénitra,74,150.3,5144,161.1
+Rabat-Salé-Kénitra,Casablanca-Settat,60,117.0,4701,167.7
+Tanger-Tétouan-Al Hoceïma,Fès-Meknès,59,266.6,5967,163.5
+Rabat-Salé-Kénitra,Fès-Meknès,47,209.5,5246,164.7
+Marrakech-Safi,Fès-Meknès,44,563.1,8785,152.4
+Fès-Meknès,Marrakech-Safi,39,408.6,5026,145.7
+Casablanca-Settat,Marrakech-Safi,38,255.3,4913,159.4
+Fès-Meknès,Tanger-Tétouan-Al Hoceïma,36,283.8,4057,130.1
+Marrakech-Safi,Rabat-Salé-Kénitra,35,387.2,7186,142.5
+Tanger-Tétouan-Al Hoceïma,Rabat-Salé-Kénitra,29,284.6,5465,165.5
+Tanger-Tétouan-Al Hoceïma,Casablanca-Settat,24,392.8,5806,173.1
+Rabat-Salé-Kénitra,Tanger-Tétouan-Al Hoceïma,17,274.0,5540,147.6
+Casablanca-Settat,Tanger-Tétouan-Al Hoceïma,16,418.7,6837,211.1
+Tanger-Tétouan-Al Hoceïma,Marrakech-Safi,11,592.4,6863,189.8
+Marrakech-Safi,Tanger-Tétouan-Al Hoceïma,8,658.1,8325,166.5
+Rabat-Salé-Kénitra,Marrakech-Safi,5,319.4,5214,180.8

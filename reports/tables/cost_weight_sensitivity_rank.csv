@@ -1,0 +1,4 @@
+weights,P1_FCFS,P2_EDD,P3_PRIORITY,P4_MYOPIC,P5_ADP
+deplacements_x2,5.0,3.0,2.0,4.0,1.0
+retards_x0.5,5.0,4.0,2.0,3.0,1.0
+retards_x2,5.0,3.0,2.0,4.0,1.0
