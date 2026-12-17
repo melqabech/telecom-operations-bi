@@ -4,16 +4,15 @@
 
 Ce guide explique comment reconstruire le modèle et les pages à partir des scripts, par exemple pour passer à la source PostgreSQL.
 
-Le modèle sémantique est fourni au format **TMDL** (Tabular Model Definition Language), que Power BI Desktop sait appliquer directement. Les versions `_v2` corrigent l'écriture des expressions DAX sur plusieurs lignes (blocs entre triples apostrophes inverses) : ce sont celles à coller dans la vue TMDL.
+Le modèle sémantique est fourni au format **TMDL** (Tabular Model Definition Language), que Power BI Desktop sait appliquer directement. Les expressions DAX sur plusieurs lignes y sont écrites entre triples apostrophes inverses, comme l'exige la vue TMDL. Les deux scripts sont régénérés par `tools/build_powerbi.py`.
 
 Un aperçu fidèle des 5 pages, avec les mêmes indicateurs et des filtres, est disponible dans `dashboard/telecom_bi_dashboard.html`. Il sert de maquette.
 
 | Fichier | Rôle |
 |---|---|
 | `Telecom_Operations.pbix` | **Rapport Power BI terminé** (5 pages, source CSV) |
-| `semantic_model_csv_v2.tmdl`, `semantic_model_postgresql_v2.tmdl` | Versions corrigées des scripts TMDL, à utiliser dans la vue TMDL |
-| `semantic_model_postgresql.tmdl` | Modèle complet (16 tables, 20 relations, 61 mesures) alimenté par PostgreSQL |
-| `semantic_model_csv.tmdl` | Même modèle alimenté par les CSV de `data/processed/` (aucune base nécessaire) |
+| `semantic_model_postgresql_v2.tmdl` | Modèle complet (16 tables, 20 relations, 61 mesures) alimenté par PostgreSQL |
+| `semantic_model_csv_v2.tmdl` | Même modèle alimenté par les CSV de `data/processed/` (aucune base nécessaire) ; c'est celui du .pbix |
 | `power_query/*.pq` | Requêtes M de chaque table (versions PostgreSQL et `_csv`), lisibles séparément |
 | `dax_measures.dax` | Les 61 mesures DAX, commentées, regroupées par dossier |
 | `measures_catalog.csv` | Catalogue des mesures : table, nom, dossier, format, définition métier |

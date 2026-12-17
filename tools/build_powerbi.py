@@ -3,7 +3,7 @@ requêtes Power Query (M) et fichier de mesures DAX documenté.
 
 Usage : python -m tools.build_powerbi   (depuis la racine du projet)
 
-Le script TMDL produit (``powerbi/semantic_model_postgresql.tmdl``) se colle dans la
+Le script TMDL produit (``powerbi/semantic_model_postgresql_v2.tmdl``) se colle dans la
 vue TMDL de Power BI Desktop (onglet « Vue TMDL », bouton « Appliquer ») pour créer
 d'un coup les tables, colonnes, relations (dont les relations inactives des rôles de date)
 et toutes les mesures. Les pages du rapport se construisent ensuite selon BUILD_GUIDE.md.
@@ -389,8 +389,13 @@ def tmdl(schema, source="postgres"):
                 continue
             out.append(f"{T*2}/// {desc}")
             if "\n" in expr:
-                out.append(f"{T*2}measure {_q(name)} =")
-                out += [f"{T*4}{line}" for line in expr.split("\n")]
+                # expression multi-lignes : bloc entre triples apostrophes inverses (syntaxe TMDL),
+                # indentation par tabulations (Power BI refuse le mélange espaces / tabulations)
+                out.append(f"{T*2}measure {_q(name)} = ```")
+                for line in expr.split("\n"):
+                    n = len(line) - len(line.lstrip(" "))
+                    out.append(f"{T*4}{T * (n // 4)}{line.lstrip(' ')}")
+                out.append(f"{T*4}```")
             else:
                 out.append(f"{T*2}measure {_q(name)} = {expr}")
             out.append(f"{T*3}formatString: {fmt}")
@@ -431,8 +436,8 @@ def dax_file():
 
 def main():
     schema = _schema()
-    (PB / "semantic_model_postgresql.tmdl").write_text(tmdl(schema, "postgres"), encoding="utf-8")
-    (PB / "semantic_model_csv.tmdl").write_text(tmdl(schema, "csv"), encoding="utf-8")
+    (PB / "semantic_model_postgresql_v2.tmdl").write_text(tmdl(schema, "postgres"), encoding="utf-8")
+    (PB / "semantic_model_csv_v2.tmdl").write_text(tmdl(schema, "csv"), encoding="utf-8")
     (PB / "dax_measures.dax").write_text(dax_file(), encoding="utf-8")
     for t, cols in schema.items():
         (PQ / f"{t}.pq").write_text(m_postgres(t, cols), encoding="utf-8")
