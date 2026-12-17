@@ -32,6 +32,7 @@ STEPS = [
     ("analysis", "src.operational_analysis", "Analyse des retards, modèles, recommandations", False),
     ("qos_analysis", "src.qos.qos_analysis", "Analyse QoS 5G / LTE", False),
     ("powerbi", "tools.build_powerbi", "Kit Power BI (TMDL, Power Query, DAX)", False),
+    ("dashboard", "tools.build_dashboard", "Aperçu web du tableau de bord (dashboard/telecom_bi_dashboard.html)", False),
     ("notebooks", "tools.build_notebooks", "Notebooks 01-05 (construits et exécutés)", False),
     ("reports", "tools.build_reports", "Rapports PDF (pandoc + Chrome headless)", False),
     ("presentation", "tools.build_presentation", "Présentation PDF", False),

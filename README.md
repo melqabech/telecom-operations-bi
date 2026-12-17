@@ -32,6 +32,7 @@ src/database_loader.py ─► PostgreSQL : staging, core, analytics (11 vues), q
 src/sql_analysis.py ────► 18 requêtes analytiques (sql/analytical_queries.sql)
 src/operational_analysis.py ► logit, RF/XGBoost, importance, recommandations
 tools/build_powerbi.py ─► modèle TMDL, Power Query, 61 mesures DAX
+tools/build_dashboard.py ► aperçu web interactif des 5 pages (dashboard/telecom_bi_dashboard.html)
 ```
 
 ```
@@ -57,7 +58,7 @@ pip install -r requirements.txt
 createdb telecom_operations_db
 export TOB_PG_DSN="postgresql://postgres:motdepasse@localhost:5432/telecom_operations_db"
 
-python run_pipeline.py --list        # les 16 étapes
+python run_pipeline.py --list        # les 17 étapes
 python run_pipeline.py               # tout ; adp et policies sont les étapes longues (dizaines de minutes sur 4 CPU)
 python run_pipeline.py --skip-db     # sans PostgreSQL
 python run_pipeline.py --from analysis   # reprendre à une étape
