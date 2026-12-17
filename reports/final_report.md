@@ -172,7 +172,7 @@ Ce rapport reste une association observée sur des trajets particuliers, pas un 
 
 - **Modèle.** Schéma en étoile de 16 tables et 20 relations, avec trois dates de rôle (création, clôture, échéance) gérées par `USERELATIONSHIP`. Le kit contient 61 mesures DAX documentées (`powerbi/measures_catalog.csv`) et des requêtes Power Query, en version PostgreSQL et en version CSV.
 - **Pages.** Le rapport compte cinq pages : Vue d'ensemble, Performance opérationnelle, Sites et équipes, Qualité réseau, Décision dynamique.
-- **Fichier .pbix.** Le rapport terminé est livré dans `powerbi/Telecom_Operations.pbix` (5 pages, 55 visuels, source CSV). Il a été assemblé dans Power BI Desktop à partir du modèle TMDL (`semantic_model_csv_v2.tmdl`). Le guide `powerbi/BUILD_GUIDE.md` explique comment reconstruire le modèle, par exemple sur PostgreSQL.
+- **Fichier .pbix.** Le rapport terminé est livré dans `dashboard/Telecom_Operations.pbix` (5 pages, 55 visuels, source CSV). Il a été assemblé dans Power BI Desktop à partir du modèle TMDL (`semantic_model_csv_v2.tmdl`). Le guide `powerbi/BUILD_GUIDE.md` explique comment reconstruire le modèle, par exemple sur PostgreSQL.
 
 # 7. Limites générales
 

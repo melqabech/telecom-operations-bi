@@ -1,6 +1,6 @@
 # Guide de construction du rapport Power BI
 
-**Le rapport terminé est livré : `Telecom_Operations.pbix`** (5 pages, 55 visuels, alimenté par les CSV de `data/processed/`). Il a été assemblé dans Power BI Desktop à partir du modèle TMDL `semantic_model_csv_v2.tmdl`. Ouvrez-le, puis, si nécessaire, modifiez le paramètre `DataFolder` (*Accueil → Transformer les données → Modifier les paramètres*) pour qu'il pointe vers votre copie de `data\processed`, et actualisez.
+**Le rapport terminé est livré : `dashboard/Telecom_Operations.pbix`** (5 pages, 55 visuels, alimenté par les CSV de `data/processed/`). Il a été assemblé dans Power BI Desktop à partir du modèle TMDL `semantic_model_csv_v2.tmdl`. Ouvrez-le, puis, si nécessaire, modifiez le paramètre `DataFolder` (*Accueil → Transformer les données → Modifier les paramètres*) pour qu'il pointe vers votre copie de `data\processed`, et actualisez.
 
 Ce guide explique comment reconstruire le modèle et les pages à partir des scripts, par exemple pour passer à la source PostgreSQL.
 
@@ -9,7 +9,7 @@ Le modèle sémantique est fourni au format **TMDL** (Tabular Model Definition L
 
 | Fichier | Rôle |
 |---|---|
-| `Telecom_Operations.pbix` | **Rapport Power BI terminé** (5 pages, source CSV) |
+| `../dashboard/Telecom_Operations.pbix` | **Rapport Power BI terminé** (5 pages, source CSV) |
 | `semantic_model_postgresql_v2.tmdl` | Modèle complet (16 tables, 20 relations, 61 mesures) alimenté par PostgreSQL |
 | `semantic_model_csv_v2.tmdl` | Même modèle alimenté par les CSV de `data/processed/` (aucune base nécessaire) ; c'est celui du .pbix |
 | `power_query/*.pq` | Requêtes M de chaque table (versions PostgreSQL et `_csv`), lisibles séparément |
@@ -157,4 +157,4 @@ Ajoutez une zone de texte : « Résultats expérimentaux de simulation (graines 
 | Relation inactive affichée en pointillés | C'est voulu : elle est utilisée par `USERELATIONSHIP` dans les mesures |
 | Pilote PostgreSQL manquant | Installez Npgsql 4.0.x, ou utilisez la version CSV |
 
-Le rapport livré `powerbi/Telecom_Operations.pbix` a été construit de cette façon.
+Le rapport livré `dashboard/Telecom_Operations.pbix` a été construit de cette façon.

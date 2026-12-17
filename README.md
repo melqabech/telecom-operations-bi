@@ -40,7 +40,8 @@ tools/build_powerbi.py ─► modèle TMDL, Power Query, 61 mesures DAX
 ├── src/             pipeline Python (voir ci-dessus)
 ├── models/          fonction de valeur ADP retenue, modèle de la petite instance
 ├── notebooks/       01 exploration · 02 qualité · 03 analyse opérationnelle · 04 expériences MDP · 05 QoS
-├── powerbi/         Telecom_Operations.pbix, captures/, semantic_model_*.tmdl, power_query/, dax_measures.dax, measures_catalog.csv, theme, BUILD_GUIDE.md
+├── dashboard/       Telecom_Operations.pbix (rapport Power BI, 5 pages), captures/
+├── powerbi/         semantic_model_*.tmdl, power_query/, dax_measures.dax, measures_catalog.csv, theme, BUILD_GUIDE.md
 ├── reports/         rapports .md/.pdf, presentation.pdf, figures/, tables/
 ├── tests/           test_pipeline.py
 └── run_pipeline.py
@@ -64,11 +65,11 @@ pytest -q tests                      # 12 tests
 python run_pipeline.py --only notebooks reports presentation   # notebooks, PDF
 ```
 
-Les sorties sont déjà fournies : `data/processed/`, `reports/`, `models/` et `powerbi/Telecom_Operations.pbix`. Il n'est donc pas nécessaire de tout relancer pour consulter les résultats ou monter le rapport Power BI. Seules les données brutes NordicDat (`data/raw/`) ne sont pas incluses : l'étape `qos_prep` les télécharge depuis Zenodo.
+Les sorties sont déjà fournies : `data/processed/`, `reports/`, `models/` et `dashboard/Telecom_Operations.pbix`. Il n'est donc pas nécessaire de tout relancer pour consulter les résultats ou monter le rapport Power BI. Seules les données brutes NordicDat (`data/raw/`) ne sont pas incluses : l'étape `qos_prep` les télécharge depuis Zenodo.
 
 ## Power BI
 
-Le rapport est livré dans **`powerbi/Telecom_Operations.pbix`** (source CSV). Après l'ouverture, pointez le paramètre `DataFolder` vers votre dossier `data\processed`, puis actualisez. Pour reconstruire le modèle (par exemple sur PostgreSQL), suivez `powerbi/BUILD_GUIDE.md` : collez `semantic_model_*_v2.tmdl` dans la vue TMDL, renseignez la source, puis actualisez.
+Le rapport est livré dans **`dashboard/Telecom_Operations.pbix`** (source CSV). Après l'ouverture, pointez le paramètre `DataFolder` vers votre dossier `data\processed`, puis actualisez. Pour reconstruire le modèle (par exemple sur PostgreSQL), suivez `powerbi/BUILD_GUIDE.md` : collez `semantic_model_*_v2.tmdl` dans la vue TMDL, renseignez la source, puis actualisez.
 
 Le modèle comporte 16 tables et 20 relations, dont des dates de rôle activées par `USERELATIONSHIP`. Il contient 61 mesures documentées. Le rapport compte 5 pages :
 
@@ -83,9 +84,9 @@ Le modèle comporte 16 tables et 20 relations, dont des dates de rôle activées
 
 | | |
 |---|---|
-| ![Vue d'ensemble](powerbi/captures/01_vue_ensemble.png)<br>**1. Vue d'ensemble** : KPI, SLA par région, flux mensuels, backlog quotidien | ![Performance opérationnelle](powerbi/captures/02_performance_operationnelle.png)<br>**2. Performance opérationnelle** : SLA région × priorité, tranches de retard, décomposition du délai |
-| ![Sites et équipes](powerbi/captures/03_sites_equipes.png)<br>**3. Sites et équipes** : carte des sites, matrice des équipes, productivité des techniciens | ![Qualité réseau](powerbi/captures/04_qualite_reseau.png)<br>**4. Qualité réseau** : NordicDat, 5G NSA vs LTE (bloc indépendant) |
-| ![Décision dynamique](powerbi/captures/05_decision_dynamique.png)<br>**5. Décision dynamique** : comparaison des politiques FCFS / EDD / Priorité / Myopic / MDP + ADP (simulation) | |
+| ![Vue d'ensemble](dashboard/captures/01_vue_ensemble.png)<br>**1. Vue d'ensemble** : KPI, SLA par région, flux mensuels, backlog quotidien | ![Performance opérationnelle](dashboard/captures/02_performance_operationnelle.png)<br>**2. Performance opérationnelle** : SLA région × priorité, tranches de retard, décomposition du délai |
+| ![Sites et équipes](dashboard/captures/03_sites_equipes.png)<br>**3. Sites et équipes** : carte des sites, matrice des équipes, productivité des techniciens | ![Qualité réseau](dashboard/captures/04_qualite_reseau.png)<br>**4. Qualité réseau** : NordicDat, 5G NSA vs LTE (bloc indépendant) |
+| ![Décision dynamique](dashboard/captures/05_decision_dynamique.png)<br>**5. Décision dynamique** : comparaison des politiques FCFS / EDD / Priorité / Myopic / MDP + ADP (simulation) | |
 
 ## Choix méthodologiques
 
