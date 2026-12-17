@@ -1,0 +1,7 @@
+niveau,indicateur,perimetre,valeur,seuil,action,responsable,period,frequency
+critique,SLA des P1,Toutes régions,70 %,75 %,Vérifier la couverture hors heures ouvrées (astreinte week-end),Direction des opérations,2026-07,monthly
+à surveiller,Utilisation des techniciens,Casablanca-Settat,97 %,90 %,Risque de saturation : lisser la charge planifiée,Responsable régional,2026-07,monthly
+à surveiller,SLA régional,Fès-Meknès,74 %,80 %,Demander un renfort de compétence ou réaffecter les interventions échues,Responsable régional,2026-07,monthly
+à surveiller,Utilisation des techniciens,Rabat-Salé-Kénitra,97 %,90 %,Risque de saturation : lisser la charge planifiée,Responsable régional,2026-07,monthly
+à surveiller,Utilisation des techniciens,Tanger-Tétouan-Al Hoceïma,95 %,90 %,Risque de saturation : lisser la charge planifiée,Responsable régional,2026-07,monthly
+à surveiller,Ouvertes depuis plus de 14 j,Toutes régions,2,0,"Analyser le blocage (matériel, accès site, compétence)",Planification,2026-07,monthly

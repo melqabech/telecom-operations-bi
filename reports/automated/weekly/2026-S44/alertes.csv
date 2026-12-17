@@ -1,0 +1,6 @@
+niveau,indicateur,perimetre,valeur,seuil,action,responsable,period,frequency
+critique,SLA des P1,Toutes régions,53 %,75 %,Vérifier la couverture hors heures ouvrées (astreinte week-end),Direction des opérations,2026-S44,weekly
+critique,SLA régional,Fès-Meknès,68 %,80 %,Demander un renfort de compétence ou réaffecter les interventions échues,Responsable régional,2026-S44,weekly
+à surveiller,SLA global,Toutes régions,85 %,85 %,Revoir la priorisation du backlog en revue hebdomadaire,Direction des opérations,2026-S44,weekly
+à surveiller,SLA régional,Marrakech-Safi,73 %,80 %,Demander un renfort de compétence ou réaffecter les interventions échues,Responsable régional,2026-S44,weekly
+à surveiller,Backlog en retard,Toutes régions,13,8,Traiter en priorité la liste d'action jointe (onglet « À traiter »),Planification,2026-S44,weekly

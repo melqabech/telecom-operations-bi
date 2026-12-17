@@ -1,0 +1,3 @@
+niveau,indicateur,perimetre,valeur,seuil,action,responsable,period,frequency
+critique,SLA des P1,Toutes régions,62 %,75 %,Vérifier la couverture hors heures ouvrées (astreinte week-end),Direction des opérations,2026-S43,weekly
+à surveiller,Backlog en retard,Toutes régions,11,8,Traiter en priorité la liste d'action jointe (onglet « À traiter »),Planification,2026-S43,weekly

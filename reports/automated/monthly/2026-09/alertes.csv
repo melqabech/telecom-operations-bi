@@ -1,0 +1,11 @@
+niveau,indicateur,perimetre,valeur,seuil,action,responsable,period,frequency
+critique,SLA des P1,Toutes régions,61 %,75 %,Vérifier la couverture hors heures ouvrées (astreinte week-end),Direction des opérations,2026-09,monthly
+à surveiller,SLA global,Toutes régions,82 %,85 %,Revoir la priorisation du backlog en revue hebdomadaire,Direction des opérations,2026-09,monthly
+à surveiller,SLA régional,Casablanca-Settat,80 %,80 %,Demander un renfort de compétence ou réaffecter les interventions échues,Responsable régional,2026-09,monthly
+à surveiller,Utilisation des techniciens,Casablanca-Settat,93 %,90 %,Risque de saturation : lisser la charge planifiée,Responsable régional,2026-09,monthly
+à surveiller,SLA régional,Fès-Meknès,71 %,80 %,Demander un renfort de compétence ou réaffecter les interventions échues,Responsable régional,2026-09,monthly
+à surveiller,Utilisation des techniciens,Marrakech-Safi,95 %,90 %,Risque de saturation : lisser la charge planifiée,Responsable régional,2026-09,monthly
+à surveiller,Utilisation des techniciens,Rabat-Salé-Kénitra,102 %,90 %,Risque de saturation : lisser la charge planifiée,Responsable régional,2026-09,monthly
+à surveiller,Utilisation des techniciens,Tanger-Tétouan-Al Hoceïma,94 %,90 %,Risque de saturation : lisser la charge planifiée,Responsable régional,2026-09,monthly
+à surveiller,Backlog en retard,Toutes régions,16,8,Traiter en priorité la liste d'action jointe (onglet « À traiter »),Planification,2026-09,monthly
+à surveiller,Ouvertes depuis plus de 14 j,Toutes régions,18,0,"Analyser le blocage (matériel, accès site, compétence)",Planification,2026-09,monthly

@@ -174,7 +174,20 @@ Ce rapport reste une association observée sur des trajets particuliers, pas un 
 - **Pages.** Le rapport compte cinq pages : Vue d'ensemble, Performance opérationnelle, Sites et équipes, Qualité réseau, Décision dynamique.
 - **Fichier .pbix.** Le rapport terminé est livré dans `dashboard/Telecom_Operations.pbix` (5 pages, 55 visuels, source CSV). Il a été assemblé dans Power BI Desktop à partir du modèle TMDL (`semantic_model_csv_v2.tmdl`). Le guide `powerbi/BUILD_GUIDE.md` explique comment reconstruire le modèle, par exemple sur PostgreSQL.
 
-# 7. Limites générales
+# 7. Automatisation des reportings
+
+Un module Python produit chaque semaine et chaque mois, sans intervention manuelle, des rapports destinés aux métiers.
+
+- **Contenu.** Un classeur Excel, une synthèse HTML envoyée par e-mail et un PDF.
+- **Contrôle qualité.** Il est exécuté avant chaque diffusion.
+- **Calcul.** Les KPI sont calculés à date et comparés à la période précédente.
+- **Alertes.** Elles proposent une action, par exemple : SLA P1 de 68 % en semaine 48, sous le seuil de 75 % ; backlog en retard de 18.
+- **Liste d'action.** Elle recense les interventions à traiter.
+- **Traçabilité.** Elle passe par un journal et un historique des KPI.
+
+Le détail est dans `automatisation_reportings.pdf`.
+
+# 8. Limites générales
 
 1. **Données synthétiques.** Les constats du bloc A sont ceux qu'a produits un générateur, réaliste mais construit par hypothèses. Ils démontrent la chaîne d'analyse, pas une réalité de terrain.
 2. **Simulateur MDP.** Il est calibré sur ces mêmes données : les gains de politique sont internes au simulateur.

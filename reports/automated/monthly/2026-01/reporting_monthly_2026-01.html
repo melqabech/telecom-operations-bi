@@ -1,0 +1,47 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Reporting mensuel des interventions</title></head>
+<body style="margin:0;padding:0;background:#fff6f3;font-family:Segoe UI,Arial,sans-serif;color:#33302e">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#fff6f3"><tr><td align="center">
+<table role="presentation" width="680" cellpadding="0" cellspacing="0" style="max-width:680px;background:#ffffff;margin:16px 0">
+<tr><td style="padding:22px 26px 8px;border-top:4px solid #0d7680">
+  <div style="font-size:12px;color:#0d7680;font-weight:600;text-transform:uppercase;letter-spacing:.05em">Reporting mensuel des interventions</div>
+  <div style="font-size:22px;font-weight:700;margin:4px 0 2px">SLA 89,7 % · 84 interventions ouvertes, dont 3 en retard</div>
+  <div style="font-size:13px;color:#66605c">janvier 2026 · données observées au 31/01/2026 en fin de journée</div>
+</td></tr>
+
+<tr><td style="padding:12px 26px">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
+<td width="25%" style="padding:4px"><div style="background:#f3ece8;padding:10px">
+<div style="font-size:22px;font-weight:700">89,7 %</div>
+<div style="font-size:12px;color:#66605c">Taux de respect du SLA</div>
+<div style="font-size:12px;font-weight:600;color:#0d7680">+2,7 pt vs période préc.</div></div></td><td width="25%" style="padding:4px"><div style="background:#f3ece8;padding:10px">
+<div style="font-size:22px;font-weight:700">84</div>
+<div style="font-size:12px;color:#66605c">Backlog en fin de période</div>
+<div style="font-size:12px;font-weight:600;color:#990f3d">+22 vs période préc.</div></div></td><td width="25%" style="padding:4px"><div style="background:#f3ece8;padding:10px">
+<div style="font-size:22px;font-weight:700">3</div>
+<div style="font-size:12px;color:#66605c">Backlog en retard</div>
+<div style="font-size:12px;font-weight:600;color:#990f3d">+2 vs période préc.</div></div></td><td width="25%" style="padding:4px"><div style="background:#f3ece8;padding:10px">
+<div style="font-size:22px;font-weight:700">77,8</div>
+<div style="font-size:12px;color:#66605c">Délai moyen de résolution (h)</div>
+<div style="font-size:12px;font-weight:600;color:#990f3d">+8,0 vs période préc.</div></div></td>
+</tr></table></td></tr>
+<tr><td style="padding:8px 26px"><div style="font-size:15px;font-weight:700;color:#0d7680;margin-bottom:6px">Alertes (1)</div>
+<table role="presentation" width="100%" cellpadding="6" cellspacing="0" style="font-size:12.5px;border-collapse:collapse">
+<tr style="background:#f3ece8"><th align="left">Niveau</th><th align="left">Indicateur</th><th align="left">Périmètre</th><th align="right">Valeur</th><th align="right">Seuil</th><th align="left">Action proposée</th></tr>
+<tr style="border-bottom:1px solid #e6dcd6"><td style="color:#990f3d;font-weight:600">critique</td>
+<td>SLA des P1</td><td>Toutes régions</td><td align="right" style="white-space:nowrap">64 %</td><td align="right" style="white-space:nowrap">75 %</td><td>Vérifier la couverture hors heures ouvrées (astreinte week-end)</td></tr>
+</table>
+</td></tr>
+<tr><td style="padding:12px 26px"><div style="font-size:15px;font-weight:700;color:#0d7680;margin-bottom:6px">Par région</div>
+<table role="presentation" width="100%" cellpadding="6" cellspacing="0" style="font-size:12.5px;border-collapse:collapse">
+<tr style="background:#f3ece8"><th align="left">Région</th><th align="right">Échues</th><th align="right">SLA</th><th align="right">Backlog fin</th><th align="right">Dont en retard</th><th align="right">Backlog / tech.</th></tr>
+<tr style="border-bottom:1px solid #e6dcd6"><td>Casablanca-Settat</td><td align="right">213</td>
+<td align="right" style="font-weight:600;color:#33302e">92,0 %</td><td align="right">20</td><td align="right">1</td><td align="right">2,9</td></tr><tr style="border-bottom:1px solid #e6dcd6"><td>Fès-Meknès</td><td align="right">101</td>
+<td align="right" style="font-weight:600;color:#33302e">82,2 %</td><td align="right">13</td><td align="right">0</td><td align="right">3,2</td></tr><tr style="border-bottom:1px solid #e6dcd6"><td>Marrakech-Safi</td><td align="right">135</td>
+<td align="right" style="font-weight:600;color:#33302e">90,4 %</td><td align="right">17</td><td align="right">2</td><td align="right">4,2</td></tr><tr style="border-bottom:1px solid #e6dcd6"><td>Rabat-Salé-Kénitra</td><td align="right">151</td>
+<td align="right" style="font-weight:600;color:#33302e">93,4 %</td><td align="right">22</td><td align="right">0</td><td align="right">4,4</td></tr><tr style="border-bottom:1px solid #e6dcd6"><td>Tanger-Tétouan-Al Hoceïma</td><td align="right">128</td>
+<td align="right" style="font-weight:600;color:#33302e">86,7 %</td><td align="right">12</td><td align="right">0</td><td align="right">4,0</td></tr>
+</table></td></tr>
+<tr><td style="padding:12px 26px 20px;font-size:12px;color:#66605c">
+Le classeur Excel joint détaille les indicateurs, la liste des interventions à traiter, les sites à risque, l'historique et les contrôles qualité.<br>
+Rapport produit automatiquement (src/reporting/run.py) le 17/12/2026 20:39. Données synthétiques : démonstration de méthode, aucune donnée d'entreprise réelle.
+</td></tr></table></td></tr></table></body></html>

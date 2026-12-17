@@ -1,0 +1,45 @@
+# Configuration du module d'automatisation des reportings.
+# Les adresses ci-dessous sont des exemples (domaine réservé example.com) : remplacez-les.
+
+source: csv                 # csv (data/processed) | postgres (variable TOB_PG_DSN)
+output_dir: reports/automated
+
+reports:
+  weekly:
+    title: "Reporting hebdomadaire des interventions"
+    recipients: [direction.operations@example.com, planification@example.com]
+    regional_recipients: true      # chaque responsable régional reçoit aussi le rapport
+  monthly:
+    title: "Reporting mensuel des interventions"
+    recipients: [direction.operations@example.com, controle.gestion@example.com]
+    regional_recipients: true
+
+regional_managers:
+  Casablanca-Settat: resp.casablanca@example.com
+  Rabat-Salé-Kénitra: resp.rabat@example.com
+  Marrakech-Safi: resp.marrakech@example.com
+  Fès-Meknès: resp.fes@example.com
+  Tanger-Tétouan-Al Hoceïma: resp.tanger@example.com
+
+data_team: equipe.data@example.com   # destinataire unique si le contrôle qualité bloque la diffusion
+sender: reporting.operations@example.com
+
+# Seuils d'alerte (modifiables sans toucher au code)
+thresholds:
+  sla_target: 0.85             # objectif global
+  sla_region_warning: 0.80     # en dessous : alerte « à surveiller »
+  sla_region_critical: 0.70    # en dessous : alerte « critique »
+  sla_p1_warning: 0.75
+  min_due_for_rate: 15         # pas d'alerte de taux sur moins de 15 interventions échues
+  overdue_backlog_warning: 8   # interventions ouvertes en retard en fin de période
+  overdue_growth_warning: 0.5  # +50 % vs période précédente
+  backlog_per_tech_warning: 6.0
+  aged_days: 14                # ouvertes depuis plus de 14 jours
+  rework_warning: 0.15
+  utilisation_high: 0.90
+  utilisation_low: 0.55
+
+# Contrôle qualité avant diffusion
+quality_gate:
+  max_staleness_days: 2        # dernières données au plus 2 jours avant la fin de période
+  min_rows_ratio_vs_previous: 0.9

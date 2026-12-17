@@ -91,6 +91,15 @@ La base comporte aussi des requêtes analytiques documentées et des contrôles 
 - Politiques de référence FCFS, EDD, Priorité et Myopic.
 - Protocole train / validation / test, CVaR, sensibilité aux coûts et what-if.
 
+**F8. Automatisation des reportings.**
+
+- Rapports hebdomadaire et mensuel produits sans intervention manuelle, planifiés avec cron ou le Planificateur de tâches Windows.
+- Contrôle qualité avant diffusion. En cas d'échec, le rapport est envoyé à l'équipe data seulement.
+- KPI calculés à date et comparés à la période précédente, alertes paramétrables avec une action et un responsable.
+- Sorties : classeur Excel, synthèse HTML (e-mail) et PDF.
+- Diffusion par e-mail, avec un mode test sans envoi.
+- Journal des exécutions et historique des KPI.
+
 # 6. Exigences non fonctionnelles
 
 | Exigence | Mise en œuvre |
@@ -110,8 +119,9 @@ La base comporte aussi des requêtes analytiques documentées et des contrôles 
 | Base PostgreSQL : scripts | `sql/` |
 | Modèle Power BI : TMDL, Power Query, DAX, thème, guide | `powerbi/` |
 | Notebooks | `notebooks/01` à `05` |
-| Rapports | `reports/` : `data_quality_report`, `mdp_methodology`, `final_report`, ce cahier des charges, une présentation |
-| Tests | `tests/test_pipeline.py` |
+| Rapports | `reports/` : `data_quality_report`, `mdp_methodology`, `final_report`, `automatisation_reportings`, ce cahier des charges, une présentation |
+| Reporting automatisé | `src/reporting/`, `config/reporting.yaml`, `scripts/`, exemples dans `reports/automated/` |
+| Tests | `tests/test_pipeline.py`, `tests/test_reporting.py` |
 
 # 8. Hors périmètre
 

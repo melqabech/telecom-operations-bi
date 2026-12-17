@@ -9,7 +9,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 REP = ROOT / "reports"
-DOCS = ["data_quality_report", "mdp_methodology", "final_report", "cahier_des_charges"]
+DOCS = ["data_quality_report", "mdp_methodology", "final_report", "cahier_des_charges", "automatisation_reportings"]
 
 CSS = """
 @page { size: A4; margin: 18mm 16mm 18mm 16mm; }

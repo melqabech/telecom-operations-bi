@@ -1,0 +1,3 @@
+niveau,indicateur,perimetre,valeur,seuil,action,responsable,period,frequency
+critique,SLA des P1,Toutes régions,62 %,75 %,Vérifier la couverture hors heures ouvrées (astreinte week-end),Direction des opérations,2026-03,monthly
+à surveiller,SLA régional,Fès-Meknès,73 %,80 %,Demander un renfort de compétence ou réaffecter les interventions échues,Responsable régional,2026-03,monthly

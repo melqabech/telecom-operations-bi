@@ -9,3 +9,4 @@ data/processed/simulation/fact_decision.csv
 models/dp_small_model.npz
 *.pbix.bak
 .env
+reports/automated/logs/

@@ -1,0 +1,11 @@
+niveau,indicateur,perimetre,valeur,seuil,action,responsable,period,frequency
+critique,SLA des P1,Toutes régions,52 %,75 %,Vérifier la couverture hors heures ouvrées (astreinte week-end),Direction des opérations,2026-S40,weekly
+à surveiller,SLA global,Toutes régions,81 %,85 %,Revoir la priorisation du backlog en revue hebdomadaire,Direction des opérations,2026-S40,weekly
+à surveiller,SLA régional,Casablanca-Settat,78 %,80 %,Demander un renfort de compétence ou réaffecter les interventions échues,Responsable régional,2026-S40,weekly
+à surveiller,SLA régional,Fès-Meknès,75 %,80 %,Demander un renfort de compétence ou réaffecter les interventions échues,Responsable régional,2026-S40,weekly
+à surveiller,Utilisation des techniciens,Fès-Meknès,92 %,90 %,Risque de saturation : lisser la charge planifiée,Responsable régional,2026-S40,weekly
+à surveiller,SLA régional,Rabat-Salé-Kénitra,80 %,80 %,Demander un renfort de compétence ou réaffecter les interventions échues,Responsable régional,2026-S40,weekly
+à surveiller,Charge par technicien,Rabat-Salé-Kénitra,"6,2","6,0",Déclencher un renfort inter-régions avant 72 h d'attente,Planification,2026-S40,weekly
+à surveiller,Utilisation des techniciens,Rabat-Salé-Kénitra,96 %,90 %,Risque de saturation : lisser la charge planifiée,Responsable régional,2026-S40,weekly
+à surveiller,Backlog en retard,Toutes régions,19,8,Traiter en priorité la liste d'action jointe (onglet « À traiter »),Planification,2026-S40,weekly
+à surveiller,Ouvertes depuis plus de 14 j,Toutes régions,10,0,"Analyser le blocage (matériel, accès site, compétence)",Planification,2026-S40,weekly

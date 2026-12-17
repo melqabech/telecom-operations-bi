@@ -33,6 +33,7 @@ src/sql_analysis.py ────► 18 requêtes analytiques (sql/analytical_que
 src/operational_analysis.py ► logit, RF/XGBoost, importance, recommandations
 tools/build_powerbi.py ─► modèle TMDL, Power Query, 61 mesures DAX
 tools/build_dashboard.py ► aperçu web interactif des 5 pages (dashboard/telecom_bi_dashboard.html)
+src/reporting/ ─────────► automatisation des reportings : contrôle qualité, KPI à date, alertes, Excel/HTML/PDF, e-mail
 ```
 
 ```
@@ -43,8 +44,10 @@ tools/build_dashboard.py ► aperçu web interactif des 5 pages (dashboard/telec
 ├── notebooks/       01 exploration · 02 qualité · 03 analyse opérationnelle · 04 expériences MDP · 05 QoS
 ├── dashboard/       Telecom_Operations.pbix (rapport Power BI, 5 pages), captures/, telecom_bi_dashboard.html (aperçu web)
 ├── powerbi/         semantic_model_*.tmdl, power_query/, dax_measures.dax, measures_catalog.csv, theme, BUILD_GUIDE.md
-├── reports/         rapports .md/.pdf, presentation.pdf, figures/, tables/
-├── tests/           test_pipeline.py
+├── config/          reporting.yaml (destinataires, seuils d'alerte, contrôle qualité)
+├── scripts/         run_reporting.sh (cron), run_reporting.bat (Planificateur Windows)
+├── reports/         rapports .md/.pdf, presentation.pdf, figures/, tables/, automated/ (rapports produits automatiquement)
+├── tests/           test_pipeline.py, test_reporting.py
 └── run_pipeline.py
 ```
 
@@ -91,6 +94,30 @@ Le modèle comporte 16 tables et 20 relations, dont des dates de rôle activées
 | ![Sites et équipes](dashboard/captures/03_sites_equipes.png)<br>**3. Sites et équipes** : carte des sites, matrice des équipes, productivité des techniciens | ![Qualité réseau](dashboard/captures/04_qualite_reseau.png)<br>**4. Qualité réseau** : NordicDat, 5G NSA vs LTE (bloc indépendant) |
 | ![Décision dynamique](dashboard/captures/05_decision_dynamique.png)<br>**5. Décision dynamique** : comparaison des politiques FCFS / EDD / Priorité / Myopic / MDP + ADP (simulation) | |
 
+## Automatisation des reportings
+
+Le module `src/reporting/` produit et diffuse les rapports **sans intervention manuelle**, chaque lundi pour la semaine écoulée et chaque début de mois :
+
+1. **Contrôle qualité avant diffusion.** Il vérifie la fraîcheur des données, les doublons, la cohérence des dates et les clés étrangères. En cas d'échec, le rapport n'est adressé qu'à l'équipe data.
+2. **KPI calculés « à date ».** Un rapport régénéré plus tard donne les mêmes chiffres. Chaque KPI est comparé à la période précédente.
+3. **Alertes.** 9 règles, dont les seuils se règlent dans `config/reporting.yaml`. Chacune propose une action et désigne un responsable.
+4. **Sorties.**
+   - Un classeur Excel de 10 onglets avec graphiques natifs, dont l'onglet « À traiter », la liste des interventions en retard.
+   - Une synthèse HTML qui sert de corps d'e-mail.
+   - Un PDF.
+5. **Diffusion.** Un e-mail par destinataire (direction, planification, responsables régionaux). En mode test, il est écrit en `.eml` ; l'envoi SMTP réel demande `--send`.
+6. **Traçabilité.** Un journal des exécutions, l'historique des KPI et des alertes (CSV ou schéma PostgreSQL `reporting`) et un manifeste avec les empreintes des fichiers.
+
+```bash
+python -m src.reporting.run                                   # dernière semaine et dernier mois complets
+python -m src.reporting.run --frequency monthly --backfill 2025-12-01 2026-11-30
+scripts/run_reporting.sh weekly                               # appelé par cron (ou run_reporting.bat sous Windows)
+```
+
+![Synthèse hebdomadaire envoyée par e-mail](reports/figures/20_reporting_email.png)
+
+Le détail est dans `reports/automatisation_reportings.pdf`. Des exemples produits sont dans `reports/automated/` : 12 mois et 13 semaines.
+
 ## Choix méthodologiques
 
 - **Qualité des données.** 12 types de défauts sont injectés puis détectés sans lire la liste d'injection. Chaque correction est tracée dans `dq_flags`, et les contrôles SQL donnent 0 anomalie.
@@ -116,6 +143,7 @@ Le simulateur est calibré sur des données elles-mêmes synthétiques : les gai
 - Modélisation d'un problème d'affectation dynamique des interventions sous incertitude à l'aide d'un processus de décision markovien (MDP).
 - Développement d'un environnement de simulation stochastique et d'une approche d'Approximate Dynamic Programming pour l'évaluation des politiques d'affectation.
 - Comparaison des stratégies décisionnelles selon leur coût opérationnel, leur respect des SLA et leur robustesse face aux variations de la demande et des ressources.
+- Automatisation des reportings hebdomadaires et mensuels (Python) : contrôle qualité avant diffusion, KPI à date, alertes paramétrables, classeurs Excel et synthèses envoyées par e-mail, planification et traçabilité.
 
 ## Sources et licences
 

@@ -1,0 +1,4 @@
+niveau,indicateur,perimetre,valeur,seuil,action,responsable,period,frequency
+critique,Backlog en retard,Toutes régions,9,8,Traiter en priorité la liste d'action jointe (onglet « À traiter »),Planification,2026-02,monthly
+à surveiller,SLA régional,Fès-Meknès,75 %,80 %,Demander un renfort de compétence ou réaffecter les interventions échues,Responsable régional,2026-02,monthly
+à surveiller,Ouvertes depuis plus de 14 j,Toutes régions,1,0,"Analyser le blocage (matériel, accès site, compétence)",Planification,2026-02,monthly

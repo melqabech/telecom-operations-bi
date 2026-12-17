@@ -1,0 +1,1876 @@
+frequency,period,period_start,scope,kpi,value
+monthly,2025-12,2025-12-01,Casablanca-Settat,avg_resolution_h,72.2487075713266
+monthly,2025-12,2025-12-01,Casablanca-Settat,backlog_per_tech,2.0
+monthly,2025-12,2025-12-01,Casablanca-Settat,closed,198.0
+monthly,2025-12,2025-12-01,Casablanca-Settat,created,217.0
+monthly,2025-12,2025-12-01,Casablanca-Settat,due,159.0
+monthly,2025-12,2025-12-01,Casablanca-Settat,open_end,14.0
+monthly,2025-12,2025-12-01,Casablanca-Settat,overdue_end,0.0
+monthly,2025-12,2025-12-01,Casablanca-Settat,rework_rate,0.1262626262626262
+monthly,2025-12,2025-12-01,Casablanca-Settat,sla_p1,0.64
+monthly,2025-12,2025-12-01,Casablanca-Settat,sla_rate,0.8742138364779874
+monthly,2025-12,2025-12-01,Casablanca-Settat,utilisation,0.6691574675324675
+monthly,2025-12,2025-12-01,Fès-Meknès,avg_resolution_h,83.90417413204435
+monthly,2025-12,2025-12-01,Fès-Meknès,backlog_per_tech,1.5
+monthly,2025-12,2025-12-01,Fès-Meknès,closed,97.0
+monthly,2025-12,2025-12-01,Fès-Meknès,created,105.0
+monthly,2025-12,2025-12-01,Fès-Meknès,due,83.0
+monthly,2025-12,2025-12-01,Fès-Meknès,open_end,6.0
+monthly,2025-12,2025-12-01,Fès-Meknès,overdue_end,0.0
+monthly,2025-12,2025-12-01,Fès-Meknès,rework_rate,0.1649484536082474
+monthly,2025-12,2025-12-01,Fès-Meknès,sla_p1,0.6666666666666666
+monthly,2025-12,2025-12-01,Fès-Meknès,sla_rate,0.7710843373493976
+monthly,2025-12,2025-12-01,Fès-Meknès,utilisation,0.5744782608695652
+monthly,2025-12,2025-12-01,Global,absence_rate,0.0964083175803403
+monthly,2025-12,2025-12-01,Global,aged_14_end,0.0
+monthly,2025-12,2025-12-01,Global,avg_cost_mad,2865.750611620795
+monthly,2025-12,2025-12-01,Global,avg_resolution_h,69.7579078092839
+monthly,2025-12,2025-12-01,Global,cancelled,9.0
+monthly,2025-12,2025-12-01,Global,closed,658.0
+monthly,2025-12,2025-12-01,Global,cost_closed_mad,1874200.9
+monthly,2025-12,2025-12-01,Global,created,729.0
+monthly,2025-12,2025-12-01,Global,cross_region_share,0.0820668693009118
+monthly,2025-12,2025-12-01,Global,due,547.0
+monthly,2025-12,2025-12-01,Global,open_end,62.0
+monthly,2025-12,2025-12-01,Global,overdue_end,1.0
+monthly,2025-12,2025-12-01,Global,overtime_h,12.999000000000002
+monthly,2025-12,2025-12-01,Global,rework_rate,0.1124620060790273
+monthly,2025-12,2025-12-01,Global,sla_met,476.0
+monthly,2025-12,2025-12-01,Global,sla_p1,0.6470588235294118
+monthly,2025-12,2025-12-01,Global,sla_rate,0.870201096892139
+monthly,2025-12,2025-12-01,Global,snapshot_open,62.0
+monthly,2025-12,2025-12-01,Global,unassigned_end,49.0
+monthly,2025-12,2025-12-01,Global,utilisation,0.6614691422594141
+monthly,2025-12,2025-12-01,Marrakech-Safi,avg_resolution_h,65.89749038157936
+monthly,2025-12,2025-12-01,Marrakech-Safi,backlog_per_tech,5.0
+monthly,2025-12,2025-12-01,Marrakech-Safi,closed,111.0
+monthly,2025-12,2025-12-01,Marrakech-Safi,created,131.0
+monthly,2025-12,2025-12-01,Marrakech-Safi,due,91.0
+monthly,2025-12,2025-12-01,Marrakech-Safi,open_end,20.0
+monthly,2025-12,2025-12-01,Marrakech-Safi,overdue_end,1.0
+monthly,2025-12,2025-12-01,Marrakech-Safi,rework_rate,0.0990990990990991
+monthly,2025-12,2025-12-01,Marrakech-Safi,sla_p1,0.7
+monthly,2025-12,2025-12-01,Marrakech-Safi,sla_rate,0.8681318681318682
+monthly,2025-12,2025-12-01,Marrakech-Safi,utilisation,0.6141396103896103
+monthly,2025-12,2025-12-01,Rabat-Salé-Kénitra,avg_resolution_h,61.83903111213812
+monthly,2025-12,2025-12-01,Rabat-Salé-Kénitra,backlog_per_tech,2.2
+monthly,2025-12,2025-12-01,Rabat-Salé-Kénitra,closed,140.0
+monthly,2025-12,2025-12-01,Rabat-Salé-Kénitra,created,153.0
+monthly,2025-12,2025-12-01,Rabat-Salé-Kénitra,due,119.0
+monthly,2025-12,2025-12-01,Rabat-Salé-Kénitra,open_end,11.0
+monthly,2025-12,2025-12-01,Rabat-Salé-Kénitra,overdue_end,0.0
+monthly,2025-12,2025-12-01,Rabat-Salé-Kénitra,rework_rate,0.0857142857142857
+monthly,2025-12,2025-12-01,Rabat-Salé-Kénitra,sla_p1,0.6111111111111112
+monthly,2025-12,2025-12-01,Rabat-Salé-Kénitra,sla_rate,0.8991596638655462
+monthly,2025-12,2025-12-01,Rabat-Salé-Kénitra,utilisation,0.6663344594594593
+monthly,2025-12,2025-12-01,Tanger-Tétouan-Al Hoceïma,avg_resolution_h,66.82739786181433
+monthly,2025-12,2025-12-01,Tanger-Tétouan-Al Hoceïma,backlog_per_tech,3.6666666666666665
+monthly,2025-12,2025-12-01,Tanger-Tétouan-Al Hoceïma,closed,112.0
+monthly,2025-12,2025-12-01,Tanger-Tétouan-Al Hoceïma,created,123.0
+monthly,2025-12,2025-12-01,Tanger-Tétouan-Al Hoceïma,due,95.0
+monthly,2025-12,2025-12-01,Tanger-Tétouan-Al Hoceïma,open_end,11.0
+monthly,2025-12,2025-12-01,Tanger-Tétouan-Al Hoceïma,overdue_end,0.0
+monthly,2025-12,2025-12-01,Tanger-Tétouan-Al Hoceïma,rework_rate,0.0892857142857142
+monthly,2025-12,2025-12-01,Tanger-Tétouan-Al Hoceïma,sla_p1,0.6666666666666666
+monthly,2025-12,2025-12-01,Tanger-Tétouan-Al Hoceïma,sla_rate,0.9157894736842104
+monthly,2025-12,2025-12-01,Tanger-Tétouan-Al Hoceïma,utilisation,0.7797182835820895
+monthly,2026-01,2026-01-01,Casablanca-Settat,avg_resolution_h,76.6847045832584
+monthly,2026-01,2026-01-01,Casablanca-Settat,backlog_per_tech,2.857142857142857
+monthly,2026-01,2026-01-01,Casablanca-Settat,closed,199.0
+monthly,2026-01,2026-01-01,Casablanca-Settat,created,207.0
+monthly,2026-01,2026-01-01,Casablanca-Settat,due,213.0
+monthly,2026-01,2026-01-01,Casablanca-Settat,open_end,20.0
+monthly,2026-01,2026-01-01,Casablanca-Settat,overdue_end,1.0
+monthly,2026-01,2026-01-01,Casablanca-Settat,rework_rate,0.1256281407035175
+monthly,2026-01,2026-01-01,Casablanca-Settat,sla_p1,0.6923076923076923
+monthly,2026-01,2026-01-01,Casablanca-Settat,sla_rate,0.92018779342723
+monthly,2026-01,2026-01-01,Casablanca-Settat,utilisation,0.7482679856115108
+monthly,2026-01,2026-01-01,Fès-Meknès,avg_resolution_h,99.90810999874016
+monthly,2026-01,2026-01-01,Fès-Meknès,backlog_per_tech,3.25
+monthly,2026-01,2026-01-01,Fès-Meknès,closed,105.0
+monthly,2026-01,2026-01-01,Fès-Meknès,created,113.0
+monthly,2026-01,2026-01-01,Fès-Meknès,due,101.0
+monthly,2026-01,2026-01-01,Fès-Meknès,open_end,13.0
+monthly,2026-01,2026-01-01,Fès-Meknès,overdue_end,0.0
+monthly,2026-01,2026-01-01,Fès-Meknès,rework_rate,0.1142857142857142
+monthly,2026-01,2026-01-01,Fès-Meknès,sla_p1,0.5714285714285714
+monthly,2026-01,2026-01-01,Fès-Meknès,sla_rate,0.8217821782178217
+monthly,2026-01,2026-01-01,Fès-Meknès,utilisation,0.5531235119047618
+monthly,2026-01,2026-01-01,Global,absence_rate,0.0691699604743083
+monthly,2026-01,2026-01-01,Global,aged_14_end,0.0
+monthly,2026-01,2026-01-01,Global,avg_cost_mad,3005.0517647058823
+monthly,2026-01,2026-01-01,Global,avg_resolution_h,77.80429201880851
+monthly,2026-01,2026-01-01,Global,cancelled,10.0
+monthly,2026-01,2026-01-01,Global,closed,699.0
+monthly,2026-01,2026-01-01,Global,cost_closed_mad,2094521.08
+monthly,2026-01,2026-01-01,Global,created,731.0
+monthly,2026-01,2026-01-01,Global,cross_region_share,0.0958512160228898
+monthly,2026-01,2026-01-01,Global,due,728.0
+monthly,2026-01,2026-01-01,Global,open_end,84.0
+monthly,2026-01,2026-01-01,Global,overdue_end,3.0
+monthly,2026-01,2026-01-01,Global,overtime_h,14.087
+monthly,2026-01,2026-01-01,Global,rework_rate,0.1130185979971387
+monthly,2026-01,2026-01-01,Global,sla_met,653.0
+monthly,2026-01,2026-01-01,Global,sla_p1,0.6417910447761194
+monthly,2026-01,2026-01-01,Global,sla_rate,0.896978021978022
+monthly,2026-01,2026-01-01,Global,snapshot_open,84.0
+monthly,2026-01,2026-01-01,Global,unassigned_end,74.0
+monthly,2026-01,2026-01-01,Global,utilisation,0.707927016985138
+monthly,2026-01,2026-01-01,Marrakech-Safi,avg_resolution_h,75.45948327464427
+monthly,2026-01,2026-01-01,Marrakech-Safi,backlog_per_tech,4.25
+monthly,2026-01,2026-01-01,Marrakech-Safi,closed,124.0
+monthly,2026-01,2026-01-01,Marrakech-Safi,created,125.0
+monthly,2026-01,2026-01-01,Marrakech-Safi,due,135.0
+monthly,2026-01,2026-01-01,Marrakech-Safi,open_end,17.0
+monthly,2026-01,2026-01-01,Marrakech-Safi,overdue_end,2.0
+monthly,2026-01,2026-01-01,Marrakech-Safi,rework_rate,0.1129032258064516
+monthly,2026-01,2026-01-01,Marrakech-Safi,sla_p1,0.7272727272727273
+monthly,2026-01,2026-01-01,Marrakech-Safi,sla_rate,0.9037037037037036
+monthly,2026-01,2026-01-01,Marrakech-Safi,utilisation,0.6659050632911392
+monthly,2026-01,2026-01-01,Rabat-Salé-Kénitra,avg_resolution_h,63.55018921076519
+monthly,2026-01,2026-01-01,Rabat-Salé-Kénitra,backlog_per_tech,4.4
+monthly,2026-01,2026-01-01,Rabat-Salé-Kénitra,closed,145.0
+monthly,2026-01,2026-01-01,Rabat-Salé-Kénitra,created,159.0
+monthly,2026-01,2026-01-01,Rabat-Salé-Kénitra,due,151.0
+monthly,2026-01,2026-01-01,Rabat-Salé-Kénitra,open_end,22.0
+monthly,2026-01,2026-01-01,Rabat-Salé-Kénitra,overdue_end,0.0
+monthly,2026-01,2026-01-01,Rabat-Salé-Kénitra,rework_rate,0.0758620689655172
+monthly,2026-01,2026-01-01,Rabat-Salé-Kénitra,sla_p1,0.7142857142857143
+monthly,2026-01,2026-01-01,Rabat-Salé-Kénitra,sla_rate,0.933774834437086
+monthly,2026-01,2026-01-01,Rabat-Salé-Kénitra,utilisation,0.7529083333333333
+monthly,2026-01,2026-01-01,Tanger-Tétouan-Al Hoceïma,avg_resolution_h,79.86380156820762
+monthly,2026-01,2026-01-01,Tanger-Tétouan-Al Hoceïma,backlog_per_tech,4.0
+monthly,2026-01,2026-01-01,Tanger-Tétouan-Al Hoceïma,closed,126.0
+monthly,2026-01,2026-01-01,Tanger-Tétouan-Al Hoceïma,created,127.0
+monthly,2026-01,2026-01-01,Tanger-Tétouan-Al Hoceïma,due,128.0
+monthly,2026-01,2026-01-01,Tanger-Tétouan-Al Hoceïma,open_end,12.0
+monthly,2026-01,2026-01-01,Tanger-Tétouan-Al Hoceïma,overdue_end,0.0
+monthly,2026-01,2026-01-01,Tanger-Tétouan-Al Hoceïma,rework_rate,0.1349206349206349
+monthly,2026-01,2026-01-01,Tanger-Tétouan-Al Hoceïma,sla_p1,0.3333333333333333
+monthly,2026-01,2026-01-01,Tanger-Tétouan-Al Hoceïma,sla_rate,0.8671875
+monthly,2026-01,2026-01-01,Tanger-Tétouan-Al Hoceïma,utilisation,0.8015644531249999
+monthly,2026-02,2026-02-01,Casablanca-Settat,avg_resolution_h,79.7504267461887
+monthly,2026-02,2026-02-01,Casablanca-Settat,backlog_per_tech,4.571428571428571
+monthly,2026-02,2026-02-01,Casablanca-Settat,closed,178.0
+monthly,2026-02,2026-02-01,Casablanca-Settat,created,194.0
+monthly,2026-02,2026-02-01,Casablanca-Settat,due,176.0
+monthly,2026-02,2026-02-01,Casablanca-Settat,open_end,32.0
+monthly,2026-02,2026-02-01,Casablanca-Settat,overdue_end,2.0
+monthly,2026-02,2026-02-01,Casablanca-Settat,rework_rate,0.1067415730337078
+monthly,2026-02,2026-02-01,Casablanca-Settat,sla_p1,0.6666666666666666
+monthly,2026-02,2026-02-01,Casablanca-Settat,sla_rate,0.9318181818181818
+monthly,2026-02,2026-02-01,Casablanca-Settat,utilisation,0.8537173507462686
+monthly,2026-02,2026-02-01,Fès-Meknès,avg_resolution_h,88.38253998546907
+monthly,2026-02,2026-02-01,Fès-Meknès,backlog_per_tech,4.25
+monthly,2026-02,2026-02-01,Fès-Meknès,closed,101.0
+monthly,2026-02,2026-02-01,Fès-Meknès,created,106.0
+monthly,2026-02,2026-02-01,Fès-Meknès,due,110.0
+monthly,2026-02,2026-02-01,Fès-Meknès,open_end,17.0
+monthly,2026-02,2026-02-01,Fès-Meknès,overdue_end,3.0
+monthly,2026-02,2026-02-01,Fès-Meknès,rework_rate,0.1188118811881188
+monthly,2026-02,2026-02-01,Fès-Meknès,sla_p1,0.8333333333333334
+monthly,2026-02,2026-02-01,Fès-Meknès,sla_rate,0.7545454545454545
+monthly,2026-02,2026-02-01,Fès-Meknès,utilisation,0.6581430921052632
+monthly,2026-02,2026-02-01,Global,absence_rate,0.0630434782608695
+monthly,2026-02,2026-02-01,Global,aged_14_end,1.0
+monthly,2026-02,2026-02-01,Global,avg_cost_mad,3112.006520376176
+monthly,2026-02,2026-02-01,Global,avg_resolution_h,82.88445890318243
+monthly,2026-02,2026-02-01,Global,cancelled,14.0
+monthly,2026-02,2026-02-01,Global,closed,641.0
+monthly,2026-02,2026-02-01,Global,cost_closed_mad,1985460.16
+monthly,2026-02,2026-02-01,Global,created,660.0
+monthly,2026-02,2026-02-01,Global,cross_region_share,0.1014040561622464
+monthly,2026-02,2026-02-01,Global,due,644.0
+monthly,2026-02,2026-02-01,Global,open_end,89.0
+monthly,2026-02,2026-02-01,Global,overdue_end,9.0
+monthly,2026-02,2026-02-01,Global,overtime_h,14.244
+monthly,2026-02,2026-02-01,Global,rework_rate,0.0998439937597504
+monthly,2026-02,2026-02-01,Global,sla_met,574.0
+monthly,2026-02,2026-02-01,Global,sla_p1,0.7931034482758621
+monthly,2026-02,2026-02-01,Global,sla_rate,0.8913043478260869
+monthly,2026-02,2026-02-01,Global,snapshot_open,89.0
+monthly,2026-02,2026-02-01,Global,unassigned_end,68.0
+monthly,2026-02,2026-02-01,Global,utilisation,0.7747546403712297
+monthly,2026-02,2026-02-01,Marrakech-Safi,avg_resolution_h,81.51147620818436
+monthly,2026-02,2026-02-01,Marrakech-Safi,backlog_per_tech,2.0
+monthly,2026-02,2026-02-01,Marrakech-Safi,closed,114.0
+monthly,2026-02,2026-02-01,Marrakech-Safi,created,108.0
+monthly,2026-02,2026-02-01,Marrakech-Safi,due,112.0
+monthly,2026-02,2026-02-01,Marrakech-Safi,open_end,8.0
+monthly,2026-02,2026-02-01,Marrakech-Safi,overdue_end,1.0
+monthly,2026-02,2026-02-01,Marrakech-Safi,rework_rate,0.087719298245614
+monthly,2026-02,2026-02-01,Marrakech-Safi,sla_p1,0.9333333333333332
+monthly,2026-02,2026-02-01,Marrakech-Safi,sla_rate,0.9464285714285714
+monthly,2026-02,2026-02-01,Marrakech-Safi,utilisation,0.6654166666666667
+monthly,2026-02,2026-02-01,Rabat-Salé-Kénitra,avg_resolution_h,77.6915398959962
+monthly,2026-02,2026-02-01,Rabat-Salé-Kénitra,backlog_per_tech,4.4
+monthly,2026-02,2026-02-01,Rabat-Salé-Kénitra,closed,159.0
+monthly,2026-02,2026-02-01,Rabat-Salé-Kénitra,created,162.0
+monthly,2026-02,2026-02-01,Rabat-Salé-Kénitra,due,159.0
+monthly,2026-02,2026-02-01,Rabat-Salé-Kénitra,open_end,22.0
+monthly,2026-02,2026-02-01,Rabat-Salé-Kénitra,overdue_end,2.0
+monthly,2026-02,2026-02-01,Rabat-Salé-Kénitra,rework_rate,0.10062893081761
+monthly,2026-02,2026-02-01,Rabat-Salé-Kénitra,sla_p1,0.6842105263157895
+monthly,2026-02,2026-02-01,Rabat-Salé-Kénitra,sla_rate,0.8930817610062893
+monthly,2026-02,2026-02-01,Rabat-Salé-Kénitra,utilisation,0.8486580459770114
+monthly,2026-02,2026-02-01,Tanger-Tétouan-Al Hoceïma,avg_resolution_h,93.9490171504446
+monthly,2026-02,2026-02-01,Tanger-Tétouan-Al Hoceïma,backlog_per_tech,3.333333333333333
+monthly,2026-02,2026-02-01,Tanger-Tétouan-Al Hoceïma,closed,89.0
+monthly,2026-02,2026-02-01,Tanger-Tétouan-Al Hoceïma,created,90.0
+monthly,2026-02,2026-02-01,Tanger-Tétouan-Al Hoceïma,due,87.0
+monthly,2026-02,2026-02-01,Tanger-Tétouan-Al Hoceïma,open_end,10.0
+monthly,2026-02,2026-02-01,Tanger-Tétouan-Al Hoceïma,overdue_end,1.0
+monthly,2026-02,2026-02-01,Tanger-Tétouan-Al Hoceïma,rework_rate,0.0786516853932584
+monthly,2026-02,2026-02-01,Tanger-Tétouan-Al Hoceïma,sla_p1,1.0
+monthly,2026-02,2026-02-01,Tanger-Tétouan-Al Hoceïma,sla_rate,0.9080459770114944
+monthly,2026-02,2026-02-01,Tanger-Tétouan-Al Hoceïma,utilisation,0.7756398305084745
+monthly,2026-03,2026-03-01,Casablanca-Settat,avg_resolution_h,90.9017432362634
+monthly,2026-03,2026-03-01,Casablanca-Settat,backlog_per_tech,3.142857142857143
+monthly,2026-03,2026-03-01,Casablanca-Settat,closed,231.0
+monthly,2026-03,2026-03-01,Casablanca-Settat,created,224.0
+monthly,2026-03,2026-03-01,Casablanca-Settat,due,229.0
+monthly,2026-03,2026-03-01,Casablanca-Settat,open_end,22.0
+monthly,2026-03,2026-03-01,Casablanca-Settat,overdue_end,2.0
+monthly,2026-03,2026-03-01,Casablanca-Settat,rework_rate,0.0909090909090909
+monthly,2026-03,2026-03-01,Casablanca-Settat,sla_p1,0.4615384615384615
+monthly,2026-03,2026-03-01,Casablanca-Settat,sla_rate,0.8864628820960698
+monthly,2026-03,2026-03-01,Casablanca-Settat,utilisation,0.8360114436619717
+monthly,2026-03,2026-03-01,Fès-Meknès,avg_resolution_h,99.9238042930709
+monthly,2026-03,2026-03-01,Fès-Meknès,backlog_per_tech,3.0
+monthly,2026-03,2026-03-01,Fès-Meknès,closed,128.0
+monthly,2026-03,2026-03-01,Fès-Meknès,created,124.0
+monthly,2026-03,2026-03-01,Fès-Meknès,due,120.0
+monthly,2026-03,2026-03-01,Fès-Meknès,open_end,12.0
+monthly,2026-03,2026-03-01,Fès-Meknès,overdue_end,0.0
+monthly,2026-03,2026-03-01,Fès-Meknès,rework_rate,0.1328125
+monthly,2026-03,2026-03-01,Fès-Meknès,sla_p1,0.6666666666666666
+monthly,2026-03,2026-03-01,Fès-Meknès,sla_rate,0.7333333333333333
+monthly,2026-03,2026-03-01,Fès-Meknès,utilisation,0.7077921511627906
+monthly,2026-03,2026-03-01,Global,absence_rate,0.0711462450592885
+monthly,2026-03,2026-03-01,Global,aged_14_end,0.0
+monthly,2026-03,2026-03-01,Global,avg_cost_mad,3074.852750977836
+monthly,2026-03,2026-03-01,Global,avg_resolution_h,87.12435798785377
+monthly,2026-03,2026-03-01,Global,cancelled,12.0
+monthly,2026-03,2026-03-01,Global,closed,774.0
+monthly,2026-03,2026-03-01,Global,cost_closed_mad,2358412.06
+monthly,2026-03,2026-03-01,Global,created,771.0
+monthly,2026-03,2026-03-01,Global,cross_region_share,0.1059431524547803
+monthly,2026-03,2026-03-01,Global,due,748.0
+monthly,2026-03,2026-03-01,Global,open_end,74.0
+monthly,2026-03,2026-03-01,Global,overdue_end,2.0
+monthly,2026-03,2026-03-01,Global,overtime_h,15.642
+monthly,2026-03,2026-03-01,Global,rework_rate,0.1020671834625323
+monthly,2026-03,2026-03-01,Global,sla_met,651.0
+monthly,2026-03,2026-03-01,Global,sla_p1,0.6153846153846154
+monthly,2026-03,2026-03-01,Global,sla_rate,0.8703208556149733
+monthly,2026-03,2026-03-01,Global,snapshot_open,74.0
+monthly,2026-03,2026-03-01,Global,unassigned_end,54.0
+monthly,2026-03,2026-03-01,Global,utilisation,0.7949492021276596
+monthly,2026-03,2026-03-01,Marrakech-Safi,avg_resolution_h,84.76030684257536
+monthly,2026-03,2026-03-01,Marrakech-Safi,backlog_per_tech,1.75
+monthly,2026-03,2026-03-01,Marrakech-Safi,closed,133.0
+monthly,2026-03,2026-03-01,Marrakech-Safi,created,135.0
+monthly,2026-03,2026-03-01,Marrakech-Safi,due,128.0
+monthly,2026-03,2026-03-01,Marrakech-Safi,open_end,7.0
+monthly,2026-03,2026-03-01,Marrakech-Safi,overdue_end,0.0
+monthly,2026-03,2026-03-01,Marrakech-Safi,rework_rate,0.1278195488721804
+monthly,2026-03,2026-03-01,Marrakech-Safi,sla_p1,0.5714285714285714
+monthly,2026-03,2026-03-01,Marrakech-Safi,sla_rate,0.8828125
+monthly,2026-03,2026-03-01,Marrakech-Safi,utilisation,0.7431787974683544
+monthly,2026-03,2026-03-01,Rabat-Salé-Kénitra,avg_resolution_h,78.14205383696968
+monthly,2026-03,2026-03-01,Rabat-Salé-Kénitra,backlog_per_tech,4.4
+monthly,2026-03,2026-03-01,Rabat-Salé-Kénitra,closed,169.0
+monthly,2026-03,2026-03-01,Rabat-Salé-Kénitra,created,173.0
+monthly,2026-03,2026-03-01,Rabat-Salé-Kénitra,due,159.0
+monthly,2026-03,2026-03-01,Rabat-Salé-Kénitra,open_end,22.0
+monthly,2026-03,2026-03-01,Rabat-Salé-Kénitra,overdue_end,0.0
+monthly,2026-03,2026-03-01,Rabat-Salé-Kénitra,rework_rate,0.0828402366863905
+monthly,2026-03,2026-03-01,Rabat-Salé-Kénitra,sla_p1,0.6666666666666666
+monthly,2026-03,2026-03-01,Rabat-Salé-Kénitra,sla_rate,0.9433962264150944
+monthly,2026-03,2026-03-01,Rabat-Salé-Kénitra,utilisation,0.8245416666666666
+monthly,2026-03,2026-03-01,Tanger-Tétouan-Al Hoceïma,avg_resolution_h,81.12013749556186
+monthly,2026-03,2026-03-01,Tanger-Tétouan-Al Hoceïma,backlog_per_tech,3.6666666666666665
+monthly,2026-03,2026-03-01,Tanger-Tétouan-Al Hoceïma,closed,113.0
+monthly,2026-03,2026-03-01,Tanger-Tétouan-Al Hoceïma,created,115.0
+monthly,2026-03,2026-03-01,Tanger-Tétouan-Al Hoceïma,due,112.0
+monthly,2026-03,2026-03-01,Tanger-Tétouan-Al Hoceïma,open_end,11.0
+monthly,2026-03,2026-03-01,Tanger-Tétouan-Al Hoceïma,overdue_end,0.0
+monthly,2026-03,2026-03-01,Tanger-Tétouan-Al Hoceïma,rework_rate,0.0884955752212389
+monthly,2026-03,2026-03-01,Tanger-Tétouan-Al Hoceïma,sla_p1,0.7272727272727273
+monthly,2026-03,2026-03-01,Tanger-Tétouan-Al Hoceïma,sla_rate,0.8660714285714286
+monthly,2026-03,2026-03-01,Tanger-Tétouan-Al Hoceïma,utilisation,0.839087890625
+monthly,2026-04,2026-04-01,Casablanca-Settat,avg_resolution_h,80.71192902846734
+monthly,2026-04,2026-04-01,Casablanca-Settat,backlog_per_tech,3.7142857142857135
+monthly,2026-04,2026-04-01,Casablanca-Settat,closed,228.0
+monthly,2026-04,2026-04-01,Casablanca-Settat,created,241.0
+monthly,2026-04,2026-04-01,Casablanca-Settat,due,224.0
+monthly,2026-04,2026-04-01,Casablanca-Settat,open_end,26.0
+monthly,2026-04,2026-04-01,Casablanca-Settat,overdue_end,0.0
+monthly,2026-04,2026-04-01,Casablanca-Settat,rework_rate,0.1271929824561403
+monthly,2026-04,2026-04-01,Casablanca-Settat,sla_p1,0.55
+monthly,2026-04,2026-04-01,Casablanca-Settat,sla_rate,0.8928571428571429
+monthly,2026-04,2026-04-01,Casablanca-Settat,utilisation,0.7716688741721855
+monthly,2026-04,2026-04-01,Fès-Meknès,avg_resolution_h,89.7341561367847
+monthly,2026-04,2026-04-01,Fès-Meknès,backlog_per_tech,3.25
+monthly,2026-04,2026-04-01,Fès-Meknès,closed,108.0
+monthly,2026-04,2026-04-01,Fès-Meknès,created,109.0
+monthly,2026-04,2026-04-01,Fès-Meknès,due,114.0
+monthly,2026-04,2026-04-01,Fès-Meknès,open_end,13.0
+monthly,2026-04,2026-04-01,Fès-Meknès,overdue_end,2.0
+monthly,2026-04,2026-04-01,Fès-Meknès,rework_rate,0.1388888888888889
+monthly,2026-04,2026-04-01,Fès-Meknès,sla_p1,0.5
+monthly,2026-04,2026-04-01,Fès-Meknès,sla_rate,0.6842105263157895
+monthly,2026-04,2026-04-01,Fès-Meknès,utilisation,0.6027591463414634
+monthly,2026-04,2026-04-01,Global,absence_rate,0.0494071146245059
+monthly,2026-04,2026-04-01,Global,aged_14_end,0.0
+monthly,2026-04,2026-04-01,Global,avg_cost_mad,3093.222183098592
+monthly,2026-04,2026-04-01,Global,avg_resolution_h,78.5878387188253
+monthly,2026-04,2026-04-01,Global,cancelled,20.0
+monthly,2026-04,2026-04-01,Global,closed,711.0
+monthly,2026-04,2026-04-01,Global,cost_closed_mad,2196187.75
+monthly,2026-04,2026-04-01,Global,created,746.0
+monthly,2026-04,2026-04-01,Global,cross_region_share,0.1153305203938115
+monthly,2026-04,2026-04-01,Global,due,726.0
+monthly,2026-04,2026-04-01,Global,open_end,89.0
+monthly,2026-04,2026-04-01,Global,overdue_end,2.0
+monthly,2026-04,2026-04-01,Global,overtime_h,16.705000000000002
+monthly,2026-04,2026-04-01,Global,rework_rate,0.1125175808720112
+monthly,2026-04,2026-04-01,Global,sla_met,623.0
+monthly,2026-04,2026-04-01,Global,sla_p1,0.6438356164383562
+monthly,2026-04,2026-04-01,Global,sla_rate,0.8581267217630854
+monthly,2026-04,2026-04-01,Global,snapshot_open,89.0
+monthly,2026-04,2026-04-01,Global,unassigned_end,75.0
+monthly,2026-04,2026-04-01,Global,utilisation,0.7207772869022869
+monthly,2026-04,2026-04-01,Marrakech-Safi,avg_resolution_h,66.21100101574199
+monthly,2026-04,2026-04-01,Marrakech-Safi,backlog_per_tech,4.25
+monthly,2026-04,2026-04-01,Marrakech-Safi,closed,126.0
+monthly,2026-04,2026-04-01,Marrakech-Safi,created,141.0
+monthly,2026-04,2026-04-01,Marrakech-Safi,due,126.0
+monthly,2026-04,2026-04-01,Marrakech-Safi,open_end,17.0
+monthly,2026-04,2026-04-01,Marrakech-Safi,overdue_end,0.0
+monthly,2026-04,2026-04-01,Marrakech-Safi,rework_rate,0.1269841269841269
+monthly,2026-04,2026-04-01,Marrakech-Safi,sla_p1,0.75
+monthly,2026-04,2026-04-01,Marrakech-Safi,sla_rate,0.8571428571428571
+monthly,2026-04,2026-04-01,Marrakech-Safi,utilisation,0.7066697530864198
+monthly,2026-04,2026-04-01,Rabat-Salé-Kénitra,avg_resolution_h,80.37485493242394
+monthly,2026-04,2026-04-01,Rabat-Salé-Kénitra,backlog_per_tech,4.6
+monthly,2026-04,2026-04-01,Rabat-Salé-Kénitra,closed,147.0
+monthly,2026-04,2026-04-01,Rabat-Salé-Kénitra,created,149.0
+monthly,2026-04,2026-04-01,Rabat-Salé-Kénitra,due,153.0
+monthly,2026-04,2026-04-01,Rabat-Salé-Kénitra,open_end,23.0
+monthly,2026-04,2026-04-01,Rabat-Salé-Kénitra,overdue_end,0.0
+monthly,2026-04,2026-04-01,Rabat-Salé-Kénitra,rework_rate,0.0612244897959183
+monthly,2026-04,2026-04-01,Rabat-Salé-Kénitra,sla_p1,0.7142857142857143
+monthly,2026-04,2026-04-01,Rabat-Salé-Kénitra,sla_rate,0.9084967320261438
+monthly,2026-04,2026-04-01,Rabat-Salé-Kénitra,utilisation,0.7087735849056606
+monthly,2026-04,2026-04-01,Tanger-Tétouan-Al Hoceïma,avg_resolution_h,74.75151808599685
+monthly,2026-04,2026-04-01,Tanger-Tétouan-Al Hoceïma,backlog_per_tech,3.333333333333333
+monthly,2026-04,2026-04-01,Tanger-Tétouan-Al Hoceïma,closed,102.0
+monthly,2026-04,2026-04-01,Tanger-Tétouan-Al Hoceïma,created,106.0
+monthly,2026-04,2026-04-01,Tanger-Tétouan-Al Hoceïma,due,109.0
+monthly,2026-04,2026-04-01,Tanger-Tétouan-Al Hoceïma,open_end,10.0
+monthly,2026-04,2026-04-01,Tanger-Tétouan-Al Hoceïma,overdue_end,0.0
+monthly,2026-04,2026-04-01,Tanger-Tétouan-Al Hoceïma,rework_rate,0.1078431372549019
+monthly,2026-04,2026-04-01,Tanger-Tétouan-Al Hoceïma,sla_p1,0.8181818181818182
+monthly,2026-04,2026-04-01,Tanger-Tétouan-Al Hoceïma,sla_rate,0.8990825688073395
+monthly,2026-04,2026-04-01,Tanger-Tétouan-Al Hoceïma,utilisation,0.7930389344262296
+monthly,2026-05,2026-05-01,Casablanca-Settat,avg_resolution_h,87.75928918542448
+monthly,2026-05,2026-05-01,Casablanca-Settat,backlog_per_tech,4.142857142857143
+monthly,2026-05,2026-05-01,Casablanca-Settat,closed,230.0
+monthly,2026-05,2026-05-01,Casablanca-Settat,created,240.0
+monthly,2026-05,2026-05-01,Casablanca-Settat,due,246.0
+monthly,2026-05,2026-05-01,Casablanca-Settat,open_end,29.0
+monthly,2026-05,2026-05-01,Casablanca-Settat,overdue_end,2.0
+monthly,2026-05,2026-05-01,Casablanca-Settat,rework_rate,0.0826086956521739
+monthly,2026-05,2026-05-01,Casablanca-Settat,sla_p1,0.7307692307692307
+monthly,2026-05,2026-05-01,Casablanca-Settat,sla_rate,0.8943089430894309
+monthly,2026-05,2026-05-01,Casablanca-Settat,utilisation,0.8659445488721804
+monthly,2026-05,2026-05-01,Fès-Meknès,avg_resolution_h,99.6005395718299
+monthly,2026-05,2026-05-01,Fès-Meknès,backlog_per_tech,3.25
+monthly,2026-05,2026-05-01,Fès-Meknès,closed,125.0
+monthly,2026-05,2026-05-01,Fès-Meknès,created,126.0
+monthly,2026-05,2026-05-01,Fès-Meknès,due,130.0
+monthly,2026-05,2026-05-01,Fès-Meknès,open_end,13.0
+monthly,2026-05,2026-05-01,Fès-Meknès,overdue_end,3.0
+monthly,2026-05,2026-05-01,Fès-Meknès,rework_rate,0.152
+monthly,2026-05,2026-05-01,Fès-Meknès,sla_p1,0.4285714285714285
+monthly,2026-05,2026-05-01,Fès-Meknès,sla_rate,0.5615384615384615
+monthly,2026-05,2026-05-01,Fès-Meknès,utilisation,0.6860472972972973
+monthly,2026-05,2026-05-01,Global,absence_rate,0.1076604554865424
+monthly,2026-05,2026-05-01,Global,aged_14_end,0.0
+monthly,2026-05,2026-05-01,Global,avg_cost_mad,3156.785080428954
+monthly,2026-05,2026-05-01,Global,avg_resolution_h,85.88763367642763
+monthly,2026-05,2026-05-01,Global,cancelled,22.0
+monthly,2026-05,2026-05-01,Global,closed,748.0
+monthly,2026-05,2026-05-01,Global,cost_closed_mad,2354961.67
+monthly,2026-05,2026-05-01,Global,created,776.0
+monthly,2026-05,2026-05-01,Global,cross_region_share,0.1564171122994652
+monthly,2026-05,2026-05-01,Global,due,779.0
+monthly,2026-05,2026-05-01,Global,open_end,95.0
+monthly,2026-05,2026-05-01,Global,overdue_end,10.0
+monthly,2026-05,2026-05-01,Global,overtime_h,14.064
+monthly,2026-05,2026-05-01,Global,rework_rate,0.0895721925133689
+monthly,2026-05,2026-05-01,Global,sla_met,656.0
+monthly,2026-05,2026-05-01,Global,sla_p1,0.6746987951807228
+monthly,2026-05,2026-05-01,Global,sla_rate,0.8421052631578947
+monthly,2026-05,2026-05-01,Global,snapshot_open,95.0
+monthly,2026-05,2026-05-01,Global,unassigned_end,80.0
+monthly,2026-05,2026-05-01,Global,utilisation,0.8207207076566126
+monthly,2026-05,2026-05-01,Marrakech-Safi,avg_resolution_h,88.54077201155037
+monthly,2026-05,2026-05-01,Marrakech-Safi,backlog_per_tech,4.25
+monthly,2026-05,2026-05-01,Marrakech-Safi,closed,145.0
+monthly,2026-05,2026-05-01,Marrakech-Safi,created,151.0
+monthly,2026-05,2026-05-01,Marrakech-Safi,due,150.0
+monthly,2026-05,2026-05-01,Marrakech-Safi,open_end,17.0
+monthly,2026-05,2026-05-01,Marrakech-Safi,overdue_end,2.0
+monthly,2026-05,2026-05-01,Marrakech-Safi,rework_rate,0.0896551724137931
+monthly,2026-05,2026-05-01,Marrakech-Safi,sla_p1,0.75
+monthly,2026-05,2026-05-01,Marrakech-Safi,sla_rate,0.8733333333333333
+monthly,2026-05,2026-05-01,Marrakech-Safi,utilisation,0.8193785714285716
+monthly,2026-05,2026-05-01,Rabat-Salé-Kénitra,avg_resolution_h,70.70793851025543
+monthly,2026-05,2026-05-01,Rabat-Salé-Kénitra,backlog_per_tech,4.4
+monthly,2026-05,2026-05-01,Rabat-Salé-Kénitra,closed,151.0
+monthly,2026-05,2026-05-01,Rabat-Salé-Kénitra,created,156.0
+monthly,2026-05,2026-05-01,Rabat-Salé-Kénitra,due,156.0
+monthly,2026-05,2026-05-01,Rabat-Salé-Kénitra,open_end,22.0
+monthly,2026-05,2026-05-01,Rabat-Salé-Kénitra,overdue_end,2.0
+monthly,2026-05,2026-05-01,Rabat-Salé-Kénitra,rework_rate,0.0927152317880794
+monthly,2026-05,2026-05-01,Rabat-Salé-Kénitra,sla_p1,0.8666666666666667
+monthly,2026-05,2026-05-01,Rabat-Salé-Kénitra,sla_rate,0.9423076923076924
+monthly,2026-05,2026-05-01,Rabat-Salé-Kénitra,utilisation,0.8305318627450979
+monthly,2026-05,2026-05-01,Tanger-Tétouan-Al Hoceïma,avg_resolution_h,83.44263272286723
+monthly,2026-05,2026-05-01,Tanger-Tétouan-Al Hoceïma,backlog_per_tech,4.666666666666667
+monthly,2026-05,2026-05-01,Tanger-Tétouan-Al Hoceïma,closed,97.0
+monthly,2026-05,2026-05-01,Tanger-Tétouan-Al Hoceïma,created,103.0
+monthly,2026-05,2026-05-01,Tanger-Tétouan-Al Hoceïma,due,97.0
+monthly,2026-05,2026-05-01,Tanger-Tétouan-Al Hoceïma,open_end,14.0
+monthly,2026-05,2026-05-01,Tanger-Tétouan-Al Hoceïma,overdue_end,1.0
+monthly,2026-05,2026-05-01,Tanger-Tétouan-Al Hoceïma,rework_rate,0.0206185567010309
+monthly,2026-05,2026-05-01,Tanger-Tétouan-Al Hoceïma,sla_p1,0.5
+monthly,2026-05,2026-05-01,Tanger-Tétouan-Al Hoceïma,sla_rate,0.8762886597938144
+monthly,2026-05,2026-05-01,Tanger-Tétouan-Al Hoceïma,utilisation,0.879264423076923
+monthly,2026-06,2026-06-01,Casablanca-Settat,avg_resolution_h,96.39183262171277
+monthly,2026-06,2026-06-01,Casablanca-Settat,backlog_per_tech,3.0
+monthly,2026-06,2026-06-01,Casablanca-Settat,closed,206.0
+monthly,2026-06,2026-06-01,Casablanca-Settat,created,202.0
+monthly,2026-06,2026-06-01,Casablanca-Settat,due,191.0
+monthly,2026-06,2026-06-01,Casablanca-Settat,open_end,21.0
+monthly,2026-06,2026-06-01,Casablanca-Settat,overdue_end,0.0
+monthly,2026-06,2026-06-01,Casablanca-Settat,rework_rate,0.087378640776699
+monthly,2026-06,2026-06-01,Casablanca-Settat,sla_p1,0.5882352941176471
+monthly,2026-06,2026-06-01,Casablanca-Settat,sla_rate,0.8638743455497382
+monthly,2026-06,2026-06-01,Casablanca-Settat,utilisation,0.8678921232876713
+monthly,2026-06,2026-06-01,Fès-Meknès,avg_resolution_h,103.0104997093458
+monthly,2026-06,2026-06-01,Fès-Meknès,backlog_per_tech,4.5
+monthly,2026-06,2026-06-01,Fès-Meknès,closed,121.0
+monthly,2026-06,2026-06-01,Fès-Meknès,created,129.0
+monthly,2026-06,2026-06-01,Fès-Meknès,due,121.0
+monthly,2026-06,2026-06-01,Fès-Meknès,open_end,18.0
+monthly,2026-06,2026-06-01,Fès-Meknès,overdue_end,5.0
+monthly,2026-06,2026-06-01,Fès-Meknès,rework_rate,0.140495867768595
+monthly,2026-06,2026-06-01,Fès-Meknès,sla_p1,0.4285714285714285
+monthly,2026-06,2026-06-01,Fès-Meknès,sla_rate,0.743801652892562
+monthly,2026-06,2026-06-01,Fès-Meknès,utilisation,0.6774687500000001
+monthly,2026-06,2026-06-01,Global,absence_rate,0.075098814229249
+monthly,2026-06,2026-06-01,Global,aged_14_end,0.0
+monthly,2026-06,2026-06-01,Global,avg_cost_mad,3065.662341772152
+monthly,2026-06,2026-06-01,Global,avg_resolution_h,91.15623158945756
+monthly,2026-06,2026-06-01,Global,cancelled,16.0
+monthly,2026-06,2026-06-01,Global,closed,795.0
+monthly,2026-06,2026-06-01,Global,cost_closed_mad,2421873.25
+monthly,2026-06,2026-06-01,Global,created,802.0
+monthly,2026-06,2026-06-01,Global,cross_region_share,0.1257861635220125
+monthly,2026-06,2026-06-01,Global,due,765.0
+monthly,2026-06,2026-06-01,Global,open_end,86.0
+monthly,2026-06,2026-06-01,Global,overdue_end,5.0
+monthly,2026-06,2026-06-01,Global,overtime_h,15.893
+monthly,2026-06,2026-06-01,Global,rework_rate,0.1044025157232704
+monthly,2026-06,2026-06-01,Global,sla_met,654.0
+monthly,2026-06,2026-06-01,Global,sla_p1,0.6923076923076923
+monthly,2026-06,2026-06-01,Global,sla_rate,0.8549019607843137
+monthly,2026-06,2026-06-01,Global,snapshot_open,86.0
+monthly,2026-06,2026-06-01,Global,unassigned_end,66.0
+monthly,2026-06,2026-06-01,Global,utilisation,0.8357451923076924
+monthly,2026-06,2026-06-01,Marrakech-Safi,avg_resolution_h,92.97385678616952
+monthly,2026-06,2026-06-01,Marrakech-Safi,backlog_per_tech,4.75
+monthly,2026-06,2026-06-01,Marrakech-Safi,closed,157.0
+monthly,2026-06,2026-06-01,Marrakech-Safi,created,165.0
+monthly,2026-06,2026-06-01,Marrakech-Safi,due,151.0
+monthly,2026-06,2026-06-01,Marrakech-Safi,open_end,19.0
+monthly,2026-06,2026-06-01,Marrakech-Safi,overdue_end,0.0
+monthly,2026-06,2026-06-01,Marrakech-Safi,rework_rate,0.1210191082802547
+monthly,2026-06,2026-06-01,Marrakech-Safi,sla_p1,0.6875
+monthly,2026-06,2026-06-01,Marrakech-Safi,sla_rate,0.8211920529801324
+monthly,2026-06,2026-06-01,Marrakech-Safi,utilisation,0.8592465277777778
+monthly,2026-06,2026-06-01,Rabat-Salé-Kénitra,avg_resolution_h,82.74301003347189
+monthly,2026-06,2026-06-01,Rabat-Salé-Kénitra,backlog_per_tech,3.0
+monthly,2026-06,2026-06-01,Rabat-Salé-Kénitra,closed,171.0
+monthly,2026-06,2026-06-01,Rabat-Salé-Kénitra,created,165.0
+monthly,2026-06,2026-06-01,Rabat-Salé-Kénitra,due,160.0
+monthly,2026-06,2026-06-01,Rabat-Salé-Kénitra,open_end,15.0
+monthly,2026-06,2026-06-01,Rabat-Salé-Kénitra,overdue_end,0.0
+monthly,2026-06,2026-06-01,Rabat-Salé-Kénitra,rework_rate,0.0935672514619883
+monthly,2026-06,2026-06-01,Rabat-Salé-Kénitra,sla_p1,0.8333333333333334
+monthly,2026-06,2026-06-01,Rabat-Salé-Kénitra,sla_rate,0.925
+monthly,2026-06,2026-06-01,Rabat-Salé-Kénitra,utilisation,0.8592377450980394
+monthly,2026-06,2026-06-01,Tanger-Tétouan-Al Hoceïma,avg_resolution_h,81.44475641116254
+monthly,2026-06,2026-06-01,Tanger-Tétouan-Al Hoceïma,backlog_per_tech,4.333333333333333
+monthly,2026-06,2026-06-01,Tanger-Tétouan-Al Hoceïma,closed,140.0
+monthly,2026-06,2026-06-01,Tanger-Tétouan-Al Hoceïma,created,141.0
+monthly,2026-06,2026-06-01,Tanger-Tétouan-Al Hoceïma,due,142.0
+monthly,2026-06,2026-06-01,Tanger-Tétouan-Al Hoceïma,open_end,13.0
+monthly,2026-06,2026-06-01,Tanger-Tétouan-Al Hoceïma,overdue_end,0.0
+monthly,2026-06,2026-06-01,Tanger-Tétouan-Al Hoceïma,rework_rate,0.0928571428571428
+monthly,2026-06,2026-06-01,Tanger-Tétouan-Al Hoceïma,sla_p1,0.8461538461538461
+monthly,2026-06,2026-06-01,Tanger-Tétouan-Al Hoceïma,sla_rate,0.8943661971830986
+monthly,2026-06,2026-06-01,Tanger-Tétouan-Al Hoceïma,utilisation,0.906267578125
+monthly,2026-07,2026-07-01,Casablanca-Settat,avg_resolution_h,89.03463550908852
+monthly,2026-07,2026-07-01,Casablanca-Settat,backlog_per_tech,4.142857142857143
+monthly,2026-07,2026-07-01,Casablanca-Settat,closed,280.0
+monthly,2026-07,2026-07-01,Casablanca-Settat,created,297.0
+monthly,2026-07,2026-07-01,Casablanca-Settat,due,261.0
+monthly,2026-07,2026-07-01,Casablanca-Settat,open_end,29.0
+monthly,2026-07,2026-07-01,Casablanca-Settat,overdue_end,0.0
+monthly,2026-07,2026-07-01,Casablanca-Settat,rework_rate,0.1142857142857142
+monthly,2026-07,2026-07-01,Casablanca-Settat,sla_p1,0.7894736842105263
+monthly,2026-07,2026-07-01,Casablanca-Settat,sla_rate,0.9195402298850576
+monthly,2026-07,2026-07-01,Casablanca-Settat,utilisation,0.9680738636363636
+monthly,2026-07,2026-07-01,Fès-Meknès,avg_resolution_h,95.84139493101296
+monthly,2026-07,2026-07-01,Fès-Meknès,backlog_per_tech,2.5
+monthly,2026-07,2026-07-01,Fès-Meknès,closed,145.0
+monthly,2026-07,2026-07-01,Fès-Meknès,created,140.0
+monthly,2026-07,2026-07-01,Fès-Meknès,due,139.0
+monthly,2026-07,2026-07-01,Fès-Meknès,open_end,10.0
+monthly,2026-07,2026-07-01,Fès-Meknès,overdue_end,0.0
+monthly,2026-07,2026-07-01,Fès-Meknès,rework_rate,0.1448275862068965
+monthly,2026-07,2026-07-01,Fès-Meknès,sla_p1,0.5833333333333334
+monthly,2026-07,2026-07-01,Fès-Meknès,sla_rate,0.7410071942446043
+monthly,2026-07,2026-07-01,Fès-Meknès,utilisation,0.7779199438202248
+monthly,2026-07,2026-07-01,Global,absence_rate,0.0737240075614367
+monthly,2026-07,2026-07-01,Global,aged_14_end,2.0
+monthly,2026-07,2026-07-01,Global,avg_cost_mad,3087.416035049288
+monthly,2026-07,2026-07-01,Global,avg_resolution_h,90.63903221308536
+monthly,2026-07,2026-07-01,Global,cancelled,16.0
+monthly,2026-07,2026-07-01,Global,closed,919.0
+monthly,2026-07,2026-07-01,Global,cost_closed_mad,2818810.84
+monthly,2026-07,2026-07-01,Global,created,947.0
+monthly,2026-07,2026-07-01,Global,cross_region_share,0.1229597388465723
+monthly,2026-07,2026-07-01,Global,due,869.0
+monthly,2026-07,2026-07-01,Global,open_end,98.0
+monthly,2026-07,2026-07-01,Global,overdue_end,0.0
+monthly,2026-07,2026-07-01,Global,overtime_h,20.694
+monthly,2026-07,2026-07-01,Global,rework_rate,0.1088139281828074
+monthly,2026-07,2026-07-01,Global,sla_met,751.0
+monthly,2026-07,2026-07-01,Global,sla_p1,0.696969696969697
+monthly,2026-07,2026-07-01,Global,sla_rate,0.8642117376294591
+monthly,2026-07,2026-07-01,Global,snapshot_open,99.0
+monthly,2026-07,2026-07-01,Global,unassigned_end,78.0
+monthly,2026-07,2026-07-01,Global,utilisation,0.8975293367346939
+monthly,2026-07,2026-07-01,Marrakech-Safi,avg_resolution_h,85.51208439027491
+monthly,2026-07,2026-07-01,Marrakech-Safi,backlog_per_tech,3.75
+monthly,2026-07,2026-07-01,Marrakech-Safi,closed,160.0
+monthly,2026-07,2026-07-01,Marrakech-Safi,created,157.0
+monthly,2026-07,2026-07-01,Marrakech-Safi,due,158.0
+monthly,2026-07,2026-07-01,Marrakech-Safi,open_end,15.0
+monthly,2026-07,2026-07-01,Marrakech-Safi,overdue_end,0.0
+monthly,2026-07,2026-07-01,Marrakech-Safi,rework_rate,0.11875
+monthly,2026-07,2026-07-01,Marrakech-Safi,sla_p1,0.8461538461538461
+monthly,2026-07,2026-07-01,Marrakech-Safi,sla_rate,0.8987341772151899
+monthly,2026-07,2026-07-01,Marrakech-Safi,utilisation,0.7881630434782609
+monthly,2026-07,2026-07-01,Rabat-Salé-Kénitra,avg_resolution_h,89.18815762917896
+monthly,2026-07,2026-07-01,Rabat-Salé-Kénitra,backlog_per_tech,5.4
+monthly,2026-07,2026-07-01,Rabat-Salé-Kénitra,closed,185.0
+monthly,2026-07,2026-07-01,Rabat-Salé-Kénitra,created,198.0
+monthly,2026-07,2026-07-01,Rabat-Salé-Kénitra,due,177.0
+monthly,2026-07,2026-07-01,Rabat-Salé-Kénitra,open_end,27.0
+monthly,2026-07,2026-07-01,Rabat-Salé-Kénitra,overdue_end,0.0
+monthly,2026-07,2026-07-01,Rabat-Salé-Kénitra,rework_rate,0.0918918918918919
+monthly,2026-07,2026-07-01,Rabat-Salé-Kénitra,sla_p1,0.6666666666666666
+monthly,2026-07,2026-07-01,Rabat-Salé-Kénitra,sla_rate,0.8587570621468926
+monthly,2026-07,2026-07-01,Rabat-Salé-Kénitra,utilisation,0.965800824175824
+monthly,2026-07,2026-07-01,Tanger-Tétouan-Al Hoceïma,avg_resolution_h,95.89817270095098
+monthly,2026-07,2026-07-01,Tanger-Tétouan-Al Hoceïma,backlog_per_tech,5.666666666666667
+monthly,2026-07,2026-07-01,Tanger-Tétouan-Al Hoceïma,closed,149.0
+monthly,2026-07,2026-07-01,Tanger-Tétouan-Al Hoceïma,created,155.0
+monthly,2026-07,2026-07-01,Tanger-Tétouan-Al Hoceïma,due,134.0
+monthly,2026-07,2026-07-01,Tanger-Tétouan-Al Hoceïma,open_end,17.0
+monthly,2026-07,2026-07-01,Tanger-Tétouan-Al Hoceïma,overdue_end,0.0
+monthly,2026-07,2026-07-01,Tanger-Tétouan-Al Hoceïma,rework_rate,0.0738255033557047
+monthly,2026-07,2026-07-01,Tanger-Tétouan-Al Hoceïma,sla_p1,0.5
+monthly,2026-07,2026-07-01,Tanger-Tétouan-Al Hoceïma,sla_rate,0.8507462686567164
+monthly,2026-07,2026-07-01,Tanger-Tétouan-Al Hoceïma,utilisation,0.95425390625
+monthly,2026-08,2026-08-01,Casablanca-Settat,avg_resolution_h,110.25748551641097
+monthly,2026-08,2026-08-01,Casablanca-Settat,backlog_per_tech,5.0
+monthly,2026-08,2026-08-01,Casablanca-Settat,closed,245.0
+monthly,2026-08,2026-08-01,Casablanca-Settat,created,257.0
+monthly,2026-08,2026-08-01,Casablanca-Settat,due,280.0
+monthly,2026-08,2026-08-01,Casablanca-Settat,open_end,35.0
+monthly,2026-08,2026-08-01,Casablanca-Settat,overdue_end,4.0
+monthly,2026-08,2026-08-01,Casablanca-Settat,rework_rate,0.0979591836734693
+monthly,2026-08,2026-08-01,Casablanca-Settat,sla_p1,0.5714285714285714
+monthly,2026-08,2026-08-01,Casablanca-Settat,sla_rate,0.8428571428571429
+monthly,2026-08,2026-08-01,Casablanca-Settat,utilisation,0.9696044921875
+monthly,2026-08,2026-08-01,Fès-Meknès,avg_resolution_h,120.68828862519044
+monthly,2026-08,2026-08-01,Fès-Meknès,backlog_per_tech,7.0
+monthly,2026-08,2026-08-01,Fès-Meknès,closed,137.0
+monthly,2026-08,2026-08-01,Fès-Meknès,created,157.0
+monthly,2026-08,2026-08-01,Fès-Meknès,due,142.0
+monthly,2026-08,2026-08-01,Fès-Meknès,open_end,28.0
+monthly,2026-08,2026-08-01,Fès-Meknès,overdue_end,8.0
+monthly,2026-08,2026-08-01,Fès-Meknès,rework_rate,0.145985401459854
+monthly,2026-08,2026-08-01,Fès-Meknès,sla_p1,0.4705882352941176
+monthly,2026-08,2026-08-01,Fès-Meknès,sla_rate,0.5845070422535211
+monthly,2026-08,2026-08-01,Fès-Meknès,utilisation,0.8262362804878048
+monthly,2026-08,2026-08-01,Global,absence_rate,0.1014492753623188
+monthly,2026-08,2026-08-01,Global,aged_14_end,1.0
+monthly,2026-08,2026-08-01,Global,avg_cost_mad,3059.6629107981216
+monthly,2026-08,2026-08-01,Global,avg_resolution_h,106.19752421445928
+monthly,2026-08,2026-08-01,Global,cancelled,21.0
+monthly,2026-08,2026-08-01,Global,closed,859.0
+monthly,2026-08,2026-08-01,Global,cost_closed_mad,2606832.8
+monthly,2026-08,2026-08-01,Global,created,894.0
+monthly,2026-08,2026-08-01,Global,cross_region_share,0.1408614668218859
+monthly,2026-08,2026-08-01,Global,due,935.0
+monthly,2026-08,2026-08-01,Global,open_end,112.0
+monthly,2026-08,2026-08-01,Global,overdue_end,16.0
+monthly,2026-08,2026-08-01,Global,overtime_h,21.405
+monthly,2026-08,2026-08-01,Global,rework_rate,0.1152502910360884
+monthly,2026-08,2026-08-01,Global,sla_met,742.0
+monthly,2026-08,2026-08-01,Global,sla_p1,0.5287356321839081
+monthly,2026-08,2026-08-01,Global,sla_rate,0.7935828877005348
+monthly,2026-08,2026-08-01,Global,snapshot_open,112.0
+monthly,2026-08,2026-08-01,Global,unassigned_end,90.0
+monthly,2026-08,2026-08-01,Global,utilisation,0.9312059331797234
+monthly,2026-08,2026-08-01,Marrakech-Safi,avg_resolution_h,101.19305345881962
+monthly,2026-08,2026-08-01,Marrakech-Safi,backlog_per_tech,3.25
+monthly,2026-08,2026-08-01,Marrakech-Safi,closed,160.0
+monthly,2026-08,2026-08-01,Marrakech-Safi,created,161.0
+monthly,2026-08,2026-08-01,Marrakech-Safi,due,159.0
+monthly,2026-08,2026-08-01,Marrakech-Safi,open_end,13.0
+monthly,2026-08,2026-08-01,Marrakech-Safi,overdue_end,0.0
+monthly,2026-08,2026-08-01,Marrakech-Safi,rework_rate,0.10625
+monthly,2026-08,2026-08-01,Marrakech-Safi,sla_p1,0.55
+monthly,2026-08,2026-08-01,Marrakech-Safi,sla_rate,0.8050314465408805
+monthly,2026-08,2026-08-01,Marrakech-Safi,utilisation,0.86775
+monthly,2026-08,2026-08-01,Rabat-Salé-Kénitra,avg_resolution_h,93.94914405422264
+monthly,2026-08,2026-08-01,Rabat-Salé-Kénitra,backlog_per_tech,4.0
+monthly,2026-08,2026-08-01,Rabat-Salé-Kénitra,closed,189.0
+monthly,2026-08,2026-08-01,Rabat-Salé-Kénitra,created,188.0
+monthly,2026-08,2026-08-01,Rabat-Salé-Kénitra,due,209.0
+monthly,2026-08,2026-08-01,Rabat-Salé-Kénitra,open_end,20.0
+monthly,2026-08,2026-08-01,Rabat-Salé-Kénitra,overdue_end,1.0
+monthly,2026-08,2026-08-01,Rabat-Salé-Kénitra,rework_rate,0.1375661375661375
+monthly,2026-08,2026-08-01,Rabat-Salé-Kénitra,sla_p1,0.6
+monthly,2026-08,2026-08-01,Rabat-Salé-Kénitra,sla_rate,0.861244019138756
+monthly,2026-08,2026-08-01,Rabat-Salé-Kénitra,utilisation,0.9692776315789474
+monthly,2026-08,2026-08-01,Tanger-Tétouan-Al Hoceïma,avg_resolution_h,107.25794552648073
+monthly,2026-08,2026-08-01,Tanger-Tétouan-Al Hoceïma,backlog_per_tech,5.333333333333333
+monthly,2026-08,2026-08-01,Tanger-Tétouan-Al Hoceïma,closed,128.0
+monthly,2026-08,2026-08-01,Tanger-Tétouan-Al Hoceïma,created,131.0
+monthly,2026-08,2026-08-01,Tanger-Tétouan-Al Hoceïma,due,145.0
+monthly,2026-08,2026-08-01,Tanger-Tétouan-Al Hoceïma,open_end,16.0
+monthly,2026-08,2026-08-01,Tanger-Tétouan-Al Hoceïma,overdue_end,3.0
+monthly,2026-08,2026-08-01,Tanger-Tétouan-Al Hoceïma,rework_rate,0.09375
+monthly,2026-08,2026-08-01,Tanger-Tétouan-Al Hoceïma,sla_p1,0.3333333333333333
+monthly,2026-08,2026-08-01,Tanger-Tétouan-Al Hoceïma,sla_rate,0.7931034482758621
+monthly,2026-08,2026-08-01,Tanger-Tétouan-Al Hoceïma,utilisation,1.0363520408163265
+monthly,2026-09,2026-09-01,Casablanca-Settat,avg_resolution_h,98.8696739858837
+monthly,2026-09,2026-09-01,Casablanca-Settat,backlog_per_tech,5.285714285714286
+monthly,2026-09,2026-09-01,Casablanca-Settat,closed,217.0
+monthly,2026-09,2026-09-01,Casablanca-Settat,created,224.0
+monthly,2026-09,2026-09-01,Casablanca-Settat,due,225.0
+monthly,2026-09,2026-09-01,Casablanca-Settat,open_end,37.0
+monthly,2026-09,2026-09-01,Casablanca-Settat,overdue_end,8.0
+monthly,2026-09,2026-09-01,Casablanca-Settat,rework_rate,0.1152073732718894
+monthly,2026-09,2026-09-01,Casablanca-Settat,sla_p1,0.7391304347826086
+monthly,2026-09,2026-09-01,Casablanca-Settat,sla_rate,0.7955555555555556
+monthly,2026-09,2026-09-01,Casablanca-Settat,utilisation,0.9323777372262774
+monthly,2026-09,2026-09-01,Fès-Meknès,avg_resolution_h,108.16948349296104
+monthly,2026-09,2026-09-01,Fès-Meknès,backlog_per_tech,5.75
+monthly,2026-09,2026-09-01,Fès-Meknès,closed,133.0
+monthly,2026-09,2026-09-01,Fès-Meknès,created,132.0
+monthly,2026-09,2026-09-01,Fès-Meknès,due,127.0
+monthly,2026-09,2026-09-01,Fès-Meknès,open_end,23.0
+monthly,2026-09,2026-09-01,Fès-Meknès,overdue_end,2.0
+monthly,2026-09,2026-09-01,Fès-Meknès,rework_rate,0.1203007518796992
+monthly,2026-09,2026-09-01,Fès-Meknès,sla_p1,0.5
+monthly,2026-09,2026-09-01,Fès-Meknès,sla_rate,0.7086614173228346
+monthly,2026-09,2026-09-01,Fès-Meknès,utilisation,0.78948125
+monthly,2026-09,2026-09-01,Global,absence_rate,0.0810276679841897
+monthly,2026-09,2026-09-01,Global,aged_14_end,18.0
+monthly,2026-09,2026-09-01,Global,avg_cost_mad,3217.8692396313363
+monthly,2026-09,2026-09-01,Global,avg_resolution_h,95.47052762252736
+monthly,2026-09,2026-09-01,Global,cancelled,12.0
+monthly,2026-09,2026-09-01,Global,closed,873.0
+monthly,2026-09,2026-09-01,Global,cost_closed_mad,2793110.5
+monthly,2026-09,2026-09-01,Global,created,897.0
+monthly,2026-09,2026-09-01,Global,cross_region_share,0.138602520045819
+monthly,2026-09,2026-09-01,Global,due,862.0
+monthly,2026-09,2026-09-01,Global,open_end,124.0
+monthly,2026-09,2026-09-01,Global,overdue_end,16.0
+monthly,2026-09,2026-09-01,Global,overtime_h,28.965
+monthly,2026-09,2026-09-01,Global,rework_rate,0.1065292096219931
+monthly,2026-09,2026-09-01,Global,sla_met,709.0
+monthly,2026-09,2026-09-01,Global,sla_p1,0.6071428571428571
+monthly,2026-09,2026-09-01,Global,sla_rate,0.8225058004640371
+monthly,2026-09,2026-09-01,Global,snapshot_open,124.0
+monthly,2026-09,2026-09-01,Global,unassigned_end,105.0
+monthly,2026-09,2026-09-01,Global,utilisation,0.9323682795698924
+monthly,2026-09,2026-09-01,Marrakech-Safi,avg_resolution_h,91.85408636542732
+monthly,2026-09,2026-09-01,Marrakech-Safi,backlog_per_tech,5.5
+monthly,2026-09,2026-09-01,Marrakech-Safi,closed,181.0
+monthly,2026-09,2026-09-01,Marrakech-Safi,created,193.0
+monthly,2026-09,2026-09-01,Marrakech-Safi,due,187.0
+monthly,2026-09,2026-09-01,Marrakech-Safi,open_end,22.0
+monthly,2026-09,2026-09-01,Marrakech-Safi,overdue_end,3.0
+monthly,2026-09,2026-09-01,Marrakech-Safi,rework_rate,0.0662983425414364
+monthly,2026-09,2026-09-01,Marrakech-Safi,sla_p1,0.7058823529411765
+monthly,2026-09,2026-09-01,Marrakech-Safi,sla_rate,0.8502673796791443
+monthly,2026-09,2026-09-01,Marrakech-Safi,utilisation,0.9528882352941176
+monthly,2026-09,2026-09-01,Rabat-Salé-Kénitra,avg_resolution_h,87.79365177785348
+monthly,2026-09,2026-09-01,Rabat-Salé-Kénitra,backlog_per_tech,5.2
+monthly,2026-09,2026-09-01,Rabat-Salé-Kénitra,closed,209.0
+monthly,2026-09,2026-09-01,Rabat-Salé-Kénitra,created,215.0
+monthly,2026-09,2026-09-01,Rabat-Salé-Kénitra,due,202.0
+monthly,2026-09,2026-09-01,Rabat-Salé-Kénitra,open_end,26.0
+monthly,2026-09,2026-09-01,Rabat-Salé-Kénitra,overdue_end,3.0
+monthly,2026-09,2026-09-01,Rabat-Salé-Kénitra,rework_rate,0.1435406698564593
+monthly,2026-09,2026-09-01,Rabat-Salé-Kénitra,sla_p1,0.5
+monthly,2026-09,2026-09-01,Rabat-Salé-Kénitra,sla_rate,0.8663366336633663
+monthly,2026-09,2026-09-01,Rabat-Salé-Kénitra,utilisation,1.0221574999999998
+monthly,2026-09,2026-09-01,Tanger-Tétouan-Al Hoceïma,avg_resolution_h,94.21088121242164
+monthly,2026-09,2026-09-01,Tanger-Tétouan-Al Hoceïma,backlog_per_tech,5.333333333333333
+monthly,2026-09,2026-09-01,Tanger-Tétouan-Al Hoceïma,closed,133.0
+monthly,2026-09,2026-09-01,Tanger-Tétouan-Al Hoceïma,created,133.0
+monthly,2026-09,2026-09-01,Tanger-Tétouan-Al Hoceïma,due,121.0
+monthly,2026-09,2026-09-01,Tanger-Tétouan-Al Hoceïma,open_end,16.0
+monthly,2026-09,2026-09-01,Tanger-Tétouan-Al Hoceïma,overdue_end,0.0
+monthly,2026-09,2026-09-01,Tanger-Tétouan-Al Hoceïma,rework_rate,0.075187969924812
+monthly,2026-09,2026-09-01,Tanger-Tétouan-Al Hoceïma,sla_p1,0.5
+monthly,2026-09,2026-09-01,Tanger-Tétouan-Al Hoceïma,sla_rate,0.8760330578512396
+monthly,2026-09,2026-09-01,Tanger-Tétouan-Al Hoceïma,utilisation,0.9435833333333336
+monthly,2026-10,2026-10-01,Casablanca-Settat,avg_resolution_h,132.94708050416125
+monthly,2026-10,2026-10-01,Casablanca-Settat,backlog_per_tech,3.4285714285714284
+monthly,2026-10,2026-10-01,Casablanca-Settat,closed,193.0
+monthly,2026-10,2026-10-01,Casablanca-Settat,created,185.0
+monthly,2026-10,2026-10-01,Casablanca-Settat,due,174.0
+monthly,2026-10,2026-10-01,Casablanca-Settat,open_end,24.0
+monthly,2026-10,2026-10-01,Casablanca-Settat,overdue_end,0.0
+monthly,2026-10,2026-10-01,Casablanca-Settat,rework_rate,0.0725388601036269
+monthly,2026-10,2026-10-01,Casablanca-Settat,sla_p1,0.4615384615384615
+monthly,2026-10,2026-10-01,Casablanca-Settat,sla_rate,0.8793103448275862
+monthly,2026-10,2026-10-01,Casablanca-Settat,utilisation,0.7344406028368795
+monthly,2026-10,2026-10-01,Fès-Meknès,avg_resolution_h,104.335038401099
+monthly,2026-10,2026-10-01,Fès-Meknès,backlog_per_tech,2.5
+monthly,2026-10,2026-10-01,Fès-Meknès,closed,121.0
+monthly,2026-10,2026-10-01,Fès-Meknès,created,111.0
+monthly,2026-10,2026-10-01,Fès-Meknès,due,128.0
+monthly,2026-10,2026-10-01,Fès-Meknès,open_end,10.0
+monthly,2026-10,2026-10-01,Fès-Meknès,overdue_end,4.0
+monthly,2026-10,2026-10-01,Fès-Meknès,rework_rate,0.0743801652892562
+monthly,2026-10,2026-10-01,Fès-Meknès,sla_p1,0.6666666666666666
+monthly,2026-10,2026-10-01,Fès-Meknès,sla_rate,0.828125
+monthly,2026-10,2026-10-01,Fès-Meknès,utilisation,0.6366356707317072
+monthly,2026-10,2026-10-01,Global,absence_rate,0.0573122529644268
+monthly,2026-10,2026-10-01,Global,aged_14_end,0.0
+monthly,2026-10,2026-10-01,Global,avg_cost_mad,3092.009727148704
+monthly,2026-10,2026-10-01,Global,avg_resolution_h,100.7458706047196
+monthly,2026-10,2026-10-01,Global,cancelled,16.0
+monthly,2026-10,2026-10-01,Global,closed,736.0
+monthly,2026-10,2026-10-01,Global,cost_closed_mad,2266443.13
+monthly,2026-10,2026-10-01,Global,created,712.0
+monthly,2026-10,2026-10-01,Global,cross_region_share,0.0991847826086956
+monthly,2026-10,2026-10-01,Global,due,716.0
+monthly,2026-10,2026-10-01,Global,open_end,84.0
+monthly,2026-10,2026-10-01,Global,overdue_end,4.0
+monthly,2026-10,2026-10-01,Global,overtime_h,18.003999999999998
+monthly,2026-10,2026-10-01,Global,rework_rate,0.0896739130434782
+monthly,2026-10,2026-10-01,Global,sla_met,621.0
+monthly,2026-10,2026-10-01,Global,sla_p1,0.582089552238806
+monthly,2026-10,2026-10-01,Global,sla_rate,0.86731843575419
+monthly,2026-10,2026-10-01,Global,snapshot_open,84.0
+monthly,2026-10,2026-10-01,Global,unassigned_end,78.0
+monthly,2026-10,2026-10-01,Global,utilisation,0.7270044549266247
+monthly,2026-10,2026-10-01,Marrakech-Safi,avg_resolution_h,79.70814919410863
+monthly,2026-10,2026-10-01,Marrakech-Safi,backlog_per_tech,3.5
+monthly,2026-10,2026-10-01,Marrakech-Safi,closed,122.0
+monthly,2026-10,2026-10-01,Marrakech-Safi,created,116.0
+monthly,2026-10,2026-10-01,Marrakech-Safi,due,118.0
+monthly,2026-10,2026-10-01,Marrakech-Safi,open_end,14.0
+monthly,2026-10,2026-10-01,Marrakech-Safi,overdue_end,0.0
+monthly,2026-10,2026-10-01,Marrakech-Safi,rework_rate,0.0901639344262295
+monthly,2026-10,2026-10-01,Marrakech-Safi,sla_p1,0.4666666666666667
+monthly,2026-10,2026-10-01,Marrakech-Safi,sla_rate,0.788135593220339
+monthly,2026-10,2026-10-01,Marrakech-Safi,utilisation,0.6824244186046512
+monthly,2026-10,2026-10-01,Rabat-Salé-Kénitra,avg_resolution_h,87.87960600437789
+monthly,2026-10,2026-10-01,Rabat-Salé-Kénitra,backlog_per_tech,5.6
+monthly,2026-10,2026-10-01,Rabat-Salé-Kénitra,closed,190.0
+monthly,2026-10,2026-10-01,Rabat-Salé-Kénitra,created,195.0
+monthly,2026-10,2026-10-01,Rabat-Salé-Kénitra,due,181.0
+monthly,2026-10,2026-10-01,Rabat-Salé-Kénitra,open_end,28.0
+monthly,2026-10,2026-10-01,Rabat-Salé-Kénitra,overdue_end,0.0
+monthly,2026-10,2026-10-01,Rabat-Salé-Kénitra,rework_rate,0.1
+monthly,2026-10,2026-10-01,Rabat-Salé-Kénitra,sla_p1,0.6428571428571429
+monthly,2026-10,2026-10-01,Rabat-Salé-Kénitra,sla_rate,0.9171270718232044
+monthly,2026-10,2026-10-01,Rabat-Salé-Kénitra,utilisation,0.8295636574074075
+monthly,2026-10,2026-10-01,Tanger-Tétouan-Al Hoceïma,avg_resolution_h,85.85559307931338
+monthly,2026-10,2026-10-01,Tanger-Tétouan-Al Hoceïma,backlog_per_tech,2.6666666666666665
+monthly,2026-10,2026-10-01,Tanger-Tétouan-Al Hoceïma,closed,110.0
+monthly,2026-10,2026-10-01,Tanger-Tétouan-Al Hoceïma,created,105.0
+monthly,2026-10,2026-10-01,Tanger-Tétouan-Al Hoceïma,due,115.0
+monthly,2026-10,2026-10-01,Tanger-Tétouan-Al Hoceïma,open_end,8.0
+monthly,2026-10,2026-10-01,Tanger-Tétouan-Al Hoceïma,overdue_end,0.0
+monthly,2026-10,2026-10-01,Tanger-Tétouan-Al Hoceïma,rework_rate,0.1181818181818181
+monthly,2026-10,2026-10-01,Tanger-Tétouan-Al Hoceïma,sla_p1,0.6923076923076923
+monthly,2026-10,2026-10-01,Tanger-Tétouan-Al Hoceïma,sla_rate,0.8956521739130435
+monthly,2026-10,2026-10-01,Tanger-Tétouan-Al Hoceïma,utilisation,0.712325
+monthly,2026-11,2026-11-01,Casablanca-Settat,avg_resolution_h,83.29054970161188
+monthly,2026-11,2026-11-01,Casablanca-Settat,backlog_per_tech,3.2857142857142856
+monthly,2026-11,2026-11-01,Casablanca-Settat,closed,181.0
+monthly,2026-11,2026-11-01,Casablanca-Settat,created,183.0
+monthly,2026-11,2026-11-01,Casablanca-Settat,due,187.0
+monthly,2026-11,2026-11-01,Casablanca-Settat,open_end,23.0
+monthly,2026-11,2026-11-01,Casablanca-Settat,overdue_end,0.0
+monthly,2026-11,2026-11-01,Casablanca-Settat,rework_rate,0.03314917127071823
+monthly,2026-11,2026-11-01,Casablanca-Settat,sla_p1,0.47058823529411764
+monthly,2026-11,2026-11-01,Casablanca-Settat,sla_rate,0.9037433155080213
+monthly,2026-11,2026-11-01,Casablanca-Settat,utilisation,0.6604730902777778
+monthly,2026-11,2026-11-01,Fès-Meknès,avg_resolution_h,86.7808864967645
+monthly,2026-11,2026-11-01,Fès-Meknès,backlog_per_tech,3.5
+monthly,2026-11,2026-11-01,Fès-Meknès,closed,113.0
+monthly,2026-11,2026-11-01,Fès-Meknès,created,118.0
+monthly,2026-11,2026-11-01,Fès-Meknès,due,110.0
+monthly,2026-11,2026-11-01,Fès-Meknès,open_end,14.0
+monthly,2026-11,2026-11-01,Fès-Meknès,overdue_end,2.0
+monthly,2026-11,2026-11-01,Fès-Meknès,rework_rate,0.1504424778761062
+monthly,2026-11,2026-11-01,Fès-Meknès,sla_p1,0.5625
+monthly,2026-11,2026-11-01,Fès-Meknès,sla_rate,0.7363636363636363
+monthly,2026-11,2026-11-01,Fès-Meknès,utilisation,0.647515625
+monthly,2026-11,2026-11-01,Global,absence_rate,0.037267080745341574
+monthly,2026-11,2026-11-01,Global,aged_14_end,0.0
+monthly,2026-11,2026-11-01,Global,avg_cost_mad,3208.4045579268295
+monthly,2026-11,2026-11-01,Global,avg_resolution_h,83.49181672016401
+monthly,2026-11,2026-11-01,Global,cancelled,7.0
+monthly,2026-11,2026-11-01,Global,closed,657.0
+monthly,2026-11,2026-11-01,Global,cost_closed_mad,2104713.39
+monthly,2026-11,2026-11-01,Global,created,672.0
+monthly,2026-11,2026-11-01,Global,cross_region_share,0.1080669710806697
+monthly,2026-11,2026-11-01,Global,due,692.0
+monthly,2026-11,2026-11-01,Global,open_end,92.0
+monthly,2026-11,2026-11-01,Global,overdue_end,5.0
+monthly,2026-11,2026-11-01,Global,overtime_h,16.134
+monthly,2026-11,2026-11-01,Global,rework_rate,0.0669710806697108
+monthly,2026-11,2026-11-01,Global,sla_met,604.0
+monthly,2026-11,2026-11-01,Global,sla_p1,0.6
+monthly,2026-11,2026-11-01,Global,sla_rate,0.8728323699421965
+monthly,2026-11,2026-11-01,Global,snapshot_open,92.0
+monthly,2026-11,2026-11-01,Global,unassigned_end,66.0
+monthly,2026-11,2026-11-01,Global,utilisation,0.697783064516129
+monthly,2026-11,2026-11-01,Marrakech-Safi,avg_resolution_h,77.56389863603533
+monthly,2026-11,2026-11-01,Marrakech-Safi,backlog_per_tech,5.25
+monthly,2026-11,2026-11-01,Marrakech-Safi,closed,125.0
+monthly,2026-11,2026-11-01,Marrakech-Safi,created,133.0
+monthly,2026-11,2026-11-01,Marrakech-Safi,due,134.0
+monthly,2026-11,2026-11-01,Marrakech-Safi,open_end,21.0
+monthly,2026-11,2026-11-01,Marrakech-Safi,overdue_end,1.0
+monthly,2026-11,2026-11-01,Marrakech-Safi,rework_rate,0.072
+monthly,2026-11,2026-11-01,Marrakech-Safi,sla_p1,0.6666666666666666
+monthly,2026-11,2026-11-01,Marrakech-Safi,sla_rate,0.8731343283582089
+monthly,2026-11,2026-11-01,Marrakech-Safi,utilisation,0.7248395061728394
+monthly,2026-11,2026-11-01,Rabat-Salé-Kénitra,avg_resolution_h,83.2362270578278
+monthly,2026-11,2026-11-01,Rabat-Salé-Kénitra,backlog_per_tech,3.8
+monthly,2026-11,2026-11-01,Rabat-Salé-Kénitra,closed,139.0
+monthly,2026-11,2026-11-01,Rabat-Salé-Kénitra,created,132.0
+monthly,2026-11,2026-11-01,Rabat-Salé-Kénitra,due,157.0
+monthly,2026-11,2026-11-01,Rabat-Salé-Kénitra,open_end,19.0
+monthly,2026-11,2026-11-01,Rabat-Salé-Kénitra,overdue_end,2.0
+monthly,2026-11,2026-11-01,Rabat-Salé-Kénitra,rework_rate,0.050359712230215826
+monthly,2026-11,2026-11-01,Rabat-Salé-Kénitra,sla_p1,0.5882352941176471
+monthly,2026-11,2026-11-01,Rabat-Salé-Kénitra,sla_rate,0.89171974522293
+monthly,2026-11,2026-11-01,Rabat-Salé-Kénitra,utilisation,0.7497301980198019
+monthly,2026-11,2026-11-01,Tanger-Tétouan-Al Hoceïma,avg_resolution_h,87.94920226746595
+monthly,2026-11,2026-11-01,Tanger-Tétouan-Al Hoceïma,backlog_per_tech,5.0
+monthly,2026-11,2026-11-01,Tanger-Tétouan-Al Hoceïma,closed,99.0
+monthly,2026-11,2026-11-01,Tanger-Tétouan-Al Hoceïma,created,106.0
+monthly,2026-11,2026-11-01,Tanger-Tétouan-Al Hoceïma,due,104.0
+monthly,2026-11,2026-11-01,Tanger-Tétouan-Al Hoceïma,open_end,15.0
+monthly,2026-11,2026-11-01,Tanger-Tétouan-Al Hoceïma,overdue_end,0.0
+monthly,2026-11,2026-11-01,Tanger-Tétouan-Al Hoceïma,rework_rate,0.050505050505050504
+monthly,2026-11,2026-11-01,Tanger-Tétouan-Al Hoceïma,sla_p1,0.875
+monthly,2026-11,2026-11-01,Tanger-Tétouan-Al Hoceïma,sla_rate,0.9326923076923077
+monthly,2026-11,2026-11-01,Tanger-Tétouan-Al Hoceïma,utilisation,0.7309322033898307
+weekly,2026-S36,2026-08-31,Casablanca-Settat,avg_resolution_h,106.5346082016503
+weekly,2026-S36,2026-08-31,Casablanca-Settat,backlog_per_tech,5.857142857142857
+weekly,2026-S36,2026-08-31,Casablanca-Settat,closed,42.0
+weekly,2026-S36,2026-08-31,Casablanca-Settat,created,48.0
+weekly,2026-S36,2026-08-31,Casablanca-Settat,due,49.0
+weekly,2026-S36,2026-08-31,Casablanca-Settat,open_end,41.0
+weekly,2026-S36,2026-08-31,Casablanca-Settat,overdue_end,3.0
+weekly,2026-S36,2026-08-31,Casablanca-Settat,rework_rate,0.0476190476190476
+weekly,2026-S36,2026-08-31,Casablanca-Settat,sla_p1,0.6666666666666666
+weekly,2026-S36,2026-08-31,Casablanca-Settat,sla_rate,0.8367346938775511
+weekly,2026-S36,2026-08-31,Casablanca-Settat,utilisation,0.8531948529411766
+weekly,2026-S36,2026-08-31,Fès-Meknès,avg_resolution_h,153.34723038075597
+weekly,2026-S36,2026-08-31,Fès-Meknès,backlog_per_tech,4.25
+weekly,2026-S36,2026-08-31,Fès-Meknès,closed,34.0
+weekly,2026-S36,2026-08-31,Fès-Meknès,created,22.0
+weekly,2026-S36,2026-08-31,Fès-Meknès,due,34.0
+weekly,2026-S36,2026-08-31,Fès-Meknès,open_end,17.0
+weekly,2026-S36,2026-08-31,Fès-Meknès,overdue_end,6.0
+weekly,2026-S36,2026-08-31,Fès-Meknès,rework_rate,0.1176470588235294
+weekly,2026-S36,2026-08-31,Fès-Meknès,sla_p1,0.25
+weekly,2026-S36,2026-08-31,Fès-Meknès,sla_rate,0.7647058823529411
+weekly,2026-S36,2026-08-31,Fès-Meknès,utilisation,0.7959027777777777
+weekly,2026-S36,2026-08-31,Global,absence_rate,0.0608695652173912
+weekly,2026-S36,2026-08-31,Global,aged_14_end,4.0
+weekly,2026-S36,2026-08-31,Global,avg_cost_mad,3382.920055248619
+weekly,2026-S36,2026-08-31,Global,avg_resolution_h,104.38313113517307
+weekly,2026-S36,2026-08-31,Global,cancelled,6.0
+weekly,2026-S36,2026-08-31,Global,closed,181.0
+weekly,2026-S36,2026-08-31,Global,cost_closed_mad,612308.53
+weekly,2026-S36,2026-08-31,Global,created,193.0
+weekly,2026-S36,2026-08-31,Global,cross_region_share,0.1878453038674033
+weekly,2026-S36,2026-08-31,Global,due,190.0
+weekly,2026-S36,2026-08-31,Global,open_end,127.0
+weekly,2026-S36,2026-08-31,Global,overdue_end,14.0
+weekly,2026-S36,2026-08-31,Global,overtime_h,6.158999999999999
+weekly,2026-S36,2026-08-31,Global,rework_rate,0.0939226519337016
+weekly,2026-S36,2026-08-31,Global,sla_met,163.0
+weekly,2026-S36,2026-08-31,Global,sla_p1,0.4
+weekly,2026-S36,2026-08-31,Global,sla_rate,0.8578947368421053
+weekly,2026-S36,2026-08-31,Global,snapshot_open,127.0
+weekly,2026-S36,2026-08-31,Global,unassigned_end,114.0
+weekly,2026-S36,2026-08-31,Global,utilisation,0.8504664351851852
+weekly,2026-S36,2026-08-31,Marrakech-Safi,avg_resolution_h,89.859773725614
+weekly,2026-S36,2026-08-31,Marrakech-Safi,backlog_per_tech,6.5
+weekly,2026-S36,2026-08-31,Marrakech-Safi,closed,39.0
+weekly,2026-S36,2026-08-31,Marrakech-Safi,created,48.0
+weekly,2026-S36,2026-08-31,Marrakech-Safi,due,43.0
+weekly,2026-S36,2026-08-31,Marrakech-Safi,open_end,26.0
+weekly,2026-S36,2026-08-31,Marrakech-Safi,overdue_end,2.0
+weekly,2026-S36,2026-08-31,Marrakech-Safi,rework_rate,0.0512820512820512
+weekly,2026-S36,2026-08-31,Marrakech-Safi,sla_p1,0.5
+weekly,2026-S36,2026-08-31,Marrakech-Safi,sla_rate,0.9069767441860463
+weekly,2026-S36,2026-08-31,Marrakech-Safi,utilisation,0.80554375
+weekly,2026-S36,2026-08-31,Rabat-Salé-Kénitra,avg_resolution_h,81.07783455501011
+weekly,2026-S36,2026-08-31,Rabat-Salé-Kénitra,backlog_per_tech,6.4
+weekly,2026-S36,2026-08-31,Rabat-Salé-Kénitra,closed,38.0
+weekly,2026-S36,2026-08-31,Rabat-Salé-Kénitra,created,53.0
+weekly,2026-S36,2026-08-31,Rabat-Salé-Kénitra,due,39.0
+weekly,2026-S36,2026-08-31,Rabat-Salé-Kénitra,open_end,32.0
+weekly,2026-S36,2026-08-31,Rabat-Salé-Kénitra,overdue_end,2.0
+weekly,2026-S36,2026-08-31,Rabat-Salé-Kénitra,rework_rate,0.1578947368421052
+weekly,2026-S36,2026-08-31,Rabat-Salé-Kénitra,sla_p1,0.0
+weekly,2026-S36,2026-08-31,Rabat-Salé-Kénitra,sla_rate,0.8974358974358975
+weekly,2026-S36,2026-08-31,Rabat-Salé-Kénitra,utilisation,0.9152559523809524
+weekly,2026-S36,2026-08-31,Tanger-Tétouan-Al Hoceïma,avg_resolution_h,93.55708820221376
+weekly,2026-S36,2026-08-31,Tanger-Tétouan-Al Hoceïma,backlog_per_tech,3.6666666666666665
+weekly,2026-S36,2026-08-31,Tanger-Tétouan-Al Hoceïma,closed,28.0
+weekly,2026-S36,2026-08-31,Tanger-Tétouan-Al Hoceïma,created,22.0
+weekly,2026-S36,2026-08-31,Tanger-Tétouan-Al Hoceïma,due,25.0
+weekly,2026-S36,2026-08-31,Tanger-Tétouan-Al Hoceïma,open_end,11.0
+weekly,2026-S36,2026-08-31,Tanger-Tétouan-Al Hoceïma,overdue_end,1.0
+weekly,2026-S36,2026-08-31,Tanger-Tétouan-Al Hoceïma,rework_rate,0.1071428571428571
+weekly,2026-S36,2026-08-31,Tanger-Tétouan-Al Hoceïma,sla_p1,0.5
+weekly,2026-S36,2026-08-31,Tanger-Tétouan-Al Hoceïma,sla_rate,0.88
+weekly,2026-S36,2026-08-31,Tanger-Tétouan-Al Hoceïma,utilisation,0.87895
+weekly,2026-S37,2026-09-07,Casablanca-Settat,avg_resolution_h,94.09969196796509
+weekly,2026-S37,2026-09-07,Casablanca-Settat,backlog_per_tech,4.0
+weekly,2026-S37,2026-09-07,Casablanca-Settat,closed,60.0
+weekly,2026-S37,2026-09-07,Casablanca-Settat,created,48.0
+weekly,2026-S37,2026-09-07,Casablanca-Settat,due,58.0
+weekly,2026-S37,2026-09-07,Casablanca-Settat,open_end,28.0
+weekly,2026-S37,2026-09-07,Casablanca-Settat,overdue_end,4.0
+weekly,2026-S37,2026-09-07,Casablanca-Settat,rework_rate,0.0333333333333333
+weekly,2026-S37,2026-09-07,Casablanca-Settat,sla_p1,0.8571428571428571
+weekly,2026-S37,2026-09-07,Casablanca-Settat,sla_rate,0.8103448275862069
+weekly,2026-S37,2026-09-07,Casablanca-Settat,utilisation,0.942703125
+weekly,2026-S37,2026-09-07,Fès-Meknès,avg_resolution_h,93.31622907293112
+weekly,2026-S37,2026-09-07,Fès-Meknès,backlog_per_tech,3.25
+weekly,2026-S37,2026-09-07,Fès-Meknès,closed,28.0
+weekly,2026-S37,2026-09-07,Fès-Meknès,created,25.0
+weekly,2026-S37,2026-09-07,Fès-Meknès,due,31.0
+weekly,2026-S37,2026-09-07,Fès-Meknès,open_end,13.0
+weekly,2026-S37,2026-09-07,Fès-Meknès,overdue_end,4.0
+weekly,2026-S37,2026-09-07,Fès-Meknès,rework_rate,0.0714285714285714
+weekly,2026-S37,2026-09-07,Fès-Meknès,sla_p1,0.4
+weekly,2026-S37,2026-09-07,Fès-Meknès,sla_rate,0.7419354838709677
+weekly,2026-S37,2026-09-07,Fès-Meknès,utilisation,0.75
+weekly,2026-S37,2026-09-07,Global,absence_rate,0.0521739130434782
+weekly,2026-S37,2026-09-07,Global,aged_14_end,6.0
+weekly,2026-S37,2026-09-07,Global,avg_cost_mad,3180.2376616915426
+weekly,2026-S37,2026-09-07,Global,avg_resolution_h,92.6435012372052
+weekly,2026-S37,2026-09-07,Global,cancelled,2.0
+weekly,2026-S37,2026-09-07,Global,closed,203.0
+weekly,2026-S37,2026-09-07,Global,cost_closed_mad,639227.77
+weekly,2026-S37,2026-09-07,Global,created,208.0
+weekly,2026-S37,2026-09-07,Global,cross_region_share,0.1231527093596059
+weekly,2026-S37,2026-09-07,Global,due,199.0
+weekly,2026-S37,2026-09-07,Global,open_end,130.0
+weekly,2026-S37,2026-09-07,Global,overdue_end,19.0
+weekly,2026-S37,2026-09-07,Global,overtime_h,4.9990000000000006
+weekly,2026-S37,2026-09-07,Global,rework_rate,0.0738916256157635
+weekly,2026-S37,2026-09-07,Global,sla_met,166.0
+weekly,2026-S37,2026-09-07,Global,sla_p1,0.6153846153846154
+weekly,2026-S37,2026-09-07,Global,sla_rate,0.8341708542713567
+weekly,2026-S37,2026-09-07,Global,snapshot_open,130.0
+weekly,2026-S37,2026-09-07,Global,unassigned_end,113.0
+weekly,2026-S37,2026-09-07,Global,utilisation,0.9335401376146788
+weekly,2026-S37,2026-09-07,Marrakech-Safi,avg_resolution_h,94.5415085826585
+weekly,2026-S37,2026-09-07,Marrakech-Safi,backlog_per_tech,9.75
+weekly,2026-S37,2026-09-07,Marrakech-Safi,closed,44.0
+weekly,2026-S37,2026-09-07,Marrakech-Safi,created,57.0
+weekly,2026-S37,2026-09-07,Marrakech-Safi,due,43.0
+weekly,2026-S37,2026-09-07,Marrakech-Safi,open_end,39.0
+weekly,2026-S37,2026-09-07,Marrakech-Safi,overdue_end,7.0
+weekly,2026-S37,2026-09-07,Marrakech-Safi,rework_rate,0.0909090909090909
+weekly,2026-S37,2026-09-07,Marrakech-Safi,sla_p1,0.5714285714285714
+weekly,2026-S37,2026-09-07,Marrakech-Safi,sla_rate,0.7906976744186046
+weekly,2026-S37,2026-09-07,Marrakech-Safi,utilisation,1.0070065789473683
+weekly,2026-S37,2026-09-07,Rabat-Salé-Kénitra,avg_resolution_h,98.81585798093774
+weekly,2026-S37,2026-09-07,Rabat-Salé-Kénitra,backlog_per_tech,5.6
+weekly,2026-S37,2026-09-07,Rabat-Salé-Kénitra,closed,48.0
+weekly,2026-S37,2026-09-07,Rabat-Salé-Kénitra,created,44.0
+weekly,2026-S37,2026-09-07,Rabat-Salé-Kénitra,due,47.0
+weekly,2026-S37,2026-09-07,Rabat-Salé-Kénitra,open_end,28.0
+weekly,2026-S37,2026-09-07,Rabat-Salé-Kénitra,overdue_end,3.0
+weekly,2026-S37,2026-09-07,Rabat-Salé-Kénitra,rework_rate,0.1041666666666666
+weekly,2026-S37,2026-09-07,Rabat-Salé-Kénitra,sla_p1,0.5
+weekly,2026-S37,2026-09-07,Rabat-Salé-Kénitra,sla_rate,0.9148936170212766
+weekly,2026-S37,2026-09-07,Rabat-Salé-Kénitra,utilisation,1.080108695652174
+weekly,2026-S37,2026-09-07,Tanger-Tétouan-Al Hoceïma,avg_resolution_h,71.51335905698662
+weekly,2026-S37,2026-09-07,Tanger-Tétouan-Al Hoceïma,backlog_per_tech,7.333333333333333
+weekly,2026-S37,2026-09-07,Tanger-Tétouan-Al Hoceïma,closed,23.0
+weekly,2026-S37,2026-09-07,Tanger-Tétouan-Al Hoceïma,created,34.0
+weekly,2026-S37,2026-09-07,Tanger-Tétouan-Al Hoceïma,due,20.0
+weekly,2026-S37,2026-09-07,Tanger-Tétouan-Al Hoceïma,open_end,22.0
+weekly,2026-S37,2026-09-07,Tanger-Tétouan-Al Hoceïma,overdue_end,1.0
+weekly,2026-S37,2026-09-07,Tanger-Tétouan-Al Hoceïma,rework_rate,0.0869565217391304
+weekly,2026-S37,2026-09-07,Tanger-Tétouan-Al Hoceïma,sla_p1,1.0
+weekly,2026-S37,2026-09-07,Tanger-Tétouan-Al Hoceïma,sla_rate,0.95
+weekly,2026-S37,2026-09-07,Tanger-Tétouan-Al Hoceïma,utilisation,0.8409166666666668
+weekly,2026-S38,2026-09-14,Casablanca-Settat,avg_resolution_h,86.33130592325173
+weekly,2026-S38,2026-09-14,Casablanca-Settat,backlog_per_tech,7.571428571428571
+weekly,2026-S38,2026-09-14,Casablanca-Settat,closed,37.0
+weekly,2026-S38,2026-09-14,Casablanca-Settat,created,64.0
+weekly,2026-S38,2026-09-14,Casablanca-Settat,due,52.0
+weekly,2026-S38,2026-09-14,Casablanca-Settat,open_end,53.0
+weekly,2026-S38,2026-09-14,Casablanca-Settat,overdue_end,10.0
+weekly,2026-S38,2026-09-14,Casablanca-Settat,rework_rate,0.2702702702702703
+weekly,2026-S38,2026-09-14,Casablanca-Settat,sla_p1,0.6666666666666666
+weekly,2026-S38,2026-09-14,Casablanca-Settat,sla_rate,0.7307692307692307
+weekly,2026-S38,2026-09-14,Casablanca-Settat,utilisation,1.0220192307692308
+weekly,2026-S38,2026-09-14,Fès-Meknès,avg_resolution_h,90.10666483946432
+weekly,2026-S38,2026-09-14,Fès-Meknès,backlog_per_tech,5.0
+weekly,2026-S38,2026-09-14,Fès-Meknès,closed,25.0
+weekly,2026-S38,2026-09-14,Fès-Meknès,created,32.0
+weekly,2026-S38,2026-09-14,Fès-Meknès,due,24.0
+weekly,2026-S38,2026-09-14,Fès-Meknès,open_end,20.0
+weekly,2026-S38,2026-09-14,Fès-Meknès,overdue_end,3.0
+weekly,2026-S38,2026-09-14,Fès-Meknès,rework_rate,0.12
+weekly,2026-S38,2026-09-14,Fès-Meknès,sla_p1,0.0
+weekly,2026-S38,2026-09-14,Fès-Meknès,sla_rate,0.625
+weekly,2026-S38,2026-09-14,Fès-Meknès,utilisation,0.7649437499999999
+weekly,2026-S38,2026-09-14,Global,absence_rate,0.1130434782608695
+weekly,2026-S38,2026-09-14,Global,aged_14_end,8.0
+weekly,2026-S38,2026-09-14,Global,avg_cost_mad,3330.472780748664
+weekly,2026-S38,2026-09-14,Global,avg_resolution_h,91.6015821297324
+weekly,2026-S38,2026-09-14,Global,cancelled,2.0
+weekly,2026-S38,2026-09-14,Global,closed,187.0
+weekly,2026-S38,2026-09-14,Global,cost_closed_mad,622798.41
+weekly,2026-S38,2026-09-14,Global,created,211.0
+weekly,2026-S38,2026-09-14,Global,cross_region_share,0.1283422459893048
+weekly,2026-S38,2026-09-14,Global,due,196.0
+weekly,2026-S38,2026-09-14,Global,open_end,152.0
+weekly,2026-S38,2026-09-14,Global,overdue_end,21.0
+weekly,2026-S38,2026-09-14,Global,overtime_h,9.589
+weekly,2026-S38,2026-09-14,Global,rework_rate,0.0962566844919786
+weekly,2026-S38,2026-09-14,Global,sla_met,155.0
+weekly,2026-S38,2026-09-14,Global,sla_p1,0.6666666666666666
+weekly,2026-S38,2026-09-14,Global,sla_rate,0.7908163265306123
+weekly,2026-S38,2026-09-14,Global,snapshot_open,152.0
+weekly,2026-S38,2026-09-14,Global,unassigned_end,130.0
+weekly,2026-S38,2026-09-14,Global,utilisation,0.9824816176470588
+weekly,2026-S38,2026-09-14,Marrakech-Safi,avg_resolution_h,117.02075494127986
+weekly,2026-S38,2026-09-14,Marrakech-Safi,backlog_per_tech,5.25
+weekly,2026-S38,2026-09-14,Marrakech-Safi,closed,45.0
+weekly,2026-S38,2026-09-14,Marrakech-Safi,created,27.0
+weekly,2026-S38,2026-09-14,Marrakech-Safi,due,38.0
+weekly,2026-S38,2026-09-14,Marrakech-Safi,open_end,21.0
+weekly,2026-S38,2026-09-14,Marrakech-Safi,overdue_end,4.0
+weekly,2026-S38,2026-09-14,Marrakech-Safi,rework_rate,0.0
+weekly,2026-S38,2026-09-14,Marrakech-Safi,sla_p1,
+weekly,2026-S38,2026-09-14,Marrakech-Safi,sla_rate,0.7894736842105263
+weekly,2026-S38,2026-09-14,Marrakech-Safi,utilisation,0.99614375
+weekly,2026-S38,2026-09-14,Rabat-Salé-Kénitra,avg_resolution_h,67.0353305581444
+weekly,2026-S38,2026-09-14,Rabat-Salé-Kénitra,backlog_per_tech,7.4
+weekly,2026-S38,2026-09-14,Rabat-Salé-Kénitra,closed,45.0
+weekly,2026-S38,2026-09-14,Rabat-Salé-Kénitra,created,54.0
+weekly,2026-S38,2026-09-14,Rabat-Salé-Kénitra,due,45.0
+weekly,2026-S38,2026-09-14,Rabat-Salé-Kénitra,open_end,37.0
+weekly,2026-S38,2026-09-14,Rabat-Salé-Kénitra,overdue_end,0.0
+weekly,2026-S38,2026-09-14,Rabat-Salé-Kénitra,rework_rate,0.0888888888888888
+weekly,2026-S38,2026-09-14,Rabat-Salé-Kénitra,sla_p1,1.0
+weekly,2026-S38,2026-09-14,Rabat-Salé-Kénitra,sla_rate,0.9333333333333332
+weekly,2026-S38,2026-09-14,Rabat-Salé-Kénitra,utilisation,1.0453097826086957
+weekly,2026-S38,2026-09-14,Tanger-Tétouan-Al Hoceïma,avg_resolution_h,97.14420201825556
+weekly,2026-S38,2026-09-14,Tanger-Tétouan-Al Hoceïma,backlog_per_tech,7.0
+weekly,2026-S38,2026-09-14,Tanger-Tétouan-Al Hoceïma,closed,35.0
+weekly,2026-S38,2026-09-14,Tanger-Tétouan-Al Hoceïma,created,34.0
+weekly,2026-S38,2026-09-14,Tanger-Tétouan-Al Hoceïma,due,37.0
+weekly,2026-S38,2026-09-14,Tanger-Tétouan-Al Hoceïma,open_end,21.0
+weekly,2026-S38,2026-09-14,Tanger-Tétouan-Al Hoceïma,overdue_end,4.0
+weekly,2026-S38,2026-09-14,Tanger-Tétouan-Al Hoceïma,rework_rate,0.0285714285714285
+weekly,2026-S38,2026-09-14,Tanger-Tétouan-Al Hoceïma,sla_p1,0.6
+weekly,2026-S38,2026-09-14,Tanger-Tétouan-Al Hoceïma,sla_rate,0.8108108108108109
+weekly,2026-S38,2026-09-14,Tanger-Tétouan-Al Hoceïma,utilisation,1.1059038461538462
+weekly,2026-S39,2026-09-21,Casablanca-Settat,avg_resolution_h,109.3871991948891
+weekly,2026-S39,2026-09-21,Casablanca-Settat,backlog_per_tech,5.714285714285714
+weekly,2026-S39,2026-09-21,Casablanca-Settat,closed,55.0
+weekly,2026-S39,2026-09-21,Casablanca-Settat,created,43.0
+weekly,2026-S39,2026-09-21,Casablanca-Settat,due,51.0
+weekly,2026-S39,2026-09-21,Casablanca-Settat,open_end,40.0
+weekly,2026-S39,2026-09-21,Casablanca-Settat,overdue_end,12.0
+weekly,2026-S39,2026-09-21,Casablanca-Settat,rework_rate,0.0727272727272727
+weekly,2026-S39,2026-09-21,Casablanca-Settat,sla_p1,0.75
+weekly,2026-S39,2026-09-21,Casablanca-Settat,sla_rate,0.7647058823529411
+weekly,2026-S39,2026-09-21,Casablanca-Settat,utilisation,0.9384765625
+weekly,2026-S39,2026-09-21,Fès-Meknès,avg_resolution_h,110.40290319680322
+weekly,2026-S39,2026-09-21,Fès-Meknès,backlog_per_tech,7.25
+weekly,2026-S39,2026-09-21,Fès-Meknès,closed,27.0
+weekly,2026-S39,2026-09-21,Fès-Meknès,created,37.0
+weekly,2026-S39,2026-09-21,Fès-Meknès,due,27.0
+weekly,2026-S39,2026-09-21,Fès-Meknès,open_end,29.0
+weekly,2026-S39,2026-09-21,Fès-Meknès,overdue_end,4.0
+weekly,2026-S39,2026-09-21,Fès-Meknès,rework_rate,0.1481481481481481
+weekly,2026-S39,2026-09-21,Fès-Meknès,sla_p1,1.0
+weekly,2026-S39,2026-09-21,Fès-Meknès,sla_rate,0.7037037037037037
+weekly,2026-S39,2026-09-21,Fès-Meknès,utilisation,0.7776875000000002
+weekly,2026-S39,2026-09-21,Global,absence_rate,0.0782608695652173
+weekly,2026-S39,2026-09-21,Global,aged_14_end,15.0
+weekly,2026-S39,2026-09-21,Global,avg_cost_mad,3202.2250246305416
+weekly,2026-S39,2026-09-21,Global,avg_resolution_h,99.79697848164729
+weekly,2026-S39,2026-09-21,Global,cancelled,2.0
+weekly,2026-S39,2026-09-21,Global,closed,204.0
+weekly,2026-S39,2026-09-21,Global,cost_closed_mad,650051.6799999999
+weekly,2026-S39,2026-09-21,Global,created,206.0
+weekly,2026-S39,2026-09-21,Global,cross_region_share,0.1666666666666666
+weekly,2026-S39,2026-09-21,Global,due,210.0
+weekly,2026-S39,2026-09-21,Global,open_end,152.0
+weekly,2026-S39,2026-09-21,Global,overdue_end,26.0
+weekly,2026-S39,2026-09-21,Global,overtime_h,5.815
+weekly,2026-S39,2026-09-21,Global,rework_rate,0.0686274509803921
+weekly,2026-S39,2026-09-21,Global,sla_met,167.0
+weekly,2026-S39,2026-09-21,Global,sla_p1,0.625
+weekly,2026-S39,2026-09-21,Global,sla_rate,0.7952380952380952
+weekly,2026-S39,2026-09-21,Global,snapshot_open,152.0
+weekly,2026-S39,2026-09-21,Global,unassigned_end,129.0
+weekly,2026-S39,2026-09-21,Global,utilisation,0.9599775943396226
+weekly,2026-S39,2026-09-21,Marrakech-Safi,avg_resolution_h,78.76740594411272
+weekly,2026-S39,2026-09-21,Marrakech-Safi,backlog_per_tech,6.5
+weekly,2026-S39,2026-09-21,Marrakech-Safi,closed,41.0
+weekly,2026-S39,2026-09-21,Marrakech-Safi,created,46.0
+weekly,2026-S39,2026-09-21,Marrakech-Safi,due,47.0
+weekly,2026-S39,2026-09-21,Marrakech-Safi,open_end,26.0
+weekly,2026-S39,2026-09-21,Marrakech-Safi,overdue_end,4.0
+weekly,2026-S39,2026-09-21,Marrakech-Safi,rework_rate,0.024390243902439
+weekly,2026-S39,2026-09-21,Marrakech-Safi,sla_p1,1.0
+weekly,2026-S39,2026-09-21,Marrakech-Safi,sla_rate,0.8936170212765957
+weekly,2026-S39,2026-09-21,Marrakech-Safi,utilisation,0.9795526315789476
+weekly,2026-S39,2026-09-21,Rabat-Salé-Kénitra,avg_resolution_h,99.04103546129711
+weekly,2026-S39,2026-09-21,Rabat-Salé-Kénitra,backlog_per_tech,7.0
+weekly,2026-S39,2026-09-21,Rabat-Salé-Kénitra,closed,48.0
+weekly,2026-S39,2026-09-21,Rabat-Salé-Kénitra,created,46.0
+weekly,2026-S39,2026-09-21,Rabat-Salé-Kénitra,due,60.0
+weekly,2026-S39,2026-09-21,Rabat-Salé-Kénitra,open_end,35.0
+weekly,2026-S39,2026-09-21,Rabat-Salé-Kénitra,overdue_end,5.0
+weekly,2026-S39,2026-09-21,Rabat-Salé-Kénitra,rework_rate,0.0625
+weekly,2026-S39,2026-09-21,Rabat-Salé-Kénitra,sla_p1,0.5
+weekly,2026-S39,2026-09-21,Rabat-Salé-Kénitra,sla_rate,0.7666666666666667
+weekly,2026-S39,2026-09-21,Rabat-Salé-Kénitra,utilisation,1.083179347826087
+weekly,2026-S39,2026-09-21,Tanger-Tétouan-Al Hoceïma,avg_resolution_h,102.3629067385627
+weekly,2026-S39,2026-09-21,Tanger-Tétouan-Al Hoceïma,backlog_per_tech,7.333333333333333
+weekly,2026-S39,2026-09-21,Tanger-Tétouan-Al Hoceïma,closed,33.0
+weekly,2026-S39,2026-09-21,Tanger-Tétouan-Al Hoceïma,created,34.0
+weekly,2026-S39,2026-09-21,Tanger-Tétouan-Al Hoceïma,due,25.0
+weekly,2026-S39,2026-09-21,Tanger-Tétouan-Al Hoceïma,open_end,22.0
+weekly,2026-S39,2026-09-21,Tanger-Tétouan-Al Hoceïma,overdue_end,1.0
+weekly,2026-S39,2026-09-21,Tanger-Tétouan-Al Hoceïma,rework_rate,0.0606060606060606
+weekly,2026-S39,2026-09-21,Tanger-Tétouan-Al Hoceïma,sla_p1,0.25
+weekly,2026-S39,2026-09-21,Tanger-Tétouan-Al Hoceïma,sla_rate,0.84
+weekly,2026-S39,2026-09-21,Tanger-Tétouan-Al Hoceïma,utilisation,1.014526785714286
+weekly,2026-S40,2026-09-28,Casablanca-Settat,avg_resolution_h,172.6749217563824
+weekly,2026-S40,2026-09-28,Casablanca-Settat,backlog_per_tech,5.285714285714286
+weekly,2026-S40,2026-09-28,Casablanca-Settat,closed,49.0
+weekly,2026-S40,2026-09-28,Casablanca-Settat,created,46.0
+weekly,2026-S40,2026-09-28,Casablanca-Settat,due,46.0
+weekly,2026-S40,2026-09-28,Casablanca-Settat,open_end,37.0
+weekly,2026-S40,2026-09-28,Casablanca-Settat,overdue_end,5.0
+weekly,2026-S40,2026-09-28,Casablanca-Settat,rework_rate,0.0612244897959183
+weekly,2026-S40,2026-09-28,Casablanca-Settat,sla_p1,0.4
+weekly,2026-S40,2026-09-28,Casablanca-Settat,sla_rate,0.782608695652174
+weekly,2026-S40,2026-09-28,Casablanca-Settat,utilisation,0.853935606060606
+weekly,2026-S40,2026-09-28,Fès-Meknès,avg_resolution_h,116.18279256027104
+weekly,2026-S40,2026-09-28,Fès-Meknès,backlog_per_tech,5.25
+weekly,2026-S40,2026-09-28,Fès-Meknès,closed,35.0
+weekly,2026-S40,2026-09-28,Fès-Meknès,created,27.0
+weekly,2026-S40,2026-09-28,Fès-Meknès,due,36.0
+weekly,2026-S40,2026-09-28,Fès-Meknès,open_end,21.0
+weekly,2026-S40,2026-09-28,Fès-Meknès,overdue_end,4.0
+weekly,2026-S40,2026-09-28,Fès-Meknès,rework_rate,0.0571428571428571
+weekly,2026-S40,2026-09-28,Fès-Meknès,sla_p1,0.8
+weekly,2026-S40,2026-09-28,Fès-Meknès,sla_rate,0.75
+weekly,2026-S40,2026-09-28,Fès-Meknès,utilisation,0.9215446428571428
+weekly,2026-S40,2026-09-28,Global,absence_rate,0.0869565217391304
+weekly,2026-S40,2026-09-28,Global,aged_14_end,10.0
+weekly,2026-S40,2026-09-28,Global,avg_cost_mad,3147.6923786407765
+weekly,2026-S40,2026-09-28,Global,avg_resolution_h,126.60767446376477
+weekly,2026-S40,2026-09-28,Global,cancelled,1.0
+weekly,2026-S40,2026-09-28,Global,closed,208.0
+weekly,2026-S40,2026-09-28,Global,cost_closed_mad,648424.63
+weekly,2026-S40,2026-09-28,Global,created,177.0
+weekly,2026-S40,2026-09-28,Global,cross_region_share,0.1057692307692307
+weekly,2026-S40,2026-09-28,Global,due,206.0
+weekly,2026-S40,2026-09-28,Global,open_end,120.0
+weekly,2026-S40,2026-09-28,Global,overdue_end,19.0
+weekly,2026-S40,2026-09-28,Global,overtime_h,4.542
+weekly,2026-S40,2026-09-28,Global,rework_rate,0.0769230769230769
+weekly,2026-S40,2026-09-28,Global,sla_met,166.0
+weekly,2026-S40,2026-09-28,Global,sla_p1,0.52
+weekly,2026-S40,2026-09-28,Global,sla_rate,0.8058252427184466
+weekly,2026-S40,2026-09-28,Global,snapshot_open,120.0
+weekly,2026-S40,2026-09-28,Global,unassigned_end,97.0
+weekly,2026-S40,2026-09-28,Global,utilisation,0.8903035714285713
+weekly,2026-S40,2026-09-28,Marrakech-Safi,avg_resolution_h,106.19649062304944
+weekly,2026-S40,2026-09-28,Marrakech-Safi,backlog_per_tech,4.0
+weekly,2026-S40,2026-09-28,Marrakech-Safi,closed,41.0
+weekly,2026-S40,2026-09-28,Marrakech-Safi,created,32.0
+weekly,2026-S40,2026-09-28,Marrakech-Safi,due,43.0
+weekly,2026-S40,2026-09-28,Marrakech-Safi,open_end,16.0
+weekly,2026-S40,2026-09-28,Marrakech-Safi,overdue_end,4.0
+weekly,2026-S40,2026-09-28,Marrakech-Safi,rework_rate,0.024390243902439
+weekly,2026-S40,2026-09-28,Marrakech-Safi,sla_p1,0.6666666666666666
+weekly,2026-S40,2026-09-28,Marrakech-Safi,sla_rate,0.813953488372093
+weekly,2026-S40,2026-09-28,Marrakech-Safi,utilisation,0.8885921052631579
+weekly,2026-S40,2026-09-28,Rabat-Salé-Kénitra,avg_resolution_h,113.60618588533288
+weekly,2026-S40,2026-09-28,Rabat-Salé-Kénitra,backlog_per_tech,6.2
+weekly,2026-S40,2026-09-28,Rabat-Salé-Kénitra,closed,53.0
+weekly,2026-S40,2026-09-28,Rabat-Salé-Kénitra,created,49.0
+weekly,2026-S40,2026-09-28,Rabat-Salé-Kénitra,due,44.0
+weekly,2026-S40,2026-09-28,Rabat-Salé-Kénitra,open_end,31.0
+weekly,2026-S40,2026-09-28,Rabat-Salé-Kénitra,overdue_end,4.0
+weekly,2026-S40,2026-09-28,Rabat-Salé-Kénitra,rework_rate,0.1698113207547169
+weekly,2026-S40,2026-09-28,Rabat-Salé-Kénitra,sla_p1,0.0
+weekly,2026-S40,2026-09-28,Rabat-Salé-Kénitra,sla_rate,0.7954545454545454
+weekly,2026-S40,2026-09-28,Rabat-Salé-Kénitra,utilisation,0.9565260416666668
+weekly,2026-S40,2026-09-28,Tanger-Tétouan-Al Hoceïma,avg_resolution_h,114.39144717743925
+weekly,2026-S40,2026-09-28,Tanger-Tétouan-Al Hoceïma,backlog_per_tech,5.0
+weekly,2026-S40,2026-09-28,Tanger-Tétouan-Al Hoceïma,closed,30.0
+weekly,2026-S40,2026-09-28,Tanger-Tétouan-Al Hoceïma,created,23.0
+weekly,2026-S40,2026-09-28,Tanger-Tétouan-Al Hoceïma,due,37.0
+weekly,2026-S40,2026-09-28,Tanger-Tétouan-Al Hoceïma,open_end,15.0
+weekly,2026-S40,2026-09-28,Tanger-Tétouan-Al Hoceïma,overdue_end,2.0
+weekly,2026-S40,2026-09-28,Tanger-Tétouan-Al Hoceïma,rework_rate,0.0333333333333333
+weekly,2026-S40,2026-09-28,Tanger-Tétouan-Al Hoceïma,sla_p1,0.6
+weekly,2026-S40,2026-09-28,Tanger-Tétouan-Al Hoceïma,sla_rate,0.8918918918918919
+weekly,2026-S40,2026-09-28,Tanger-Tétouan-Al Hoceïma,utilisation,0.8373666666666667
+weekly,2026-S41,2026-10-05,Casablanca-Settat,avg_resolution_h,141.38071996888002
+weekly,2026-S41,2026-10-05,Casablanca-Settat,backlog_per_tech,4.428571428571429
+weekly,2026-S41,2026-10-05,Casablanca-Settat,closed,46.0
+weekly,2026-S41,2026-10-05,Casablanca-Settat,created,43.0
+weekly,2026-S41,2026-10-05,Casablanca-Settat,due,41.0
+weekly,2026-S41,2026-10-05,Casablanca-Settat,open_end,31.0
+weekly,2026-S41,2026-10-05,Casablanca-Settat,overdue_end,4.0
+weekly,2026-S41,2026-10-05,Casablanca-Settat,rework_rate,0.0217391304347826
+weekly,2026-S41,2026-10-05,Casablanca-Settat,sla_p1,0.5
+weekly,2026-S41,2026-10-05,Casablanca-Settat,sla_rate,0.7804878048780488
+weekly,2026-S41,2026-10-05,Casablanca-Settat,utilisation,0.9265916666666668
+weekly,2026-S41,2026-10-05,Fès-Meknès,avg_resolution_h,123.3073493269654
+weekly,2026-S41,2026-10-05,Fès-Meknès,backlog_per_tech,2.25
+weekly,2026-S41,2026-10-05,Fès-Meknès,closed,32.0
+weekly,2026-S41,2026-10-05,Fès-Meknès,created,20.0
+weekly,2026-S41,2026-10-05,Fès-Meknès,due,27.0
+weekly,2026-S41,2026-10-05,Fès-Meknès,open_end,9.0
+weekly,2026-S41,2026-10-05,Fès-Meknès,overdue_end,0.0
+weekly,2026-S41,2026-10-05,Fès-Meknès,rework_rate,0.03125
+weekly,2026-S41,2026-10-05,Fès-Meknès,sla_p1,1.0
+weekly,2026-S41,2026-10-05,Fès-Meknès,sla_rate,0.9629629629629628
+weekly,2026-S41,2026-10-05,Fès-Meknès,utilisation,0.6695514705882353
+weekly,2026-S41,2026-10-05,Global,absence_rate,0.0695652173913043
+weekly,2026-S41,2026-10-05,Global,aged_14_end,8.0
+weekly,2026-S41,2026-10-05,Global,avg_cost_mad,3077.956086956522
+weekly,2026-S41,2026-10-05,Global,avg_resolution_h,104.63113839206248
+weekly,2026-S41,2026-10-05,Global,cancelled,5.0
+weekly,2026-S41,2026-10-05,Global,closed,185.0
+weekly,2026-S41,2026-10-05,Global,cost_closed_mad,566343.92
+weekly,2026-S41,2026-10-05,Global,created,156.0
+weekly,2026-S41,2026-10-05,Global,cross_region_share,0.1243243243243243
+weekly,2026-S41,2026-10-05,Global,due,175.0
+weekly,2026-S41,2026-10-05,Global,open_end,86.0
+weekly,2026-S41,2026-10-05,Global,overdue_end,10.0
+weekly,2026-S41,2026-10-05,Global,overtime_h,3.917
+weekly,2026-S41,2026-10-05,Global,rework_rate,0.081081081081081
+weekly,2026-S41,2026-10-05,Global,sla_met,150.0
+weekly,2026-S41,2026-10-05,Global,sla_p1,0.7
+weekly,2026-S41,2026-10-05,Global,sla_rate,0.8571428571428571
+weekly,2026-S41,2026-10-05,Global,snapshot_open,86.0
+weekly,2026-S41,2026-10-05,Global,unassigned_end,73.0
+weekly,2026-S41,2026-10-05,Global,utilisation,0.8559602803738318
+weekly,2026-S41,2026-10-05,Marrakech-Safi,avg_resolution_h,69.35135794288963
+weekly,2026-S41,2026-10-05,Marrakech-Safi,backlog_per_tech,2.0
+weekly,2026-S41,2026-10-05,Marrakech-Safi,closed,32.0
+weekly,2026-S41,2026-10-05,Marrakech-Safi,created,24.0
+weekly,2026-S41,2026-10-05,Marrakech-Safi,due,33.0
+weekly,2026-S41,2026-10-05,Marrakech-Safi,open_end,8.0
+weekly,2026-S41,2026-10-05,Marrakech-Safi,overdue_end,2.0
+weekly,2026-S41,2026-10-05,Marrakech-Safi,rework_rate,0.0625
+weekly,2026-S41,2026-10-05,Marrakech-Safi,sla_p1,0.0
+weekly,2026-S41,2026-10-05,Marrakech-Safi,sla_rate,0.8181818181818182
+weekly,2026-S41,2026-10-05,Marrakech-Safi,utilisation,0.85213125
+weekly,2026-S41,2026-10-05,Rabat-Salé-Kénitra,avg_resolution_h,100.1288748666672
+weekly,2026-S41,2026-10-05,Rabat-Salé-Kénitra,backlog_per_tech,4.0
+weekly,2026-S41,2026-10-05,Rabat-Salé-Kénitra,closed,45.0
+weekly,2026-S41,2026-10-05,Rabat-Salé-Kénitra,created,35.0
+weekly,2026-S41,2026-10-05,Rabat-Salé-Kénitra,due,47.0
+weekly,2026-S41,2026-10-05,Rabat-Salé-Kénitra,open_end,20.0
+weekly,2026-S41,2026-10-05,Rabat-Salé-Kénitra,overdue_end,0.0
+weekly,2026-S41,2026-10-05,Rabat-Salé-Kénitra,rework_rate,0.1111111111111111
+weekly,2026-S41,2026-10-05,Rabat-Salé-Kénitra,sla_p1,1.0
+weekly,2026-S41,2026-10-05,Rabat-Salé-Kénitra,sla_rate,0.9148936170212766
+weekly,2026-S41,2026-10-05,Rabat-Salé-Kénitra,utilisation,0.883775
+weekly,2026-S41,2026-10-05,Tanger-Tétouan-Al Hoceïma,avg_resolution_h,72.74564941092302
+weekly,2026-S41,2026-10-05,Tanger-Tétouan-Al Hoceïma,backlog_per_tech,6.0
+weekly,2026-S41,2026-10-05,Tanger-Tétouan-Al Hoceïma,closed,30.0
+weekly,2026-S41,2026-10-05,Tanger-Tétouan-Al Hoceïma,created,34.0
+weekly,2026-S41,2026-10-05,Tanger-Tétouan-Al Hoceïma,due,27.0
+weekly,2026-S41,2026-10-05,Tanger-Tétouan-Al Hoceïma,open_end,18.0
+weekly,2026-S41,2026-10-05,Tanger-Tétouan-Al Hoceïma,overdue_end,4.0
+weekly,2026-S41,2026-10-05,Tanger-Tétouan-Al Hoceïma,rework_rate,0.2
+weekly,2026-S41,2026-10-05,Tanger-Tétouan-Al Hoceïma,sla_p1,0.6666666666666666
+weekly,2026-S41,2026-10-05,Tanger-Tétouan-Al Hoceïma,sla_rate,0.8148148148148148
+weekly,2026-S41,2026-10-05,Tanger-Tétouan-Al Hoceïma,utilisation,0.8847083333333335
+weekly,2026-S42,2026-10-12,Casablanca-Settat,avg_resolution_h,140.92409857282863
+weekly,2026-S42,2026-10-12,Casablanca-Settat,backlog_per_tech,4.142857142857143
+weekly,2026-S42,2026-10-12,Casablanca-Settat,closed,45.0
+weekly,2026-S42,2026-10-12,Casablanca-Settat,created,44.0
+weekly,2026-S42,2026-10-12,Casablanca-Settat,due,36.0
+weekly,2026-S42,2026-10-12,Casablanca-Settat,open_end,29.0
+weekly,2026-S42,2026-10-12,Casablanca-Settat,overdue_end,2.0
+weekly,2026-S42,2026-10-12,Casablanca-Settat,rework_rate,0.0444444444444444
+weekly,2026-S42,2026-10-12,Casablanca-Settat,sla_p1,0.0
+weekly,2026-S42,2026-10-12,Casablanca-Settat,sla_rate,0.8888888888888888
+weekly,2026-S42,2026-10-12,Casablanca-Settat,utilisation,0.7089875
+weekly,2026-S42,2026-10-12,Fès-Meknès,avg_resolution_h,84.70816341547854
+weekly,2026-S42,2026-10-12,Fès-Meknès,backlog_per_tech,5.5
+weekly,2026-S42,2026-10-12,Fès-Meknès,closed,20.0
+weekly,2026-S42,2026-10-12,Fès-Meknès,created,34.0
+weekly,2026-S42,2026-10-12,Fès-Meknès,due,24.0
+weekly,2026-S42,2026-10-12,Fès-Meknès,open_end,22.0
+weekly,2026-S42,2026-10-12,Fès-Meknès,overdue_end,3.0
+weekly,2026-S42,2026-10-12,Fès-Meknès,rework_rate,0.05
+weekly,2026-S42,2026-10-12,Fès-Meknès,sla_p1,0.5
+weekly,2026-S42,2026-10-12,Fès-Meknès,sla_rate,0.75
+weekly,2026-S42,2026-10-12,Fès-Meknès,utilisation,0.5878249999999999
+weekly,2026-S42,2026-10-12,Global,absence_rate,0.0521739130434782
+weekly,2026-S42,2026-10-12,Global,aged_14_end,0.0
+weekly,2026-S42,2026-10-12,Global,avg_cost_mad,3218.6249677419355
+weekly,2026-S42,2026-10-12,Global,avg_resolution_h,101.66196472162262
+weekly,2026-S42,2026-10-12,Global,cancelled,3.0
+weekly,2026-S42,2026-10-12,Global,closed,155.0
+weekly,2026-S42,2026-10-12,Global,cost_closed_mad,498886.87
+weekly,2026-S42,2026-10-12,Global,created,168.0
+weekly,2026-S42,2026-10-12,Global,cross_region_share,0.0967741935483871
+weekly,2026-S42,2026-10-12,Global,due,149.0
+weekly,2026-S42,2026-10-12,Global,open_end,96.0
+weekly,2026-S42,2026-10-12,Global,overdue_end,10.0
+weekly,2026-S42,2026-10-12,Global,overtime_h,6.093
+weekly,2026-S42,2026-10-12,Global,rework_rate,0.0580645161290322
+weekly,2026-S42,2026-10-12,Global,sla_met,130.0
+weekly,2026-S42,2026-10-12,Global,sla_p1,0.5454545454545454
+weekly,2026-S42,2026-10-12,Global,sla_rate,0.87248322147651
+weekly,2026-S42,2026-10-12,Global,snapshot_open,96.0
+weekly,2026-S42,2026-10-12,Global,unassigned_end,86.0
+weekly,2026-S42,2026-10-12,Global,utilisation,0.6490561926605506
+weekly,2026-S42,2026-10-12,Marrakech-Safi,avg_resolution_h,83.282723915283
+weekly,2026-S42,2026-10-12,Marrakech-Safi,backlog_per_tech,1.75
+weekly,2026-S42,2026-10-12,Marrakech-Safi,closed,17.0
+weekly,2026-S42,2026-10-12,Marrakech-Safi,created,16.0
+weekly,2026-S42,2026-10-12,Marrakech-Safi,due,19.0
+weekly,2026-S42,2026-10-12,Marrakech-Safi,open_end,7.0
+weekly,2026-S42,2026-10-12,Marrakech-Safi,overdue_end,1.0
+weekly,2026-S42,2026-10-12,Marrakech-Safi,rework_rate,0.0588235294117647
+weekly,2026-S42,2026-10-12,Marrakech-Safi,sla_p1,0.6666666666666666
+weekly,2026-S42,2026-10-12,Marrakech-Safi,sla_rate,0.7894736842105263
+weekly,2026-S42,2026-10-12,Marrakech-Safi,utilisation,0.393
+weekly,2026-S42,2026-10-12,Rabat-Salé-Kénitra,avg_resolution_h,78.48707554236886
+weekly,2026-S42,2026-10-12,Rabat-Salé-Kénitra,backlog_per_tech,4.8
+weekly,2026-S42,2026-10-12,Rabat-Salé-Kénitra,closed,45.0
+weekly,2026-S42,2026-10-12,Rabat-Salé-Kénitra,created,49.0
+weekly,2026-S42,2026-10-12,Rabat-Salé-Kénitra,due,33.0
+weekly,2026-S42,2026-10-12,Rabat-Salé-Kénitra,open_end,24.0
+weekly,2026-S42,2026-10-12,Rabat-Salé-Kénitra,overdue_end,2.0
+weekly,2026-S42,2026-10-12,Rabat-Salé-Kénitra,rework_rate,0.0444444444444444
+weekly,2026-S42,2026-10-12,Rabat-Salé-Kénitra,sla_p1,1.0
+weekly,2026-S42,2026-10-12,Rabat-Salé-Kénitra,sla_rate,0.9393939393939394
+weekly,2026-S42,2026-10-12,Rabat-Salé-Kénitra,utilisation,0.83540625
+weekly,2026-S42,2026-10-12,Tanger-Tétouan-Al Hoceïma,avg_resolution_h,99.07614720707988
+weekly,2026-S42,2026-10-12,Tanger-Tétouan-Al Hoceïma,backlog_per_tech,4.666666666666667
+weekly,2026-S42,2026-10-12,Tanger-Tétouan-Al Hoceïma,closed,28.0
+weekly,2026-S42,2026-10-12,Tanger-Tétouan-Al Hoceïma,created,25.0
+weekly,2026-S42,2026-10-12,Tanger-Tétouan-Al Hoceïma,due,37.0
+weekly,2026-S42,2026-10-12,Tanger-Tétouan-Al Hoceïma,open_end,14.0
+weekly,2026-S42,2026-10-12,Tanger-Tétouan-Al Hoceïma,overdue_end,2.0
+weekly,2026-S42,2026-10-12,Tanger-Tétouan-Al Hoceïma,rework_rate,0.1071428571428571
+weekly,2026-S42,2026-10-12,Tanger-Tétouan-Al Hoceïma,sla_p1,0.5
+weekly,2026-S42,2026-10-12,Tanger-Tétouan-Al Hoceïma,sla_rate,0.918918918918919
+weekly,2026-S42,2026-10-12,Tanger-Tétouan-Al Hoceïma,utilisation,0.6540833333333331
+weekly,2026-S43,2026-10-19,Casablanca-Settat,avg_resolution_h,92.6642419903151
+weekly,2026-S43,2026-10-19,Casablanca-Settat,backlog_per_tech,3.142857142857143
+weekly,2026-S43,2026-10-19,Casablanca-Settat,closed,47.0
+weekly,2026-S43,2026-10-19,Casablanca-Settat,created,41.0
+weekly,2026-S43,2026-10-19,Casablanca-Settat,due,42.0
+weekly,2026-S43,2026-10-19,Casablanca-Settat,open_end,22.0
+weekly,2026-S43,2026-10-19,Casablanca-Settat,overdue_end,3.0
+weekly,2026-S43,2026-10-19,Casablanca-Settat,rework_rate,0.1276595744680851
+weekly,2026-S43,2026-10-19,Casablanca-Settat,sla_p1,0.6
+weekly,2026-S43,2026-10-19,Casablanca-Settat,sla_rate,0.9047619047619048
+weekly,2026-S43,2026-10-19,Casablanca-Settat,utilisation,0.7359128787878788
+weekly,2026-S43,2026-10-19,Fès-Meknès,avg_resolution_h,97.1631507132215
+weekly,2026-S43,2026-10-19,Fès-Meknès,backlog_per_tech,4.25
+weekly,2026-S43,2026-10-19,Fès-Meknès,closed,34.0
+weekly,2026-S43,2026-10-19,Fès-Meknès,created,30.0
+weekly,2026-S43,2026-10-19,Fès-Meknès,due,33.0
+weekly,2026-S43,2026-10-19,Fès-Meknès,open_end,17.0
+weekly,2026-S43,2026-10-19,Fès-Meknès,overdue_end,2.0
+weekly,2026-S43,2026-10-19,Fès-Meknès,rework_rate,0.1176470588235294
+weekly,2026-S43,2026-10-19,Fès-Meknès,sla_p1,1.0
+weekly,2026-S43,2026-10-19,Fès-Meknès,sla_rate,0.8787878787878788
+weekly,2026-S43,2026-10-19,Fès-Meknès,utilisation,0.672925
+weekly,2026-S43,2026-10-19,Global,absence_rate,0.0347826086956521
+weekly,2026-S43,2026-10-19,Global,aged_14_end,0.0
+weekly,2026-S43,2026-10-19,Global,avg_cost_mad,2938.1618902439022
+weekly,2026-S43,2026-10-19,Global,avg_resolution_h,85.92731177086199
+weekly,2026-S43,2026-10-19,Global,cancelled,5.0
+weekly,2026-S43,2026-10-19,Global,closed,164.0
+weekly,2026-S43,2026-10-19,Global,cost_closed_mad,481858.55
+weekly,2026-S43,2026-10-19,Global,created,170.0
+weekly,2026-S43,2026-10-19,Global,cross_region_share,0.0914634146341463
+weekly,2026-S43,2026-10-19,Global,due,162.0
+weekly,2026-S43,2026-10-19,Global,open_end,97.0
+weekly,2026-S43,2026-10-19,Global,overdue_end,11.0
+weekly,2026-S43,2026-10-19,Global,overtime_h,5.171
+weekly,2026-S43,2026-10-19,Global,rework_rate,0.1097560975609756
+weekly,2026-S43,2026-10-19,Global,sla_met,146.0
+weekly,2026-S43,2026-10-19,Global,sla_p1,0.6190476190476191
+weekly,2026-S43,2026-10-19,Global,sla_rate,0.9012345679012346
+weekly,2026-S43,2026-10-19,Global,snapshot_open,97.0
+weekly,2026-S43,2026-10-19,Global,unassigned_end,86.0
+weekly,2026-S43,2026-10-19,Global,utilisation,0.6869099099099097
+weekly,2026-S43,2026-10-19,Marrakech-Safi,avg_resolution_h,54.85651978706479
+weekly,2026-S43,2026-10-19,Marrakech-Safi,backlog_per_tech,5.75
+weekly,2026-S43,2026-10-19,Marrakech-Safi,closed,20.0
+weekly,2026-S43,2026-10-19,Marrakech-Safi,created,36.0
+weekly,2026-S43,2026-10-19,Marrakech-Safi,due,21.0
+weekly,2026-S43,2026-10-19,Marrakech-Safi,open_end,23.0
+weekly,2026-S43,2026-10-19,Marrakech-Safi,overdue_end,3.0
+weekly,2026-S43,2026-10-19,Marrakech-Safi,rework_rate,0.15
+weekly,2026-S43,2026-10-19,Marrakech-Safi,sla_p1,0.4
+weekly,2026-S43,2026-10-19,Marrakech-Safi,sla_rate,0.8095238095238095
+weekly,2026-S43,2026-10-19,Marrakech-Safi,utilisation,0.5407105263157895
+weekly,2026-S43,2026-10-19,Rabat-Salé-Kénitra,avg_resolution_h,83.49223479668672
+weekly,2026-S43,2026-10-19,Rabat-Salé-Kénitra,backlog_per_tech,4.4
+weekly,2026-S43,2026-10-19,Rabat-Salé-Kénitra,closed,41.0
+weekly,2026-S43,2026-10-19,Rabat-Salé-Kénitra,created,41.0
+weekly,2026-S43,2026-10-19,Rabat-Salé-Kénitra,due,48.0
+weekly,2026-S43,2026-10-19,Rabat-Salé-Kénitra,open_end,22.0
+weekly,2026-S43,2026-10-19,Rabat-Salé-Kénitra,overdue_end,2.0
+weekly,2026-S43,2026-10-19,Rabat-Salé-Kénitra,rework_rate,0.073170731707317
+weekly,2026-S43,2026-10-19,Rabat-Salé-Kénitra,sla_p1,0.6
+weekly,2026-S43,2026-10-19,Rabat-Salé-Kénitra,sla_rate,0.9375
+weekly,2026-S43,2026-10-19,Rabat-Salé-Kénitra,utilisation,0.7793049999999999
+weekly,2026-S43,2026-10-19,Tanger-Tétouan-Al Hoceïma,avg_resolution_h,86.95457319188976
+weekly,2026-S43,2026-10-19,Tanger-Tétouan-Al Hoceïma,backlog_per_tech,4.333333333333333
+weekly,2026-S43,2026-10-19,Tanger-Tétouan-Al Hoceïma,closed,22.0
+weekly,2026-S43,2026-10-19,Tanger-Tétouan-Al Hoceïma,created,22.0
+weekly,2026-S43,2026-10-19,Tanger-Tétouan-Al Hoceïma,due,18.0
+weekly,2026-S43,2026-10-19,Tanger-Tétouan-Al Hoceïma,open_end,13.0
+weekly,2026-S43,2026-10-19,Tanger-Tétouan-Al Hoceïma,overdue_end,1.0
+weekly,2026-S43,2026-10-19,Tanger-Tétouan-Al Hoceïma,rework_rate,0.0909090909090909
+weekly,2026-S43,2026-10-19,Tanger-Tétouan-Al Hoceïma,sla_p1,0.75
+weekly,2026-S43,2026-10-19,Tanger-Tétouan-Al Hoceïma,sla_rate,0.9444444444444444
+weekly,2026-S43,2026-10-19,Tanger-Tétouan-Al Hoceïma,utilisation,0.6248035714285715
+weekly,2026-S44,2026-10-26,Casablanca-Settat,avg_resolution_h,81.16919983172652
+weekly,2026-S44,2026-10-26,Casablanca-Settat,backlog_per_tech,3.4285714285714284
+weekly,2026-S44,2026-10-26,Casablanca-Settat,closed,36.0
+weekly,2026-S44,2026-10-26,Casablanca-Settat,created,38.0
+weekly,2026-S44,2026-10-26,Casablanca-Settat,due,46.0
+weekly,2026-S44,2026-10-26,Casablanca-Settat,open_end,24.0
+weekly,2026-S44,2026-10-26,Casablanca-Settat,overdue_end,3.0
+weekly,2026-S44,2026-10-26,Casablanca-Settat,rework_rate,0.0555555555555555
+weekly,2026-S44,2026-10-26,Casablanca-Settat,sla_p1,0.6666666666666666
+weekly,2026-S44,2026-10-26,Casablanca-Settat,sla_rate,0.9347826086956522
+weekly,2026-S44,2026-10-26,Casablanca-Settat,utilisation,0.5936874999999999
+weekly,2026-S44,2026-10-26,Fès-Meknès,avg_resolution_h,79.65815915182058
+weekly,2026-S44,2026-10-26,Fès-Meknès,backlog_per_tech,2.75
+weekly,2026-S44,2026-10-26,Fès-Meknès,closed,24.0
+weekly,2026-S44,2026-10-26,Fès-Meknès,created,19.0
+weekly,2026-S44,2026-10-26,Fès-Meknès,due,25.0
+weekly,2026-S44,2026-10-26,Fès-Meknès,open_end,11.0
+weekly,2026-S44,2026-10-26,Fès-Meknès,overdue_end,5.0
+weekly,2026-S44,2026-10-26,Fès-Meknès,rework_rate,0.0
+weekly,2026-S44,2026-10-26,Fès-Meknès,sla_p1,0.5
+weekly,2026-S44,2026-10-26,Fès-Meknès,sla_rate,0.68
+weekly,2026-S44,2026-10-26,Fès-Meknès,utilisation,0.5426381578947368
+weekly,2026-S44,2026-10-26,Global,absence_rate,0.0782608695652173
+weekly,2026-S44,2026-10-26,Global,aged_14_end,0.0
+weekly,2026-S44,2026-10-26,Global,avg_cost_mad,3008.553290322581
+weekly,2026-S44,2026-10-26,Global,avg_resolution_h,77.2309228520059
+weekly,2026-S44,2026-10-26,Global,cancelled,4.0
+weekly,2026-S44,2026-10-26,Global,closed,157.0
+weekly,2026-S44,2026-10-26,Global,cost_closed_mad,466325.76
+weekly,2026-S44,2026-10-26,Global,created,154.0
+weekly,2026-S44,2026-10-26,Global,cross_region_share,0.0636942675159235
+weekly,2026-S44,2026-10-26,Global,due,151.0
+weekly,2026-S44,2026-10-26,Global,open_end,90.0
+weekly,2026-S44,2026-10-26,Global,overdue_end,13.0
+weekly,2026-S44,2026-10-26,Global,overtime_h,1.4939999999999998
+weekly,2026-S44,2026-10-26,Global,rework_rate,0.0764331210191082
+weekly,2026-S44,2026-10-26,Global,sla_met,128.0
+weekly,2026-S44,2026-10-26,Global,sla_p1,0.5294117647058824
+weekly,2026-S44,2026-10-26,Global,sla_rate,0.847682119205298
+weekly,2026-S44,2026-10-26,Global,snapshot_open,90.0
+weekly,2026-S44,2026-10-26,Global,unassigned_end,84.0
+weekly,2026-S44,2026-10-26,Global,utilisation,0.6830318396226414
+weekly,2026-S44,2026-10-26,Marrakech-Safi,avg_resolution_h,80.40670957194139
+weekly,2026-S44,2026-10-26,Marrakech-Safi,backlog_per_tech,3.75
+weekly,2026-S44,2026-10-26,Marrakech-Safi,closed,35.0
+weekly,2026-S44,2026-10-26,Marrakech-Safi,created,29.0
+weekly,2026-S44,2026-10-26,Marrakech-Safi,due,26.0
+weekly,2026-S44,2026-10-26,Marrakech-Safi,open_end,15.0
+weekly,2026-S44,2026-10-26,Marrakech-Safi,overdue_end,2.0
+weekly,2026-S44,2026-10-26,Marrakech-Safi,rework_rate,0.0857142857142857
+weekly,2026-S44,2026-10-26,Marrakech-Safi,sla_p1,0.5
+weekly,2026-S44,2026-10-26,Marrakech-Safi,sla_rate,0.7307692307692307
+weekly,2026-S44,2026-10-26,Marrakech-Safi,utilisation,0.8946184210526316
+weekly,2026-S44,2026-10-26,Rabat-Salé-Kénitra,avg_resolution_h,67.52714095815351
+weekly,2026-S44,2026-10-26,Rabat-Salé-Kénitra,backlog_per_tech,6.0
+weekly,2026-S44,2026-10-26,Rabat-Salé-Kénitra,closed,41.0
+weekly,2026-S44,2026-10-26,Rabat-Salé-Kénitra,created,50.0
+weekly,2026-S44,2026-10-26,Rabat-Salé-Kénitra,due,38.0
+weekly,2026-S44,2026-10-26,Rabat-Salé-Kénitra,open_end,30.0
+weekly,2026-S44,2026-10-26,Rabat-Salé-Kénitra,overdue_end,3.0
+weekly,2026-S44,2026-10-26,Rabat-Salé-Kénitra,rework_rate,0.1463414634146341
+weekly,2026-S44,2026-10-26,Rabat-Salé-Kénitra,sla_p1,0.3333333333333333
+weekly,2026-S44,2026-10-26,Rabat-Salé-Kénitra,sla_rate,0.8947368421052632
+weekly,2026-S44,2026-10-26,Rabat-Salé-Kénitra,utilisation,0.7630989583333334
+weekly,2026-S44,2026-10-26,Tanger-Tétouan-Al Hoceïma,avg_resolution_h,81.35810761318282
+weekly,2026-S44,2026-10-26,Tanger-Tétouan-Al Hoceïma,backlog_per_tech,3.333333333333333
+weekly,2026-S44,2026-10-26,Tanger-Tétouan-Al Hoceïma,closed,21.0
+weekly,2026-S44,2026-10-26,Tanger-Tétouan-Al Hoceïma,created,18.0
+weekly,2026-S44,2026-10-26,Tanger-Tétouan-Al Hoceïma,due,16.0
+weekly,2026-S44,2026-10-26,Tanger-Tétouan-Al Hoceïma,open_end,10.0
+weekly,2026-S44,2026-10-26,Tanger-Tétouan-Al Hoceïma,overdue_end,0.0
+weekly,2026-S44,2026-10-26,Tanger-Tétouan-Al Hoceïma,rework_rate,0.0476190476190476
+weekly,2026-S44,2026-10-26,Tanger-Tétouan-Al Hoceïma,sla_p1,1.0
+weekly,2026-S44,2026-10-26,Tanger-Tétouan-Al Hoceïma,sla_rate,0.9375
+weekly,2026-S44,2026-10-26,Tanger-Tétouan-Al Hoceïma,utilisation,0.659375
+weekly,2026-S45,2026-11-02,Casablanca-Settat,avg_resolution_h,76.02035313096545
+weekly,2026-S45,2026-11-02,Casablanca-Settat,backlog_per_tech,3.857142857142857
+weekly,2026-S45,2026-11-02,Casablanca-Settat,closed,36.0
+weekly,2026-S45,2026-11-02,Casablanca-Settat,created,41.0
+weekly,2026-S45,2026-11-02,Casablanca-Settat,due,36.0
+weekly,2026-S45,2026-11-02,Casablanca-Settat,open_end,27.0
+weekly,2026-S45,2026-11-02,Casablanca-Settat,overdue_end,1.0
+weekly,2026-S45,2026-11-02,Casablanca-Settat,rework_rate,0.0277777777777777
+weekly,2026-S45,2026-11-02,Casablanca-Settat,sla_p1,0.8
+weekly,2026-S45,2026-11-02,Casablanca-Settat,sla_rate,0.9444444444444444
+weekly,2026-S45,2026-11-02,Casablanca-Settat,utilisation,0.5982535714285715
+weekly,2026-S45,2026-11-02,Fès-Meknès,avg_resolution_h,80.46432685490129
+weekly,2026-S45,2026-11-02,Fès-Meknès,backlog_per_tech,3.5
+weekly,2026-S45,2026-11-02,Fès-Meknès,closed,21.0
+weekly,2026-S45,2026-11-02,Fès-Meknès,created,24.0
+weekly,2026-S45,2026-11-02,Fès-Meknès,due,22.0
+weekly,2026-S45,2026-11-02,Fès-Meknès,open_end,14.0
+weekly,2026-S45,2026-11-02,Fès-Meknès,overdue_end,5.0
+weekly,2026-S45,2026-11-02,Fès-Meknès,rework_rate,0.1428571428571428
+weekly,2026-S45,2026-11-02,Fès-Meknès,sla_p1,0.3333333333333333
+weekly,2026-S45,2026-11-02,Fès-Meknès,sla_rate,0.7272727272727273
+weekly,2026-S45,2026-11-02,Fès-Meknès,utilisation,0.5869583333333334
+weekly,2026-S45,2026-11-02,Global,absence_rate,0.0521739130434782
+weekly,2026-S45,2026-11-02,Global,aged_14_end,0.0
+weekly,2026-S45,2026-11-02,Global,avg_cost_mad,2879.117310344828
+weekly,2026-S45,2026-11-02,Global,avg_resolution_h,88.44821476033356
+weekly,2026-S45,2026-11-02,Global,cancelled,3.0
+weekly,2026-S45,2026-11-02,Global,closed,145.0
+weekly,2026-S45,2026-11-02,Global,cost_closed_mad,417472.01
+weekly,2026-S45,2026-11-02,Global,created,145.0
+weekly,2026-S45,2026-11-02,Global,cross_region_share,0.1379310344827586
+weekly,2026-S45,2026-11-02,Global,due,151.0
+weekly,2026-S45,2026-11-02,Global,open_end,87.0
+weekly,2026-S45,2026-11-02,Global,overdue_end,8.0
+weekly,2026-S45,2026-11-02,Global,overtime_h,2.396
+weekly,2026-S45,2026-11-02,Global,rework_rate,0.0620689655172413
+weekly,2026-S45,2026-11-02,Global,sla_met,136.0
+weekly,2026-S45,2026-11-02,Global,sla_p1,0.7058823529411765
+weekly,2026-S45,2026-11-02,Global,sla_rate,0.9006622516556292
+weekly,2026-S45,2026-11-02,Global,snapshot_open,87.0
+weekly,2026-S45,2026-11-02,Global,unassigned_end,77.0
+weekly,2026-S45,2026-11-02,Global,utilisation,0.621243119266055
+weekly,2026-S45,2026-11-02,Marrakech-Safi,avg_resolution_h,71.27147081247024
+weekly,2026-S45,2026-11-02,Marrakech-Safi,backlog_per_tech,4.75
+weekly,2026-S45,2026-11-02,Marrakech-Safi,closed,29.0
+weekly,2026-S45,2026-11-02,Marrakech-Safi,created,33.0
+weekly,2026-S45,2026-11-02,Marrakech-Safi,due,32.0
+weekly,2026-S45,2026-11-02,Marrakech-Safi,open_end,19.0
+weekly,2026-S45,2026-11-02,Marrakech-Safi,overdue_end,0.0
+weekly,2026-S45,2026-11-02,Marrakech-Safi,rework_rate,0.1034482758620689
+weekly,2026-S45,2026-11-02,Marrakech-Safi,sla_p1,0.8
+weekly,2026-S45,2026-11-02,Marrakech-Safi,sla_rate,0.9375
+weekly,2026-S45,2026-11-02,Marrakech-Safi,utilisation,0.6460625
+weekly,2026-S45,2026-11-02,Rabat-Salé-Kénitra,avg_resolution_h,111.27674297930672
+weekly,2026-S45,2026-11-02,Rabat-Salé-Kénitra,backlog_per_tech,2.8
+weekly,2026-S45,2026-11-02,Rabat-Salé-Kénitra,closed,42.0
+weekly,2026-S45,2026-11-02,Rabat-Salé-Kénitra,created,27.0
+weekly,2026-S45,2026-11-02,Rabat-Salé-Kénitra,due,41.0
+weekly,2026-S45,2026-11-02,Rabat-Salé-Kénitra,open_end,14.0
+weekly,2026-S45,2026-11-02,Rabat-Salé-Kénitra,overdue_end,1.0
+weekly,2026-S45,2026-11-02,Rabat-Salé-Kénitra,rework_rate,0.0476190476190476
+weekly,2026-S45,2026-11-02,Rabat-Salé-Kénitra,sla_p1,0.75
+weekly,2026-S45,2026-11-02,Rabat-Salé-Kénitra,sla_rate,0.902439024390244
+weekly,2026-S45,2026-11-02,Rabat-Salé-Kénitra,utilisation,0.7699550000000002
+weekly,2026-S45,2026-11-02,Tanger-Tétouan-Al Hoceïma,avg_resolution_h,97.53010028753891
+weekly,2026-S45,2026-11-02,Tanger-Tétouan-Al Hoceïma,backlog_per_tech,4.333333333333333
+weekly,2026-S45,2026-11-02,Tanger-Tétouan-Al Hoceïma,closed,17.0
+weekly,2026-S45,2026-11-02,Tanger-Tétouan-Al Hoceïma,created,20.0
+weekly,2026-S45,2026-11-02,Tanger-Tétouan-Al Hoceïma,due,20.0
+weekly,2026-S45,2026-11-02,Tanger-Tétouan-Al Hoceïma,open_end,13.0
+weekly,2026-S45,2026-11-02,Tanger-Tétouan-Al Hoceïma,overdue_end,1.0
+weekly,2026-S45,2026-11-02,Tanger-Tétouan-Al Hoceïma,rework_rate,0.0
+weekly,2026-S45,2026-11-02,Tanger-Tétouan-Al Hoceïma,sla_p1,
+weekly,2026-S45,2026-11-02,Tanger-Tétouan-Al Hoceïma,sla_rate,0.95
+weekly,2026-S45,2026-11-02,Tanger-Tétouan-Al Hoceïma,utilisation,0.3673863636363636
+weekly,2026-S46,2026-11-09,Casablanca-Settat,avg_resolution_h,93.69121121187648
+weekly,2026-S46,2026-11-09,Casablanca-Settat,backlog_per_tech,3.4285714285714284
+weekly,2026-S46,2026-11-09,Casablanca-Settat,closed,44.0
+weekly,2026-S46,2026-11-09,Casablanca-Settat,created,41.0
+weekly,2026-S46,2026-11-09,Casablanca-Settat,due,42.0
+weekly,2026-S46,2026-11-09,Casablanca-Settat,open_end,24.0
+weekly,2026-S46,2026-11-09,Casablanca-Settat,overdue_end,2.0
+weekly,2026-S46,2026-11-09,Casablanca-Settat,rework_rate,0.0
+weekly,2026-S46,2026-11-09,Casablanca-Settat,sla_p1,0.5
+weekly,2026-S46,2026-11-09,Casablanca-Settat,sla_rate,0.9285714285714286
+weekly,2026-S46,2026-11-09,Casablanca-Settat,utilisation,0.5850588235294117
+weekly,2026-S46,2026-11-09,Fès-Meknès,avg_resolution_h,79.8153301711804
+weekly,2026-S46,2026-11-09,Fès-Meknès,backlog_per_tech,6.0
+weekly,2026-S46,2026-11-09,Fès-Meknès,closed,23.0
+weekly,2026-S46,2026-11-09,Fès-Meknès,created,33.0
+weekly,2026-S46,2026-11-09,Fès-Meknès,due,22.0
+weekly,2026-S46,2026-11-09,Fès-Meknès,open_end,24.0
+weekly,2026-S46,2026-11-09,Fès-Meknès,overdue_end,5.0
+weekly,2026-S46,2026-11-09,Fès-Meknès,rework_rate,0.0869565217391304
+weekly,2026-S46,2026-11-09,Fès-Meknès,sla_p1,0.4
+weekly,2026-S46,2026-11-09,Fès-Meknès,sla_rate,0.7272727272727273
+weekly,2026-S46,2026-11-09,Fès-Meknès,utilisation,0.6053947368421051
+weekly,2026-S46,2026-11-09,Global,absence_rate,0.0434782608695651
+weekly,2026-S46,2026-11-09,Global,aged_14_end,0.0
+weekly,2026-S46,2026-11-09,Global,avg_cost_mad,3331.045769230769
+weekly,2026-S46,2026-11-09,Global,avg_resolution_h,82.40066463510877
+weekly,2026-S46,2026-11-09,Global,cancelled,0.0
+weekly,2026-S46,2026-11-09,Global,closed,157.0
+weekly,2026-S46,2026-11-09,Global,cost_closed_mad,519643.14
+weekly,2026-S46,2026-11-09,Global,created,166.0
+weekly,2026-S46,2026-11-09,Global,cross_region_share,0.1210191082802547
+weekly,2026-S46,2026-11-09,Global,due,151.0
+weekly,2026-S46,2026-11-09,Global,open_end,96.0
+weekly,2026-S46,2026-11-09,Global,overdue_end,11.0
+weekly,2026-S46,2026-11-09,Global,overtime_h,2.325
+weekly,2026-S46,2026-11-09,Global,rework_rate,0.0382165605095541
+weekly,2026-S46,2026-11-09,Global,sla_met,134.0
+weekly,2026-S46,2026-11-09,Global,sla_p1,0.5625
+weekly,2026-S46,2026-11-09,Global,sla_rate,0.8874172185430463
+weekly,2026-S46,2026-11-09,Global,snapshot_open,96.0
+weekly,2026-S46,2026-11-09,Global,unassigned_end,83.0
+weekly,2026-S46,2026-11-09,Global,utilisation,0.7005511363636364
+weekly,2026-S46,2026-11-09,Marrakech-Safi,avg_resolution_h,88.71022241091688
+weekly,2026-S46,2026-11-09,Marrakech-Safi,backlog_per_tech,3.0
+weekly,2026-S46,2026-11-09,Marrakech-Safi,closed,33.0
+weekly,2026-S46,2026-11-09,Marrakech-Safi,created,26.0
+weekly,2026-S46,2026-11-09,Marrakech-Safi,due,31.0
+weekly,2026-S46,2026-11-09,Marrakech-Safi,open_end,12.0
+weekly,2026-S46,2026-11-09,Marrakech-Safi,overdue_end,2.0
+weekly,2026-S46,2026-11-09,Marrakech-Safi,rework_rate,0.0303030303030303
+weekly,2026-S46,2026-11-09,Marrakech-Safi,sla_p1,0.6666666666666666
+weekly,2026-S46,2026-11-09,Marrakech-Safi,sla_rate,0.8387096774193549
+weekly,2026-S46,2026-11-09,Marrakech-Safi,utilisation,0.8055131578947369
+weekly,2026-S46,2026-11-09,Rabat-Salé-Kénitra,avg_resolution_h,64.05711261200109
+weekly,2026-S46,2026-11-09,Rabat-Salé-Kénitra,backlog_per_tech,3.0
+weekly,2026-S46,2026-11-09,Rabat-Salé-Kénitra,closed,30.0
+weekly,2026-S46,2026-11-09,Rabat-Salé-Kénitra,created,31.0
+weekly,2026-S46,2026-11-09,Rabat-Salé-Kénitra,due,34.0
+weekly,2026-S46,2026-11-09,Rabat-Salé-Kénitra,open_end,15.0
+weekly,2026-S46,2026-11-09,Rabat-Salé-Kénitra,overdue_end,1.0
+weekly,2026-S46,2026-11-09,Rabat-Salé-Kénitra,rework_rate,0.0
+weekly,2026-S46,2026-11-09,Rabat-Salé-Kénitra,sla_p1,0.5
+weekly,2026-S46,2026-11-09,Rabat-Salé-Kénitra,sla_rate,0.9411764705882352
+weekly,2026-S46,2026-11-09,Rabat-Salé-Kénitra,utilisation,0.7550326086956523
+weekly,2026-S46,2026-11-09,Tanger-Tétouan-Al Hoceïma,avg_resolution_h,78.8736200937804
+weekly,2026-S46,2026-11-09,Tanger-Tétouan-Al Hoceïma,backlog_per_tech,7.0
+weekly,2026-S46,2026-11-09,Tanger-Tétouan-Al Hoceïma,closed,27.0
+weekly,2026-S46,2026-11-09,Tanger-Tétouan-Al Hoceïma,created,35.0
+weekly,2026-S46,2026-11-09,Tanger-Tétouan-Al Hoceïma,due,22.0
+weekly,2026-S46,2026-11-09,Tanger-Tétouan-Al Hoceïma,open_end,21.0
+weekly,2026-S46,2026-11-09,Tanger-Tétouan-Al Hoceïma,overdue_end,1.0
+weekly,2026-S46,2026-11-09,Tanger-Tétouan-Al Hoceïma,rework_rate,0.1111111111111111
+weekly,2026-S46,2026-11-09,Tanger-Tétouan-Al Hoceïma,sla_p1,1.0
+weekly,2026-S46,2026-11-09,Tanger-Tétouan-Al Hoceïma,sla_rate,0.9545454545454546
+weekly,2026-S46,2026-11-09,Tanger-Tétouan-Al Hoceïma,utilisation,0.8663749999999999
+weekly,2026-S47,2026-11-16,Casablanca-Settat,avg_resolution_h,78.13170788155315
+weekly,2026-S47,2026-11-16,Casablanca-Settat,backlog_per_tech,3.4285714285714284
+weekly,2026-S47,2026-11-16,Casablanca-Settat,closed,49.0
+weekly,2026-S47,2026-11-16,Casablanca-Settat,created,49.0
+weekly,2026-S47,2026-11-16,Casablanca-Settat,due,44.0
+weekly,2026-S47,2026-11-16,Casablanca-Settat,open_end,24.0
+weekly,2026-S47,2026-11-16,Casablanca-Settat,overdue_end,3.0
+weekly,2026-S47,2026-11-16,Casablanca-Settat,rework_rate,0.0612244897959183
+weekly,2026-S47,2026-11-16,Casablanca-Settat,sla_p1,0.4
+weekly,2026-S47,2026-11-16,Casablanca-Settat,sla_rate,0.8863636363636364
+weekly,2026-S47,2026-11-16,Casablanca-Settat,utilisation,0.7548977272727274
+weekly,2026-S47,2026-11-16,Fès-Meknès,avg_resolution_h,101.61827174978067
+weekly,2026-S47,2026-11-16,Fès-Meknès,backlog_per_tech,4.0
+weekly,2026-S47,2026-11-16,Fès-Meknès,closed,32.0
+weekly,2026-S47,2026-11-16,Fès-Meknès,created,25.0
+weekly,2026-S47,2026-11-16,Fès-Meknès,due,30.0
+weekly,2026-S47,2026-11-16,Fès-Meknès,open_end,16.0
+weekly,2026-S47,2026-11-16,Fès-Meknès,overdue_end,4.0
+weekly,2026-S47,2026-11-16,Fès-Meknès,rework_rate,0.15625
+weekly,2026-S47,2026-11-16,Fès-Meknès,sla_p1,0.3333333333333333
+weekly,2026-S47,2026-11-16,Fès-Meknès,sla_rate,0.7333333333333333
+weekly,2026-S47,2026-11-16,Fès-Meknès,utilisation,0.6813026315789474
+weekly,2026-S47,2026-11-16,Global,absence_rate,0.0434782608695651
+weekly,2026-S47,2026-11-16,Global,aged_14_end,0.0
+weekly,2026-S47,2026-11-16,Global,avg_cost_mad,3205.6893063583807
+weekly,2026-S47,2026-11-16,Global,avg_resolution_h,81.15647439267912
+weekly,2026-S47,2026-11-16,Global,cancelled,1.0
+weekly,2026-S47,2026-11-16,Global,closed,173.0
+weekly,2026-S47,2026-11-16,Global,cost_closed_mad,554584.2499999999
+weekly,2026-S47,2026-11-16,Global,created,160.0
+weekly,2026-S47,2026-11-16,Global,cross_region_share,0.1271676300578034
+weekly,2026-S47,2026-11-16,Global,due,167.0
+weekly,2026-S47,2026-11-16,Global,open_end,82.0
+weekly,2026-S47,2026-11-16,Global,overdue_end,10.0
+weekly,2026-S47,2026-11-16,Global,overtime_h,3.866
+weekly,2026-S47,2026-11-16,Global,rework_rate,0.0867052023121387
+weekly,2026-S47,2026-11-16,Global,sla_met,148.0
+weekly,2026-S47,2026-11-16,Global,sla_p1,0.5714285714285714
+weekly,2026-S47,2026-11-16,Global,sla_rate,0.8862275449101796
+weekly,2026-S47,2026-11-16,Global,snapshot_open,82.0
+weekly,2026-S47,2026-11-16,Global,unassigned_end,73.0
+weekly,2026-S47,2026-11-16,Global,utilisation,0.7566636363636364
+weekly,2026-S47,2026-11-16,Marrakech-Safi,avg_resolution_h,65.01196881222737
+weekly,2026-S47,2026-11-16,Marrakech-Safi,backlog_per_tech,3.75
+weekly,2026-S47,2026-11-16,Marrakech-Safi,closed,31.0
+weekly,2026-S47,2026-11-16,Marrakech-Safi,created,34.0
+weekly,2026-S47,2026-11-16,Marrakech-Safi,due,28.0
+weekly,2026-S47,2026-11-16,Marrakech-Safi,open_end,15.0
+weekly,2026-S47,2026-11-16,Marrakech-Safi,overdue_end,1.0
+weekly,2026-S47,2026-11-16,Marrakech-Safi,rework_rate,0.1290322580645161
+weekly,2026-S47,2026-11-16,Marrakech-Safi,sla_p1,1.0
+weekly,2026-S47,2026-11-16,Marrakech-Safi,sla_rate,0.9642857142857144
+weekly,2026-S47,2026-11-16,Marrakech-Safi,utilisation,0.8477152777777778
+weekly,2026-S47,2026-11-16,Rabat-Salé-Kénitra,avg_resolution_h,58.62203417856394
+weekly,2026-S47,2026-11-16,Rabat-Salé-Kénitra,backlog_per_tech,3.6
+weekly,2026-S47,2026-11-16,Rabat-Salé-Kénitra,closed,32.0
+weekly,2026-S47,2026-11-16,Rabat-Salé-Kénitra,created,35.0
+weekly,2026-S47,2026-11-16,Rabat-Salé-Kénitra,due,33.0
+weekly,2026-S47,2026-11-16,Rabat-Salé-Kénitra,open_end,18.0
+weekly,2026-S47,2026-11-16,Rabat-Salé-Kénitra,overdue_end,2.0
+weekly,2026-S47,2026-11-16,Rabat-Salé-Kénitra,rework_rate,0.0625
+weekly,2026-S47,2026-11-16,Rabat-Salé-Kénitra,sla_p1,1.0
+weekly,2026-S47,2026-11-16,Rabat-Salé-Kénitra,sla_rate,0.9393939393939394
+weekly,2026-S47,2026-11-16,Rabat-Salé-Kénitra,utilisation,0.707415
+weekly,2026-S47,2026-11-16,Tanger-Tétouan-Al Hoceïma,avg_resolution_h,105.8122607190105
+weekly,2026-S47,2026-11-16,Tanger-Tétouan-Al Hoceïma,backlog_per_tech,3.0
+weekly,2026-S47,2026-11-16,Tanger-Tétouan-Al Hoceïma,closed,29.0
+weekly,2026-S47,2026-11-16,Tanger-Tétouan-Al Hoceïma,created,17.0
+weekly,2026-S47,2026-11-16,Tanger-Tétouan-Al Hoceïma,due,32.0
+weekly,2026-S47,2026-11-16,Tanger-Tétouan-Al Hoceïma,open_end,9.0
+weekly,2026-S47,2026-11-16,Tanger-Tétouan-Al Hoceïma,overdue_end,0.0
+weekly,2026-S47,2026-11-16,Tanger-Tétouan-Al Hoceïma,rework_rate,0.0344827586206896
+weekly,2026-S47,2026-11-16,Tanger-Tétouan-Al Hoceïma,sla_p1,0.5
+weekly,2026-S47,2026-11-16,Tanger-Tétouan-Al Hoceïma,sla_rate,0.90625
+weekly,2026-S47,2026-11-16,Tanger-Tétouan-Al Hoceïma,utilisation,0.828825
+weekly,2026-S48,2026-11-23,Casablanca-Settat,avg_resolution_h,82.3074794450729
+weekly,2026-S48,2026-11-23,Casablanca-Settat,backlog_per_tech,3.857142857142857
+weekly,2026-S48,2026-11-23,Casablanca-Settat,closed,39.0
+weekly,2026-S48,2026-11-23,Casablanca-Settat,created,43.0
+weekly,2026-S48,2026-11-23,Casablanca-Settat,due,46.0
+weekly,2026-S48,2026-11-23,Casablanca-Settat,open_end,27.0
+weekly,2026-S48,2026-11-23,Casablanca-Settat,overdue_end,5.0
+weekly,2026-S48,2026-11-23,Casablanca-Settat,rework_rate,0.05128205128205128
+weekly,2026-S48,2026-11-23,Casablanca-Settat,sla_p1,0.25
+weekly,2026-S48,2026-11-23,Casablanca-Settat,sla_rate,0.8913043478260869
+weekly,2026-S48,2026-11-23,Casablanca-Settat,utilisation,0.6554357142857142
+weekly,2026-S48,2026-11-23,Fès-Meknès,avg_resolution_h,76.97419111245686
+weekly,2026-S48,2026-11-23,Fès-Meknès,backlog_per_tech,4.5
+weekly,2026-S48,2026-11-23,Fès-Meknès,closed,29.0
+weekly,2026-S48,2026-11-23,Fès-Meknès,created,31.0
+weekly,2026-S48,2026-11-23,Fès-Meknès,due,31.0
+weekly,2026-S48,2026-11-23,Fès-Meknès,open_end,18.0
+weekly,2026-S48,2026-11-23,Fès-Meknès,overdue_end,4.0
+weekly,2026-S48,2026-11-23,Fès-Meknès,rework_rate,0.20689655172413793
+weekly,2026-S48,2026-11-23,Fès-Meknès,sla_p1,1.0
+weekly,2026-S48,2026-11-23,Fès-Meknès,sla_rate,0.7741935483870968
+weekly,2026-S48,2026-11-23,Fès-Meknès,utilisation,0.6881875000000001
+weekly,2026-S48,2026-11-23,Global,absence_rate,0.008695652173912993
+weekly,2026-S48,2026-11-23,Global,aged_14_end,0.0
+weekly,2026-S48,2026-11-23,Global,avg_cost_mad,3508.159929078014
+weekly,2026-S48,2026-11-23,Global,avg_resolution_h,80.48854598188613
+weekly,2026-S48,2026-11-23,Global,cancelled,2.0
+weekly,2026-S48,2026-11-23,Global,closed,141.0
+weekly,2026-S48,2026-11-23,Global,cost_closed_mad,494650.55
+weekly,2026-S48,2026-11-23,Global,created,158.0
+weekly,2026-S48,2026-11-23,Global,cross_region_share,0.06382978723404255
+weekly,2026-S48,2026-11-23,Global,due,175.0
+weekly,2026-S48,2026-11-23,Global,open_end,97.0
+weekly,2026-S48,2026-11-23,Global,overdue_end,18.0
+weekly,2026-S48,2026-11-23,Global,overtime_h,4.671
+weekly,2026-S48,2026-11-23,Global,rework_rate,0.07801418439716312
+weekly,2026-S48,2026-11-23,Global,sla_met,149.0
+weekly,2026-S48,2026-11-23,Global,sla_p1,0.6842105263157895
+weekly,2026-S48,2026-11-23,Global,sla_rate,0.8514285714285714
+weekly,2026-S48,2026-11-23,Global,snapshot_open,97.0
+weekly,2026-S48,2026-11-23,Global,unassigned_end,80.0
+weekly,2026-S48,2026-11-23,Global,utilisation,0.6720866228070175
+weekly,2026-S48,2026-11-23,Marrakech-Safi,avg_resolution_h,92.07590386493655
+weekly,2026-S48,2026-11-23,Marrakech-Safi,backlog_per_tech,5.0
+weekly,2026-S48,2026-11-23,Marrakech-Safi,closed,24.0
+weekly,2026-S48,2026-11-23,Marrakech-Safi,created,30.0
+weekly,2026-S48,2026-11-23,Marrakech-Safi,due,36.0
+weekly,2026-S48,2026-11-23,Marrakech-Safi,open_end,20.0
+weekly,2026-S48,2026-11-23,Marrakech-Safi,overdue_end,4.0
+weekly,2026-S48,2026-11-23,Marrakech-Safi,rework_rate,0.041666666666666664
+weekly,2026-S48,2026-11-23,Marrakech-Safi,sla_p1,0.5
+weekly,2026-S48,2026-11-23,Marrakech-Safi,sla_rate,0.8333333333333334
+weekly,2026-S48,2026-11-23,Marrakech-Safi,utilisation,0.5500125
+weekly,2026-S48,2026-11-23,Rabat-Salé-Kénitra,avg_resolution_h,81.82744471807474
+weekly,2026-S48,2026-11-23,Rabat-Salé-Kénitra,backlog_per_tech,3.8
+weekly,2026-S48,2026-11-23,Rabat-Salé-Kénitra,closed,28.0
+weekly,2026-S48,2026-11-23,Rabat-Salé-Kénitra,created,29.0
+weekly,2026-S48,2026-11-23,Rabat-Salé-Kénitra,due,36.0
+weekly,2026-S48,2026-11-23,Rabat-Salé-Kénitra,open_end,19.0
+weekly,2026-S48,2026-11-23,Rabat-Salé-Kénitra,overdue_end,5.0
+weekly,2026-S48,2026-11-23,Rabat-Salé-Kénitra,rework_rate,0.03571428571428571
+weekly,2026-S48,2026-11-23,Rabat-Salé-Kénitra,sla_p1,0.5
+weekly,2026-S48,2026-11-23,Rabat-Salé-Kénitra,sla_rate,0.8333333333333334
+weekly,2026-S48,2026-11-23,Rabat-Salé-Kénitra,utilisation,0.7596666666666665
+weekly,2026-S48,2026-11-23,Tanger-Tétouan-Al Hoceïma,avg_resolution_h,66.93579037915619
+weekly,2026-S48,2026-11-23,Tanger-Tétouan-Al Hoceïma,backlog_per_tech,4.333333333333333
+weekly,2026-S48,2026-11-23,Tanger-Tétouan-Al Hoceïma,closed,21.0
+weekly,2026-S48,2026-11-23,Tanger-Tétouan-Al Hoceïma,created,25.0
+weekly,2026-S48,2026-11-23,Tanger-Tétouan-Al Hoceïma,due,26.0
+weekly,2026-S48,2026-11-23,Tanger-Tétouan-Al Hoceïma,open_end,13.0
+weekly,2026-S48,2026-11-23,Tanger-Tétouan-Al Hoceïma,overdue_end,0.0
+weekly,2026-S48,2026-11-23,Tanger-Tétouan-Al Hoceïma,rework_rate,0.047619047619047616
+weekly,2026-S48,2026-11-23,Tanger-Tétouan-Al Hoceïma,sla_p1,1.0
+weekly,2026-S48,2026-11-23,Tanger-Tétouan-Al Hoceïma,sla_rate,0.9230769230769231
+weekly,2026-S48,2026-11-23,Tanger-Tétouan-Al Hoceïma,utilisation,0.7121083333333332

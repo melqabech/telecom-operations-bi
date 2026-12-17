@@ -33,6 +33,7 @@ STEPS = [
     ("qos_analysis", "src.qos.qos_analysis", "Analyse QoS 5G / LTE", False),
     ("powerbi", "tools.build_powerbi", "Kit Power BI (TMDL, Power Query, DAX)", False),
     ("dashboard", "tools.build_dashboard", "Aperçu web du tableau de bord (dashboard/telecom_bi_dashboard.html)", False),
+    ("reporting", "src.reporting.run", "Automatisation des reportings : rapports hebdo + mensuel (Excel, HTML, PDF, e-mail de test)", False),
     ("notebooks", "tools.build_notebooks", "Notebooks 01-05 (construits et exécutés)", False),
     ("reports", "tools.build_reports", "Rapports PDF (pandoc + Chrome headless)", False),
     ("presentation", "tools.build_presentation", "Présentation PDF", False),
@@ -42,7 +43,7 @@ STEPS = [
 def run_module(mod: str):
     m = importlib.import_module(mod)
     if hasattr(m, "main"):
-        return m.main()
+        return m.main([]) if mod == "src.reporting.run" else m.main()
     if hasattr(m, "train"):            # ADP
         from pathlib import Path
         (Path(__file__).parent / "models").mkdir(exist_ok=True)

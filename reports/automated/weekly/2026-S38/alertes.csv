@@ -1,0 +1,15 @@
+niveau,indicateur,perimetre,valeur,seuil,action,responsable,period,frequency
+critique,SLA des P1,Toutes régions,67 %,75 %,Vérifier la couverture hors heures ouvrées (astreinte week-end),Direction des opérations,2026-S38,weekly
+critique,SLA régional,Fès-Meknès,62 %,80 %,Demander un renfort de compétence ou réaffecter les interventions échues,Responsable régional,2026-S38,weekly
+à surveiller,SLA global,Toutes régions,79 %,85 %,Revoir la priorisation du backlog en revue hebdomadaire,Direction des opérations,2026-S38,weekly
+à surveiller,SLA régional,Casablanca-Settat,73 %,80 %,Demander un renfort de compétence ou réaffecter les interventions échues,Responsable régional,2026-S38,weekly
+à surveiller,Charge par technicien,Casablanca-Settat,"7,6","6,0",Déclencher un renfort inter-régions avant 72 h d'attente,Planification,2026-S38,weekly
+à surveiller,Utilisation des techniciens,Casablanca-Settat,102 %,90 %,Risque de saturation : lisser la charge planifiée,Responsable régional,2026-S38,weekly
+à surveiller,SLA régional,Marrakech-Safi,79 %,80 %,Demander un renfort de compétence ou réaffecter les interventions échues,Responsable régional,2026-S38,weekly
+à surveiller,Utilisation des techniciens,Marrakech-Safi,100 %,90 %,Risque de saturation : lisser la charge planifiée,Responsable régional,2026-S38,weekly
+à surveiller,Charge par technicien,Rabat-Salé-Kénitra,"7,4","6,0",Déclencher un renfort inter-régions avant 72 h d'attente,Planification,2026-S38,weekly
+à surveiller,Utilisation des techniciens,Rabat-Salé-Kénitra,105 %,90 %,Risque de saturation : lisser la charge planifiée,Responsable régional,2026-S38,weekly
+à surveiller,Charge par technicien,Tanger-Tétouan-Al Hoceïma,"7,0","6,0",Déclencher un renfort inter-régions avant 72 h d'attente,Planification,2026-S38,weekly
+à surveiller,Utilisation des techniciens,Tanger-Tétouan-Al Hoceïma,111 %,90 %,Risque de saturation : lisser la charge planifiée,Responsable régional,2026-S38,weekly
+à surveiller,Backlog en retard,Toutes régions,21,8,Traiter en priorité la liste d'action jointe (onglet « À traiter »),Planification,2026-S38,weekly
+à surveiller,Ouvertes depuis plus de 14 j,Toutes régions,8,0,"Analyser le blocage (matériel, accès site, compétence)",Planification,2026-S38,weekly

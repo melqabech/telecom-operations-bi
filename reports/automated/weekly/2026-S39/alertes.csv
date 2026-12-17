@@ -1,0 +1,16 @@
+niveau,indicateur,perimetre,valeur,seuil,action,responsable,period,frequency
+critique,SLA des P1,Toutes régions,62 %,75 %,Vérifier la couverture hors heures ouvrées (astreinte week-end),Direction des opérations,2026-S39,weekly
+à surveiller,SLA global,Toutes régions,80 %,85 %,Revoir la priorisation du backlog en revue hebdomadaire,Direction des opérations,2026-S39,weekly
+à surveiller,SLA régional,Casablanca-Settat,76 %,80 %,Demander un renfort de compétence ou réaffecter les interventions échues,Responsable régional,2026-S39,weekly
+à surveiller,Utilisation des techniciens,Casablanca-Settat,94 %,90 %,Risque de saturation : lisser la charge planifiée,Responsable régional,2026-S39,weekly
+à surveiller,SLA régional,Fès-Meknès,70 %,80 %,Demander un renfort de compétence ou réaffecter les interventions échues,Responsable régional,2026-S39,weekly
+à surveiller,Charge par technicien,Fès-Meknès,"7,2","6,0",Déclencher un renfort inter-régions avant 72 h d'attente,Planification,2026-S39,weekly
+à surveiller,Charge par technicien,Marrakech-Safi,"6,5","6,0",Déclencher un renfort inter-régions avant 72 h d'attente,Planification,2026-S39,weekly
+à surveiller,Utilisation des techniciens,Marrakech-Safi,98 %,90 %,Risque de saturation : lisser la charge planifiée,Responsable régional,2026-S39,weekly
+à surveiller,SLA régional,Rabat-Salé-Kénitra,77 %,80 %,Demander un renfort de compétence ou réaffecter les interventions échues,Responsable régional,2026-S39,weekly
+à surveiller,Charge par technicien,Rabat-Salé-Kénitra,"7,0","6,0",Déclencher un renfort inter-régions avant 72 h d'attente,Planification,2026-S39,weekly
+à surveiller,Utilisation des techniciens,Rabat-Salé-Kénitra,108 %,90 %,Risque de saturation : lisser la charge planifiée,Responsable régional,2026-S39,weekly
+à surveiller,Charge par technicien,Tanger-Tétouan-Al Hoceïma,"7,3","6,0",Déclencher un renfort inter-régions avant 72 h d'attente,Planification,2026-S39,weekly
+à surveiller,Utilisation des techniciens,Tanger-Tétouan-Al Hoceïma,101 %,90 %,Risque de saturation : lisser la charge planifiée,Responsable régional,2026-S39,weekly
+à surveiller,Backlog en retard,Toutes régions,26,8,Traiter en priorité la liste d'action jointe (onglet « À traiter »),Planification,2026-S39,weekly
+à surveiller,Ouvertes depuis plus de 14 j,Toutes régions,15,0,"Analyser le blocage (matériel, accès site, compétence)",Planification,2026-S39,weekly

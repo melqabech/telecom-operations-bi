@@ -1,0 +1,27 @@
+{
+ "period": "2026-S40",
+ "frequency": "weekly",
+ "start": "2026-09-28",
+ "end": "2026-10-04",
+ "observed_at": "04/10/2026 en fin de journée",
+ "source": "csv",
+ "quality_gate": "OK",
+ "alerts": 10,
+ "critical_alerts": 1,
+ "recipients": [
+  "direction.operations@example.com",
+  "planification@example.com",
+  "resp.casablanca@example.com",
+  "resp.rabat@example.com",
+  "resp.marrakech@example.com",
+  "resp.fes@example.com",
+  "resp.tanger@example.com"
+ ],
+ "delivery": "test (.eml écrit, non envoyé)",
+ "files": {
+  "reporting_weekly_2026-S40.eml": "6d62e6d4a389a748",
+  "reporting_weekly_2026-S40.html": "e4c5d608a0af35db",
+  "reporting_weekly_2026-S40.xlsx": "a0bca510f0eb2fb1"
+ },
+ "duration_s": 0.54
+}
