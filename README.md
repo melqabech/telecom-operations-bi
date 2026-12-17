@@ -41,7 +41,7 @@ tools/build_dashboard.py ► aperçu HTML interactif des 5 pages du rapport
 ├── src/             pipeline Python (voir ci-dessus)
 ├── models/          fonction de valeur ADP retenue, modèle de la petite instance
 ├── notebooks/       01 exploration · 02 qualité · 03 analyse opérationnelle · 04 expériences MDP · 05 QoS
-├── powerbi/         Telecom_Operations.pbix, semantic_model_*.tmdl, power_query/, dax_measures.dax, measures_catalog.csv, theme, BUILD_GUIDE.md
+├── powerbi/         Telecom_Operations.pbix, captures/, semantic_model_*.tmdl, power_query/, dax_measures.dax, measures_catalog.csv, theme, BUILD_GUIDE.md
 ├── dashboard/       telecom_bi_dashboard.html (aperçu des 5 pages, autonome)
 ├── reports/         rapports .md/.pdf, presentation.pdf, figures/, tables/
 ├── tests/           test_pipeline.py
@@ -81,6 +81,14 @@ Le modèle comporte 16 tables et 20 relations, dont des dates de rôle activées
 5. Décision dynamique
 
 `dashboard/telecom_bi_dashboard.html` montre ces 5 pages avec les mêmes indicateurs et des filtres. Il s'ouvre dans n'importe quel navigateur, sans serveur.
+
+### Aperçu du rapport Power BI
+
+| | |
+|---|---|
+| ![Vue d'ensemble](powerbi/captures/01_vue_ensemble.png)<br>**1. Vue d'ensemble** : KPI, SLA par région, flux mensuels, backlog quotidien | ![Performance opérationnelle](powerbi/captures/02_performance_operationnelle.png)<br>**2. Performance opérationnelle** : SLA région × priorité, tranches de retard, décomposition du délai |
+| ![Sites et équipes](powerbi/captures/03_sites_equipes.png)<br>**3. Sites et équipes** : carte des sites, matrice des équipes, productivité des techniciens | ![Qualité réseau](powerbi/captures/04_qualite_reseau.png)<br>**4. Qualité réseau** : NordicDat, 5G NSA vs LTE (bloc indépendant) |
+| ![Décision dynamique](powerbi/captures/05_decision_dynamique.png)<br>**5. Décision dynamique** : comparaison des politiques FCFS / EDD / Priorité / Myopic / MDP + ADP (simulation) | |
 
 ## Choix méthodologiques
 
