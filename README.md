@@ -40,7 +40,7 @@ tools/build_powerbi.py ─► modèle TMDL, Power Query, 61 mesures DAX
 ├── src/             pipeline Python (voir ci-dessus)
 ├── models/          fonction de valeur ADP retenue, modèle de la petite instance
 ├── notebooks/       01 exploration · 02 qualité · 03 analyse opérationnelle · 04 expériences MDP · 05 QoS
-├── dashboard/       Telecom_Operations.pbix (rapport Power BI, 5 pages), captures/
+├── dashboard/       Telecom_Operations.pbix (rapport Power BI, 5 pages), captures/, telecom_bi_dashboard.html (aperçu web)
 ├── powerbi/         semantic_model_*.tmdl, power_query/, dax_measures.dax, measures_catalog.csv, theme, BUILD_GUIDE.md
 ├── reports/         rapports .md/.pdf, presentation.pdf, figures/, tables/
 ├── tests/           test_pipeline.py
@@ -79,6 +79,8 @@ Le modèle comporte 16 tables et 20 relations, dont des dates de rôle activées
 4. Qualité réseau
 5. Décision dynamique
 
+
+`dashboard/telecom_bi_dashboard.html` donne un aperçu interactif des mêmes pages, avec filtres. Il s'ouvre dans un navigateur, sans Power BI.
 
 ### Aperçu du rapport Power BI
 
