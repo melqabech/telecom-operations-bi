@@ -172,7 +172,7 @@ Ce rapport reste une association observée sur des trajets particuliers, pas un 
 
 - **Modèle.** Schéma en étoile de 16 tables et 20 relations, avec trois dates de rôle (création, clôture, échéance) gérées par `USERELATIONSHIP`. Le kit contient 61 mesures DAX documentées (`powerbi/measures_catalog.csv`) et des requêtes Power Query, en version PostgreSQL et en version CSV.
 - **Pages.** Le rapport compte cinq pages : Vue d'ensemble, Performance opérationnelle, Sites et équipes, Qualité réseau, Décision dynamique.
-- **Fichier .pbix.** Le `.pbix` n'a pas pu être produit dans l'environnement de réalisation (Linux, sans Power BI Desktop). Le modèle est livré en **TMDL**, à coller dans la vue TMDL de Power BI Desktop, avec un guide pas à pas (`powerbi/BUILD_GUIDE.md`) et un **aperçu HTML interactif** des 5 pages (`dashboard/telecom_bi_dashboard.html`).
+- **Fichier .pbix.** Le rapport terminé est livré dans `powerbi/Telecom_Operations.pbix` (5 pages, 55 visuels, source CSV). Il a été assemblé dans Power BI Desktop à partir du modèle TMDL (`semantic_model_csv_v2.tmdl`). Un **aperçu HTML interactif** des 5 pages (`dashboard/telecom_bi_dashboard.html`) permet de consulter les indicateurs sans Power BI. Le guide `powerbi/BUILD_GUIDE.md` explique comment reconstruire le modèle, par exemple sur PostgreSQL.
 
 # 7. Limites générales
 
@@ -180,4 +180,3 @@ Ce rapport reste une association observée sur des trajets particuliers, pas un 
 2. **Simulateur MDP.** Il est calibré sur ces mêmes données : les gains de politique sont internes au simulateur.
 3. **Pondérations de coût.** Ce sont des hypothèses. La sensibilité est testée sur 3 jeux de pondérations seulement.
 4. **NordicDat.** Les mesures sont nordiques, le nombre de trajets est limité et les opérateurs sont anonymisés. Aucun lien avec les interventions n'est établi.
-5. **Power BI.** Le modèle TMDL n'a pas été ouvert dans Power BI Desktop pendant la réalisation. Il faudra peut-être ajuster quelques types ou formats à l'import (voir le guide).

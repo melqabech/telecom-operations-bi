@@ -41,7 +41,7 @@ tools/build_dashboard.py ► aperçu HTML interactif des 5 pages du rapport
 ├── src/             pipeline Python (voir ci-dessus)
 ├── models/          fonction de valeur ADP retenue, modèle de la petite instance
 ├── notebooks/       01 exploration · 02 qualité · 03 analyse opérationnelle · 04 expériences MDP · 05 QoS
-├── powerbi/         semantic_model_*.tmdl, power_query/, dax_measures.dax, measures_catalog.csv, theme, BUILD_GUIDE.md
+├── powerbi/         Telecom_Operations.pbix, semantic_model_*.tmdl, power_query/, dax_measures.dax, measures_catalog.csv, theme, BUILD_GUIDE.md
 ├── dashboard/       telecom_bi_dashboard.html (aperçu des 5 pages, autonome)
 ├── reports/         rapports .md/.pdf, presentation.pdf, figures/, tables/
 ├── tests/           test_pipeline.py
@@ -70,7 +70,7 @@ Les sorties sont déjà fournies : `data/processed/`, `reports/`, `models/` et `
 
 ## Power BI
 
-Le fichier `.pbix` se construit en quelques minutes à partir du modèle TMDL livré. Suivez `powerbi/BUILD_GUIDE.md` : collez le script dans la vue TMDL, renseignez le dossier de données ou le serveur PostgreSQL, puis actualisez.
+Le rapport est livré dans **`powerbi/Telecom_Operations.pbix`** (source CSV). Après l'ouverture, pointez le paramètre `DataFolder` vers votre dossier `data\processed`, puis actualisez. Pour reconstruire le modèle (par exemple sur PostgreSQL), suivez `powerbi/BUILD_GUIDE.md` : collez `semantic_model_*_v2.tmdl` dans la vue TMDL, renseignez la source, puis actualisez.
 
 Le modèle comporte 16 tables et 20 relations, dont des dates de rôle activées par `USERELATIONSHIP`. Il contient 61 mesures documentées. Le rapport compte 5 pages :
 
@@ -96,7 +96,7 @@ Le modèle comporte 16 tables et 20 relations, dont des dates de rôle activées
 
 ## Limites
 
-Le simulateur est calibré sur des données elles-mêmes synthétiques : les gains mesurés sont internes au simulateur. Les pondérations de coût sont des hypothèses. Le modèle TMDL n'a pas été ouvert dans Power BI Desktop pendant la réalisation (environnement Linux). NordicDat ne compte que 29 trajets et des opérateurs anonymisés.
+Le simulateur est calibré sur des données elles-mêmes synthétiques : les gains mesurés sont internes au simulateur. Les pondérations de coût sont des hypothèses. NordicDat ne compte que 29 trajets et des opérateurs anonymisés.
 
 ## Présentation pour un CV
 

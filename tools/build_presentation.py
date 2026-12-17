@@ -88,7 +88,7 @@ def main():
                    "<ul class='big'><li>Données d'interventions synthétiques : la chaîne est démontrée, pas une réalité de terrain</li>"
                    "<li>Gains MDP internes à un simulateur calibré sur ces données ; pondérations de coût = hypothèses</li>"
                    "<li>ADP = une étape d'amélioration de politique (les itérations suivantes oscillaient en validation)</li>"
-                   "<li>Modèle Power BI livré en TMDL + guide ; .pbix à assembler dans Power BI Desktop</li>"
+                   "<li>Rapport Power BI livré (.pbix, 5 pages), modèle reproductible en TMDL</li>"
                    "<li>Suite : caractéristiques par région, rollout, approximation non linéaire ; données réelles de ticketing</li></ul>",
                    "Conclusion"))
     css = """@page{size:338.67mm 190.5mm;margin:0}body{margin:0;font-family:'Libre Franklin','Segoe UI',Arial,sans-serif;color:#33302e}

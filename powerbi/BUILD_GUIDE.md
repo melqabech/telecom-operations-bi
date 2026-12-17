@@ -1,13 +1,17 @@
 # Guide de construction du rapport Power BI
 
-Ce dossier contient tout ce qu'il faut pour monter `Telecom_Operations.pbix` dans Power BI Desktop. **Le fichier .pbix lui-même n'est pas livré.** Le projet a été réalisé sous Linux, où Power BI Desktop n'existe pas.
+**Le rapport terminé est livré : `Telecom_Operations.pbix`** (5 pages, 55 visuels, alimenté par les CSV de `data/processed/`). Il a été assemblé dans Power BI Desktop à partir du modèle TMDL `semantic_model_csv_v2.tmdl`. Ouvrez-le, puis, si nécessaire, modifiez le paramètre `DataFolder` (*Accueil → Transformer les données → Modifier les paramètres*) pour qu'il pointe vers votre copie de `data\processed`, et actualisez.
 
-Le modèle sémantique est fourni au format **TMDL** (Tabular Model Definition Language), que Power BI Desktop sait appliquer directement. Ce script a été généré et vérifié par programme, mais **pas encore ouvert dans Power BI Desktop**. Il faudra peut-être ajuster un type ou un format à l'import (voir « Dépannage »).
+Ce guide explique comment reconstruire le modèle et les pages à partir des scripts, par exemple pour passer à la source PostgreSQL.
+
+Le modèle sémantique est fourni au format **TMDL** (Tabular Model Definition Language), que Power BI Desktop sait appliquer directement. Les versions `_v2` corrigent l'écriture des expressions DAX sur plusieurs lignes (blocs entre triples apostrophes inverses) : ce sont celles à coller dans la vue TMDL.
 
 Un aperçu fidèle des 5 pages, avec les mêmes indicateurs et des filtres, est disponible dans `dashboard/telecom_bi_dashboard.html`. Il sert de maquette.
 
 | Fichier | Rôle |
 |---|---|
+| `Telecom_Operations.pbix` | **Rapport Power BI terminé** (5 pages, source CSV) |
+| `semantic_model_csv_v2.tmdl`, `semantic_model_postgresql_v2.tmdl` | Versions corrigées des scripts TMDL, à utiliser dans la vue TMDL |
 | `semantic_model_postgresql.tmdl` | Modèle complet (16 tables, 20 relations, 61 mesures) alimenté par PostgreSQL |
 | `semantic_model_csv.tmdl` | Même modèle alimenté par les CSV de `data/processed/` (aucune base nécessaire) |
 | `power_query/*.pq` | Requêtes M de chaque table (versions PostgreSQL et `_csv`), lisibles séparément |
@@ -25,7 +29,7 @@ Un aperçu fidèle des 5 pages, avec les mêmes indicateurs et des filtres, est 
 
 1. Ouvrez Power BI Desktop et créez un rapport vide.
 2. Passez dans la **vue TMDL**, l'icône `</>` dans la barre de gauche.
-3. Ouvrez `semantic_model_csv.tmdl` ou `semantic_model_postgresql.tmdl` dans un éditeur de texte, copiez **tout** son contenu et collez-le dans l'éditeur TMDL. Le script commence par `createOrReplace`.
+3. Ouvrez `semantic_model_csv_v2.tmdl` ou `semantic_model_postgresql_v2.tmdl` dans un éditeur de texte, copiez **tout** son contenu et collez-le dans l'éditeur TMDL. Le script commence par `createOrReplace`.
 4. Cliquez sur **Appliquer**. Les tables, relations et mesures apparaissent dans le volet Données.
 5. Renseignez les paramètres dans *Accueil → Transformer les données → Modifier les paramètres* :
    - CSV : `DataFolder`, le chemin absolu de `data/processed`, par exemple `C:\Telecom_Operations_Performance_BI\data\processed`, sans barre finale ;
@@ -155,4 +159,4 @@ Ajoutez une zone de texte : « Résultats expérimentaux de simulation (graines 
 | Relation inactive affichée en pointillés | C'est voulu : elle est utilisée par `USERELATIONSHIP` dans les mesures |
 | Pilote PostgreSQL manquant | Installez Npgsql 4.0.x, ou utilisez la version CSV |
 
-Enregistrez ensuite le rapport sous `powerbi/Telecom_Operations.pbix`.
+Le rapport livré `powerbi/Telecom_Operations.pbix` a été construit de cette façon.
