@@ -53,7 +53,7 @@ La chaîne de traitement suit six étapes :
 
 ![Décomposition du délai par activité](figures/04_decomposition_delai.png)
 
-- **Constat.** De la création à la clôture, l'attente avant affectation pèse 82 % du délai cumulé, l'attente avant démarrage 8 % et l'exécution 10 %.
+- **Constat.** De la création à la clôture, l'attente avant affectation pèse 82 % du délai cumulé, l'attente avant démarrage 8 % et l'exécution 10 %. Ce total inclut les travaux planifiés, dont l'attente est programmée (1,4 % de retards seulement) ; sur les interventions non planifiées en retard, l'attente avant affectation pèse 71 % du délai.
 - **Analyse.** Pour les travaux planifiés (préventif, installation, fibre), une partie de cette attente est voulue : ils ont une date de démarrage prévue. Sur le correctif et les réparations, l'attente d'affectation (24 à 32 h) reste la première composante, devant l'exécution (7 à 9 h).
 - **Recommandation.** Agir sur l'**ordonnancement et l'affectation** plutôt que sur la durée d'intervention. C'est l'objet de la partie MDP (§ 4).
 

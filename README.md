@@ -9,7 +9,7 @@ Ce projet construit une chaîne complète de **pilotage des interventions télé
 | | |
 |---|---|
 | **Descriptif** | 9 337 interventions, SLA de 85,7 %, backlog de 92 interventions au 30/11/2026, résolution moyenne de 88 h, 11 % de reprises |
-| **Diagnostic** | L'attente avant affectation représente 82 % du délai. Fès-Meknès a **un seul technicien Radio pour 866 interventions Radio par an** : SLA P2 de 45 %, odds ratio de retard de 3,8. Les P1 du week-end respectent le SLA dans 10 % des cas |
+| **Diagnostic** | L'attente avant affectation représente 82 % du délai total, mais ce chiffre inclut les travaux planifiés, dont l'attente est voulue (1,4 % de retards). Sur les interventions non planifiées en retard, elle pèse 71 % du délai. Fès-Meknès a **un seul technicien Radio pour 866 interventions Radio par an** : SLA P2 de 45 %, odds ratio de retard de 3,8. Les P1 du week-end respectent le SLA dans 10 % des cas |
 | **Prédictif** | XGBoost sur l'information disponible à la création : PR-AUC test 0,87, contre 0,60 pour la logistique (découpage temporel) |
 | **Prescriptif** | La politique MDP–ADP réduit le coût simulé de **6,6 % à 14,4 %** par rapport à la meilleure règle de référence, sur 6 scénarios (IC appariés excluant 0). Elle a la CVaR 90 % la plus basse partout |
 | **What-if** | Former un technicien Radio à Fès réduit le coût de 12,8 % et porte le SLA de 88 à 93 % |
