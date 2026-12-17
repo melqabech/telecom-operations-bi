@@ -32,7 +32,6 @@ src/database_loader.py ─► PostgreSQL : staging, core, analytics (11 vues), q
 src/sql_analysis.py ────► 18 requêtes analytiques (sql/analytical_queries.sql)
 src/operational_analysis.py ► logit, RF/XGBoost, importance, recommandations
 tools/build_powerbi.py ─► modèle TMDL, Power Query, 61 mesures DAX
-tools/build_dashboard.py ► aperçu HTML interactif des 5 pages du rapport
 ```
 
 ```
@@ -42,7 +41,6 @@ tools/build_dashboard.py ► aperçu HTML interactif des 5 pages du rapport
 ├── models/          fonction de valeur ADP retenue, modèle de la petite instance
 ├── notebooks/       01 exploration · 02 qualité · 03 analyse opérationnelle · 04 expériences MDP · 05 QoS
 ├── powerbi/         Telecom_Operations.pbix, captures/, semantic_model_*.tmdl, power_query/, dax_measures.dax, measures_catalog.csv, theme, BUILD_GUIDE.md
-├── dashboard/       telecom_bi_dashboard.html (aperçu des 5 pages, autonome)
 ├── reports/         rapports .md/.pdf, presentation.pdf, figures/, tables/
 ├── tests/           test_pipeline.py
 └── run_pipeline.py
@@ -58,7 +56,7 @@ pip install -r requirements.txt
 createdb telecom_operations_db
 export TOB_PG_DSN="postgresql://postgres:motdepasse@localhost:5432/telecom_operations_db"
 
-python run_pipeline.py --list        # les 17 étapes
+python run_pipeline.py --list        # les 16 étapes
 python run_pipeline.py               # tout ; adp et policies sont les étapes longues (dizaines de minutes sur 4 CPU)
 python run_pipeline.py --skip-db     # sans PostgreSQL
 python run_pipeline.py --from analysis   # reprendre à une étape
@@ -66,7 +64,7 @@ pytest -q tests                      # 12 tests
 python run_pipeline.py --only notebooks reports presentation   # notebooks, PDF
 ```
 
-Les sorties sont déjà fournies : `data/processed/`, `reports/`, `models/` et `dashboard/`. Il n'est donc pas nécessaire de tout relancer pour consulter les résultats ou monter le rapport Power BI. Seules les données brutes NordicDat (`data/raw/`) ne sont pas incluses : l'étape `qos_prep` les télécharge depuis Zenodo.
+Les sorties sont déjà fournies : `data/processed/`, `reports/`, `models/` et `powerbi/Telecom_Operations.pbix`. Il n'est donc pas nécessaire de tout relancer pour consulter les résultats ou monter le rapport Power BI. Seules les données brutes NordicDat (`data/raw/`) ne sont pas incluses : l'étape `qos_prep` les télécharge depuis Zenodo.
 
 ## Power BI
 
@@ -80,7 +78,6 @@ Le modèle comporte 16 tables et 20 relations, dont des dates de rôle activées
 4. Qualité réseau
 5. Décision dynamique
 
-`dashboard/telecom_bi_dashboard.html` montre ces 5 pages avec les mêmes indicateurs et des filtres. Il s'ouvre dans n'importe quel navigateur, sans serveur.
 
 ### Aperçu du rapport Power BI
 

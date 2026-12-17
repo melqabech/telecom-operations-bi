@@ -6,7 +6,6 @@ Ce guide explique comment reconstruire le modèle et les pages à partir des scr
 
 Le modèle sémantique est fourni au format **TMDL** (Tabular Model Definition Language), que Power BI Desktop sait appliquer directement. Les expressions DAX sur plusieurs lignes y sont écrites entre triples apostrophes inverses, comme l'exige la vue TMDL. Les deux scripts sont régénérés par `tools/build_powerbi.py`.
 
-Un aperçu fidèle des 5 pages, avec les mêmes indicateurs et des filtres, est disponible dans `dashboard/telecom_bi_dashboard.html`. Il sert de maquette.
 
 | Fichier | Rôle |
 |---|---|
@@ -16,7 +15,7 @@ Un aperçu fidèle des 5 pages, avec les mêmes indicateurs et des filtres, est 
 | `power_query/*.pq` | Requêtes M de chaque table (versions PostgreSQL et `_csv`), lisibles séparément |
 | `dax_measures.dax` | Les 61 mesures DAX, commentées, regroupées par dossier |
 | `measures_catalog.csv` | Catalogue des mesures : table, nom, dossier, format, définition métier |
-| `theme_telecom.json` | Thème de couleurs (palette identique aux figures et à l'aperçu HTML) |
+| `theme_telecom.json` | Thème de couleurs (palette identique aux figures des rapports) |
 
 ## 1. Prérequis
 

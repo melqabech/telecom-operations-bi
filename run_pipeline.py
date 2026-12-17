@@ -5,7 +5,7 @@ Usage :
     python run_pipeline.py --list           # liste des étapes
     python run_pipeline.py --from adp       # reprendre à partir d'une étape
     python run_pipeline.py --only qos_prep qos_analysis
-    python run_pipeline.py --skip-db        # sans PostgreSQL (les CSV suffisent pour Power BI / le tableau HTML)
+    python run_pipeline.py --skip-db        # sans PostgreSQL (les CSV suffisent pour Power BI)
 
 Connexion PostgreSQL : variable d'environnement TOB_PG_DSN
 (ex. postgresql://postgres:motdepasse@localhost:5432/telecom_operations_db).
@@ -32,7 +32,6 @@ STEPS = [
     ("analysis", "src.operational_analysis", "Analyse des retards, modèles, recommandations", False),
     ("qos_analysis", "src.qos.qos_analysis", "Analyse QoS 5G / LTE", False),
     ("powerbi", "tools.build_powerbi", "Kit Power BI (TMDL, Power Query, DAX)", False),
-    ("dashboard", "tools.build_dashboard", "Aperçu HTML interactif", False),
     ("notebooks", "tools.build_notebooks", "Notebooks 01-05 (construits et exécutés)", False),
     ("reports", "tools.build_reports", "Rapports PDF (pandoc + Chrome headless)", False),
     ("presentation", "tools.build_presentation", "Présentation PDF", False),

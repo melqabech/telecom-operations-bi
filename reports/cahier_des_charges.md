@@ -109,7 +109,6 @@ La base comporte aussi des requêtes analytiques documentées et des contrôles 
 | Pipeline Python | `src/`, `run_pipeline.py` |
 | Base PostgreSQL : scripts | `sql/` |
 | Modèle Power BI : TMDL, Power Query, DAX, thème, guide | `powerbi/` |
-| Aperçu interactif des 5 pages | `dashboard/telecom_bi_dashboard.html` |
 | Notebooks | `notebooks/01` à `05` |
 | Rapports | `reports/` : `data_quality_report`, `mdp_methodology`, `final_report`, ce cahier des charges, une présentation |
 | Tests | `tests/test_pipeline.py` |
